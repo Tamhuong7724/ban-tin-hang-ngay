@@ -232,7 +232,7 @@ def hot_keywords(items, skip=(), n=14):
             forms.setdefault(k, {}).setdefault(u, 0)
             forms[k][u] += 1
     skip = {s.lower() for s in skip} | {w.lower() for w in STOP} | {"vietstock daily", "việt nam", "chủ tịch", "quốc gia",
-        "tăng mạnh", "giảm mạnh", "bật tăng", "tài sản", "thủ tướng", "tổng thống", "cổ đông", "doanh nghiệp", "thị trường"}
+        "tăng mạnh", "giảm mạnh", "bật tăng", "tài sản", "thủ tướng", "tổng thống", "cổ đông", "doanh nghiệp", "thị trường", "us", "uk", "ceo", "chứng khoán"}
     cands = [k for k, c in count.items() if c >= 2 and k not in skip]
     cands.sort(key=lambda k: (count[k] + 0.3 * k.count(" "), len(k)), reverse=True)
     out = []
