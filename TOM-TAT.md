@@ -9,7 +9,7 @@ Mục tiêu: viết `ai-summary.json` cho trang Bản tin hằng ngày, dựa tr
    - `based_on`: giá trị `updated` của news.json.
    - `headline`: một câu tóm ý chính của ngày, tối đa khoảng 30 chữ.
    - `sections`: đúng 4 mục theo thứ tự stk, fin, pol, ai; mỗi mục `{"c": ..., "text": ...}` gồm 2 đến 4 câu.
-   - `watch`: 5 đến 7 tin cần chú ý nhất cho người đầu tư ở Việt Nam, mỗi tin `{"u","t","src","d","why"}`, trong đó u, t, src, d chép nguyên từ news.json, `why` là một câu ngắn nêu vì sao đáng chú ý.
+   - `watch`: 5 đến 7 tin cần chú ý nhất cho người đầu tư ở Việt Nam, mỗi tin `{"u","t","src","d","c","why"}`, trong đó u, t, src, d, c chép nguyên từ news.json, `why` là một câu ngắn nêu vì sao đáng chú ý.
    - `next`: 2 đến 4 điều cần theo dõi tiếp.
 4. Quy tắc: chỉ dùng thông tin có trong news.json, không bịa số liệu, không đưa khuyến nghị mua bán. Số viết kiểu Việt Nam (1.671,98). Ưu tiên tin chứng khoán và kinh tế Việt Nam, lãi suất, xung đột ảnh hưởng thị trường.
 5. Kiểm tra file là JSON hợp lệ và mọi `u` trong `watch` có trong news.json.

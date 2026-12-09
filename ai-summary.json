@@ -26,49 +26,56 @@
    "why": "Ảnh hưởng trực tiếp tới xuất khẩu và chứng khoán Việt Nam",
    "t": "Thủ tướng: Việt Nam đã hoàn tất đàm phán Hiệp định Thương mại đối ứng với Hoa Kỳ",
    "src": "CafeF",
-   "d": "2026-12-09T14:30:00+07:00"
+   "d": "2026-12-09T14:30:00+07:00",
+   "c": "stk"
   },
   {
    "u": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0912-khoi-ngoai-quay-lai-mua-rong-1636-1522128.htm",
    "why": "Khối ngoại đảo chiều mua ròng sau phiên bán ròng mạnh",
    "t": "Nhịp đập Thị trường 09/12: Khối ngoại quay lại mua ròng",
    "src": "Vietstock",
-   "d": "2026-12-09T16:57:00+07:00"
+   "d": "2026-12-09T16:57:00+07:00",
+   "c": "stk"
   },
   {
    "u": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
    "why": "Fed sắp quyết định lãi suất, tác động tỷ giá và dòng vốn",
    "t": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
    "src": "CNBC",
-   "d": "2026-12-09T12:00:02+00:00"
+   "d": "2026-12-09T12:00:02+00:00",
+   "c": "fin"
   },
   {
    "u": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
    "why": "Xung đột Trung Đông leo thang, rủi ro cho giá dầu",
    "t": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
    "src": "BBC",
-   "d": "2026-12-09T10:33:42+00:00"
+   "d": "2026-12-09T10:33:42+00:00",
+   "c": "pol"
   },
   {
    "u": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
    "why": "Trừng phạt dầu Iran có thể đẩy giá năng lượng",
    "t": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
    "src": "Al Jazeera",
-   "d": "2026-12-09T10:46:41+00:00"
+   "d": "2026-12-09T10:46:41+00:00",
+   "c": "pol"
   },
   {
    "u": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss",
    "why": "Chiến sự Ukraine có dấu hiệu leo thang",
    "t": "Putin says Russia will take all of Zaporizhia, Donetsk regions",
    "src": "Al Jazeera",
-   "d": "2026-12-09T11:33:10+00:00"
+   "d": "2026-12-09T11:33:10+00:00",
+   "c": "pol"
   },
   {
    "u": "https://vnexpress.net/chu-tich-microsoft-ai-dang-dan-vuot-tam-kiem-soat-cua-chung-ta-5154057.html",
    "why": "Xu hướng siết quản lý AI trên thế giới",
    "t": "Chủ tịch Microsoft: 'AI đang dần vượt tầm kiểm soát của chúng ta'",
    "src": "VnExpress",
-   "d": "2026-12-09T12:00:00+07:00"
+   "d": "2026-12-09T12:00:00+07:00",
+   "c": "ai"
   }
  ],
  "next": [
