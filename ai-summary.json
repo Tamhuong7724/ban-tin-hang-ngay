@@ -4,20 +4,24 @@
  "headline": "Chứng khoán Việt Nam tăng gần 30 điểm nhờ tin hoàn tất đàm phán thương mại với Mỹ; Trung Đông căng thẳng sau vụ Houthi tấn công Riyadh và trừng phạt mới với dầu Iran",
  "sections": [
   {
-   "c": "stk",
-   "text": "VN-Index tăng 29,02 điểm (+1,77%) lên 1.671,98, cắt chuỗi hai phiên giảm, đi ngược xu hướng điều chỉnh của nhiều thị trường châu Á. Chất xúc tác là tin Việt Nam hoàn tất đàm phán thương mại đối ứng với Mỹ. Bất động sản dẫn dắt nhờ VIC, VHM, KSF; khối ngoại mua ròng khoảng 405 tỷ đồng trên HoSE (VIC, FPT dẫn đầu) và tự doanh mua ròng 159 tỷ. Điểm cần lưu ý là thanh khoản vẫn giảm, khoảng 10.600 tỷ đồng trên HoSE. Theo Vietstock, chỉ số vừa kiểm định lại đáy tháng 11 và MACD đang tiến sát đường tín hiệu."
-  },
-  {
-   "c": "fin",
-   "text": "Trong nước, World Bank và ADB nâng dự báo tăng trưởng 2026 của Việt Nam lên 9-9,2%; vốn FDI đăng ký 11 tháng đạt 58,1 tỷ USD (+72,5%); phát hành trái phiếu doanh nghiệp tăng 69% theo VIS Rating. Quốc tế, thị trường chờ Fed quyết định lãi suất, lãi suất vay mua nhà ở Mỹ nhích lên. Trái phiếu Pháp biến động vì bất ổn chính trị và tranh cãi ngân sách. Làn sóng cắt giảm nhân sự tiếp diễn ở Spotify (5%), Volkswagen và L&G; cổ phiếu Stellantis xuống thấp nhất kể từ năm 2021."
-  },
-  {
    "c": "pol",
+   "headline": "Trung Đông nóng lên với vụ Houthi tấn công Riyadh và trừng phạt dầu Iran; Nga tuyên bố chiếm trọn Zaporizhzhia và Donetsk",
    "text": "Trung Đông nóng lên: Houthi tấn công tòa tháp Kingdom Tower ở Riyadh làm ít nhất 13 người bị thương; Mỹ trừng phạt mạng lưới buôn lậu dầu Iran trong khi Iran phải đóng cửa toàn quốc một ngày vì thiếu năng lượng. Tại Israel, Quốc hội dưới chính phủ mới của ông Eisenkot bãi bỏ cải cách tư pháp, ông Netanyahu kêu gọi người ủng hộ xuống đường. Ở Ukraine, ông Putin tuyên bố sẽ chiếm toàn bộ Zaporizhzhia và Donetsk, còn Kyiv thay khoảng 50 chỉ huy cấp cao. Ở Đức, phe cực hữu AfD lần đầu nắm quyền một bang."
   },
   {
    "c": "ai",
+   "headline": "Microsoft cảnh báo AI đang vượt tầm kiểm soát và kêu gọi luật an toàn; Việt Nam có thêm hai trung tâm dữ liệu AI của Viettel",
    "text": "Chủ tịch Microsoft Brad Smith cảnh báo AI đang vượt tầm kiểm soát và kêu gọi Mỹ ban hành luật an toàn ngay năm sau; Anthropic cấm dùng Claude để dò lỗ hổng mã hóa. Bê bối chuyển lậu chip Nvidia sang Trung Quốc qua Megaspeed tiếp tục lan rộng với cáo buộc hình sự ở Mỹ. Trong nước, Viettel đưa vào hoạt động hai trung tâm dữ liệu AI (thêm 60 MW), TECHFEST 2026 giới thiệu nhiều nền tảng trợ lý AI cho doanh nghiệp, startup AI Hay gọi vốn nâng tổng lên hơn 680 tỷ đồng."
+  },
+  {
+   "c": "stk",
+   "headline": "VN-Index tăng gần 30 điểm lên 1.671,98 nhờ tin hoàn tất đàm phán thương mại với Mỹ, khối ngoại quay lại mua ròng",
+   "text": "VN-Index tăng 29,02 điểm (+1,77%) lên 1.671,98, cắt chuỗi hai phiên giảm, đi ngược xu hướng điều chỉnh của nhiều thị trường châu Á. Chất xúc tác là tin Việt Nam hoàn tất đàm phán thương mại đối ứng với Mỹ. Bất động sản dẫn dắt nhờ VIC, VHM, KSF; khối ngoại mua ròng khoảng 405 tỷ đồng trên HoSE (VIC, FPT dẫn đầu) và tự doanh mua ròng 159 tỷ. Điểm cần lưu ý là thanh khoản vẫn giảm, khoảng 10.600 tỷ đồng trên HoSE. Theo Vietstock, chỉ số vừa kiểm định lại đáy tháng 11 và MACD đang tiến sát đường tín hiệu."
+  },
+  {
+   "c": "fin",
+   "headline": "World Bank, ADB nâng dự báo tăng trưởng Việt Nam lên 9-9,2%; thị trường thế giới chờ quyết định lãi suất của Fed",
+   "text": "Trong nước, World Bank và ADB nâng dự báo tăng trưởng 2026 của Việt Nam lên 9-9,2%; vốn FDI đăng ký 11 tháng đạt 58,1 tỷ USD (+72,5%); phát hành trái phiếu doanh nghiệp tăng 69% theo VIS Rating. Quốc tế, thị trường chờ Fed quyết định lãi suất, lãi suất vay mua nhà ở Mỹ nhích lên. Trái phiếu Pháp biến động vì bất ổn chính trị và tranh cãi ngân sách. Làn sóng cắt giảm nhân sự tiếp diễn ở Spotify (5%), Volkswagen và L&G; cổ phiếu Stellantis xuống thấp nhất kể từ năm 2021."
   }
  ],
  "watch": [
