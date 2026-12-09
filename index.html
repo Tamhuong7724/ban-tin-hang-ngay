@@ -98,6 +98,11 @@ h2.sec small{font-size:14px;font-weight:500;color:var(--mute)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips button{border:1px solid var(--line);background:var(--bg);color:var(--ink);font-weight:600;font-size:14px;padding:0 14px;min-height:38px;border-radius:999px;cursor:pointer}
 .chips button:hover{border-color:var(--stk);color:var(--stk)}
+.stack{display:grid;gap:14px;align-content:start}
+.kw button{background:#fff4ec;border-color:#ffd9c2;color:#b4501f}
+.kw button:hover{border-color:#e8682a;color:#e8682a}
+.kw button b{display:inline-grid;place-items:center;min-width:22px;height:22px;margin-left:6px;padding:0 6px;border-radius:999px;background:#e8682a;color:#fff;font-size:12px}
+.kw button.h1{font-size:16px}.kw button span::before{content:"#";opacity:.55;margin-right:1px}
 .box ul{margin:0;padding-left:18px;font-size:15px}.box li+li{margin-top:4px}
 .by{font-size:13px;color:var(--mute);margin:-4px 0 12px;display:flex;align-items:center;gap:6px}
 .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:start}
@@ -153,7 +158,10 @@ footer p{margin:4px 0;max-width:80ch}
   <p class="by" id="by"></p>
   <div class="sumgrid" id="sums"></div>
   <div class="extra">
-   <div class="box"><h3>Chủ đề được nhiều báo nhắc tới</h3><div class="chips" id="chips"></div></div>
+   <div class="stack">
+    <div class="box"><h3>Chủ đề được nhiều báo nhắc tới</h3><div class="chips" id="chips"></div></div>
+    <div class="box" id="kwbox" hidden><h3>🔥 Từ khoá hot hôm nay</h3><div class="chips kw" id="kw"></div></div>
+   </div>
    <div class="box" id="nextbox" hidden><h3>Cần theo dõi tiếp</h3><ul id="next"></ul></div>
   </div>
   <h2 class="sec">Tin cần chú ý <small id="wsub"></small></h2>
@@ -163,7 +171,7 @@ footer p{margin:4px 0;max-width:80ch}
  <div class="cols" id="cols"></div>
 </main>
 <footer class="wrap">
- <p>Nguồn: VnExpress, CafeF, Vietstock, GenK, VietnamNet, Tuổi Trẻ, Dân trí, BBC, CNBC, Al Jazeera, Reuters, MIT Technology Review, The Verge, Ars Technica, Wired, TechCrunch, blog OpenAI và Google AI. Tin tự cập nhật mỗi giờ; bấm vào tiêu đề để đọc bài gốc. Tin quốc tế giữ nguyên tiếng Anh (nhãn EN).</p>
+ <p>Nguồn: VnExpress, CafeF, Vietstock, GenK, BBC, CNBC, Al Jazeera, Reuters, MIT Technology Review, The Verge, Ars Technica, Wired, TechCrunch. Tin tự cập nhật mỗi giờ; bấm vào tiêu đề để đọc bài gốc. Tin quốc tế giữ nguyên tiếng Anh (nhãn EN).</p>
  <p>Phần tóm tắt do Claude viết từ tiêu đề và mô tả bài báo. Đây là bản tổng hợp tin, không phải khuyến nghị đầu tư.</p>
 </footer>
 <script>
@@ -173,7 +181,7 @@ const CATS=[
  {k:"ai",h:"ai",name:"AI",full:"AI toàn cầu & Việt Nam"},
  {k:"stk",h:"chung-khoan",name:"Chứng khoán",full:"Chứng khoán Việt Nam"},
  {k:"fin",h:"tai-chinh",name:"Tài chính",full:"Tài chính Việt Nam & thế giới"}];
-const VN=new Set(["VnExpress","CafeF","Vietstock","GenK","VietnamNet","Tuổi Trẻ","Dân trí"]);
+const VN=new Set(["VnExpress","CafeF","Vietstock","GenK"]);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const safeUrl=u=>/^https?:\/\//.test(u||"")?u:"#";
 const $=id=>document.getElementById(id);
@@ -187,8 +195,10 @@ const hm=d=>d.toLocaleTimeString("vi-VN",{hour:"2-digit",minute:"2-digit"});
 function ago(iso){const d=new Date(iso),m=Math.round((Date.now()-d)/60000);
  if(isNaN(m))return"";if(m<60)return Math.max(m,1)+" phút trước";const h=Math.round(m/60);if(h<24)return h+" giờ trước";return fmtTime(d)}
 function view(){const h=location.hash.slice(1);return CATS.find(c=>c.h===h)||null}
+function hit(t){t=t.toLowerCase();if(q.length>3)return t.includes(q);
+ return new RegExp("(^|[^\\p{L}\\p{N}])"+q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"($|[^\\p{L}\\p{N}])","u").test(t)}
 function pick(k){return(data?data.items:[]).filter(i=>(!k||i.c===k)&&(region==="all"||(region==="vn")===VN.has(i.src))
- &&(!q||(i.t+" "+i.s+" "+i.src).toLowerCase().includes(q))).sort((a,b)=>new Date(b.d)-new Date(a.d))}
+ &&(!q||hit(i.t+" "+i.s+" "+i.src))).sort((a,b)=>new Date(b.d)-new Date(a.d))}
 const meta=i=>`<div class="meta"><b>${esc(i.src)}</b><span>·</span><span>${esc(ago(i.d))}</span>${VN.has(i.src)?"":'<span class="en">EN</span>'}</div>`;
 const link=(i,inner)=>`<a href="${esc(safeUrl(i.u))}" target="_blank" rel="noopener">${inner}</a>`;
 function ncard(i,showTag){return `<a class="ncard" ${sty(i.c)} href="${esc(safeUrl(i.u))}" target="_blank" rel="noopener">${showTag?`<span class="tag">${esc(cat(i.c).name)}</span>`:""}<h4>${esc(i.t)}</h4><p>${esc(i.s)}</p>${meta(i)}</a>`}
@@ -227,6 +237,8 @@ function renderHome(v){
  const secs=Object.fromEntries(((a&&a.sections)||[]).map(s=>[s.c,s.text]));
  $("sums").innerHTML=CATS.map(c=>{const top=pick(c.k)[0];const txt=secs[c.k]||(top?`${pick(c.k).length} tin. Mới nhất: ${top.t}`:"Chưa có tin.");
   return `<article class="scard" ${sty(c.k)}><header><span class="ic">${ic(c.k)}</span>${esc(c.name)}<a href="#${c.h}">Xem tin</a></header><p>${esc(txt)}</p></article>`}).join("");
+ const kw=(a&&a.keywords&&a.keywords.length?a.keywords:g.keywords)||[];$("kwbox").hidden=!kw.length;
+ $("kw").innerHTML=kw.map((x,i)=>`<button data-t="${esc(x.k)}" class="${i<3?"h1":""}" title="Xuất hiện trong ${x.n} tin"><span>${esc(x.k)}</span>${x.n?`<b>${x.n}</b>`:""}</button>`).join("");
  $("chips").innerHTML=(g.hot||[]).map(t=>`<button data-t="${esc(t)}">${esc(t)}</button>`).join("")||'<span class="empty">Chưa có chủ đề nổi bật.</span>';
  const nx=a&&a.next||[];$("nextbox").hidden=!nx.length;$("next").innerHTML=nx.map(n=>`<li>${esc(n)}</li>`).join("");
 }
@@ -243,7 +255,8 @@ function render(){const v=view();
  renderHero(v);renderTabs(v);renderHome(v);renderList(v)}
 document.querySelector(".seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;region=b.dataset.r;try{localStorage.setItem("nh-region",region)}catch(_){}render()});
 $("q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();render()});
-$("chips").addEventListener("click",e=>{const t=e.target.closest("button[data-t]");if(!t)return;$("q").value=t.dataset.t;q=t.dataset.t.toLowerCase();render();$("q").scrollIntoView({block:"center"})});
+const chipClick=e=>{const t=e.target.closest("button[data-t]");if(!t)return;$("q").value=t.dataset.t;q=t.dataset.t.toLowerCase();render();$("q").scrollIntoView({block:"center"})};
+$("chips").addEventListener("click",chipClick);$("kw").addEventListener("click",chipClick);
 addEventListener("hashchange",()=>{render();scrollTo({top:0})});
 $("today").textContent=new Date().toLocaleDateString("vi-VN",{weekday:"long",day:"numeric",month:"numeric"});
 render();

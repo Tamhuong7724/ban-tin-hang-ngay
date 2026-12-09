@@ -13,6 +13,7 @@ Mục tiêu: viết `ai-summary.json` cho trang Bản tin hằng ngày, dựa tr
      - `why`: một câu nêu vì sao tin này đáng chú ý, cụ thể tác động tới ai hoặc thị trường nào.
      - `detail`: 3 đến 5 câu đủ để người đọc hiểu mà không cần mở bài: chuyện gì xảy ra, ai liên quan, số liệu chính, bối cảnh (dẫn các tin liên quan khác trong news.json nếu có), và ý nghĩa với Việt Nam hoặc nhà đầu tư.
    - `next`: 2 đến 4 điều cần theo dõi tiếp.
+   - `keywords`: 8 đến 14 từ khoá hot của hôm nay, mỗi mục `{"k": ..., "n": ...}`; `k` là cụm từ ngắn 1 đến 4 chữ (tên người, công ty, mã cổ phiếu, sự kiện, khái niệm) xuất hiện đúng nguyên văn trong tiêu đề hoặc mô tả tin để người đọc bấm vào là lọc ra tin; `n` là số tin trong news.json có chứa cụm đó. Xếp từ nhiều đến ít, bỏ các từ chung chung như "doanh nghiệp", "thị trường".
    Để viết `detail` có chiều sâu, hãy thử đọc bài gốc bằng WebFetch (báo Việt Nam như VnExpress, CafeF, Vietstock, GenK thường đọc được; BBC, Al Jazeera, CNBC thường bị chặn). Nếu không đọc được, dùng mô tả trong news.json và các tin cùng chủ đề. Tối đa khoảng 8 lần WebFetch mỗi lượt chạy.
 4. Quy tắc: chỉ dùng thông tin có trong news.json, không bịa số liệu, không đưa khuyến nghị mua bán. Số viết kiểu Việt Nam (1.671,98). Ưu tiên tin chứng khoán và kinh tế Việt Nam, lãi suất, xung đột ảnh hưởng thị trường.
 5. Kiểm tra file là JSON hợp lệ và mọi `u` trong `watch` có trong news.json.
