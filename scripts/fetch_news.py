@@ -217,32 +217,67 @@ def _kw_units(it):
         if w.lower() not in EN_STOP and len(w) >= 4 and w[0].isupper() or w.isupper() and len(w) >= 2:
             out.add(w)
     for a, b in zip(words, words[1:]):
-        if a.lower() not in EN_STOP and b.lower() not in EN_STOP and len(a) > 2 and len(b) > 2:
+        if a.lower() not in EN_STOP and b.lower() not in EN_STOP and (len(a) > 2 or a.isupper()) and (len(b) > 2 or b.isupper()):
             out.add(f"{a} {b}")
     return out
+
+
+# "AI" alone says nothing: split AI news into concrete themes. r = what the page filters on.
+AI_ANY = r"\bAI\b|AI-|trí tuệ nhân tạo|OpenAI|ChatGPT|Anthropic|Claude|Gemini|LLM|chatbot"
+AI_THEMES = [
+    ("AI & an ninh mạng", r"hack|cyber|malware|security|an ninh mạng|bảo mật|tấn công mạng|lừa đảo|deepfake"),
+    ("AI agent", r"\bagents?\b|agentic|tác tử|đồng đội số"),
+    ("Trung tâm dữ liệu AI", r"data ?cent(?:er|re)|trung tâm dữ liệu|siêu máy tính|supercomputer"),
+    ("Chip AI", r"\bchips?\b|\bGPU|semiconductor|bán dẫn"),
+    ("AI & việc làm", r"\bjobs?\b|layoff|workers|việc làm|sa thải|cắt giảm nhân sự|lao động"),
+    ("Quản lý, kiểm soát AI", r"regulat|\blaws?\b|policy|policing|governance|kiểm soát|quản lý|luật|ban(?:s|ned)?\b"),
+    ("Đầu tư & cổ phiếu AI", r"bubble|jitters|stocks?|shares|valuation|invest|funding|raises|cổ phiếu|định giá|đầu tư|gọi vốn"),
+    ("Startup AI", r"startup|start-up|khởi nghiệp"),
+]
+
+
+def ai_themes(items):
+    out = []
+    for label, rx in AI_THEMES:
+        n = sum(1 for i in items if re.search(AI_ANY, i["t"] + " " + i["s"]) and re.search(rx, i["t"] + " " + i["s"], re.I))
+        if n >= 2:
+            out.append({"k": label, "n": n, "r": rx, "a": AI_ANY})
+    return out
+
+
+def _sub(a, b):
+    """True if word list a appears contiguously inside word list b."""
+    return any(b[i:i + len(a)] == a for i in range(len(b) - len(a) + 1))
 
 
 def hot_keywords(items, skip=(), n=14):
     recent = [i for i in items if (_now() - _when(i)).total_seconds() < 86400]
     count, forms = {}, {}
-    for it in (recent if len(recent) >= 20 else items):
+    pool = recent if len(recent) >= 20 else items
+    for it in pool:
         for u in _kw_units(it):
             k = u.lower()
             count[k] = count.get(k, 0) + 1
             forms.setdefault(k, {}).setdefault(u, 0)
             forms[k][u] += 1
     skip = {s.lower() for s in skip} | {w.lower() for w in STOP} | {"vietstock daily", "việt nam", "chủ tịch", "quốc gia",
-        "tăng mạnh", "giảm mạnh", "bật tăng", "tài sản", "thủ tướng", "tổng thống", "cổ đông", "doanh nghiệp", "thị trường", "us", "uk", "ceo", "chứng khoán"}
+        "tăng mạnh", "giảm mạnh", "bật tăng", "tài sản", "thủ tướng", "tổng thống", "cổ đông", "doanh nghiệp", "thị trường", "us", "uk", "ceo", "chứng khoán",
+        # "AI" alone is too broad: keep only specific AI phrases (company, product, topic)
+        "ai", "trí tuệ", "trí tuệ nhân tạo", "nhân tạo", "artificial intelligence", "generative ai", "ai model", "ai models",
+        "công nghệ", "the ai", "ai tạo sinh"}
     cands = [k for k, c in count.items() if c >= 2 and k not in skip]
     cands.sort(key=lambda k: (count[k] + 0.3 * k.count(" "), len(k)), reverse=True)
     out = []
     for k in cands:
-        if any(k in o or o in k for o in out):
+        kw = k.split()
+        if any(_sub(kw, o.split()) or _sub(o.split(), kw) for o in out):
             continue
         out.append(k)
         if len(out) >= n:
             break
-    return [{"k": max(forms[k], key=forms[k].get), "n": count[k]} for k in out]
+    words = [{"k": max(forms[k], key=forms[k].get), "n": count[k]} for k in out]
+    themes = sorted(ai_themes(pool), key=lambda x: -x["n"])[:4]
+    return sorted(themes + words, key=lambda x: -x["n"])[:n + len(themes) // 2]
 
 
 def build_digest(items, market, now):

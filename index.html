@@ -188,14 +188,14 @@ const $=id=>document.getElementById(id);
 const cat=k=>CATS.find(c=>c.k===k)||{k:"stk",name:"",full:""};
 const ic=(k,s=18)=>`<svg width="${s}" height="${s}"><use href="#i-${k}"/></svg>`;
 const sty=k=>`style="--c:var(--${esc(k)})"`;
-let data=null,aiSum=null,region="all",q="";
+let data=null,aiSum=null,region="all",q="",qr=null;
 try{region=localStorage.getItem("nh-region")||"all"}catch(e){}
 const fmtTime=d=>d.toLocaleString("vi-VN",{hour:"2-digit",minute:"2-digit",day:"2-digit",month:"2-digit"});
 const hm=d=>d.toLocaleTimeString("vi-VN",{hour:"2-digit",minute:"2-digit"});
 function ago(iso){const d=new Date(iso),m=Math.round((Date.now()-d)/60000);
  if(isNaN(m))return"";if(m<60)return Math.max(m,1)+" phút trước";const h=Math.round(m/60);if(h<24)return h+" giờ trước";return fmtTime(d)}
 function view(){const h=location.hash.slice(1);return CATS.find(c=>c.h===h)||null}
-function hit(t){t=t.toLowerCase();if(q.length>3)return t.includes(q);
+function hit(t){if(qr)return qr.every(r=>r.test(t));t=t.toLowerCase();if(q.length>3)return t.includes(q);
  return new RegExp("(^|[^\\p{L}\\p{N}])"+q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"($|[^\\p{L}\\p{N}])","u").test(t)}
 function pick(k){return(data?data.items:[]).filter(i=>(!k||i.c===k)&&(region==="all"||(region==="vn")===VN.has(i.src))
  &&(!q||hit(i.t+" "+i.s+" "+i.src))).sort((a,b)=>new Date(b.d)-new Date(a.d))}
@@ -238,7 +238,7 @@ function renderHome(v){
  $("sums").innerHTML=CATS.map(c=>{const top=pick(c.k)[0];const txt=secs[c.k]||(top?`${pick(c.k).length} tin. Mới nhất: ${top.t}`:"Chưa có tin.");
   return `<article class="scard" ${sty(c.k)}><header><span class="ic">${ic(c.k)}</span>${esc(c.name)}<a href="#${c.h}">Xem tin</a></header><p>${esc(txt)}</p></article>`}).join("");
  const kw=(a&&a.keywords&&a.keywords.length?a.keywords:g.keywords)||[];$("kwbox").hidden=!kw.length;
- $("kw").innerHTML=kw.map((x,i)=>`<button data-t="${esc(x.k)}" class="${i<3?"h1":""}" title="Xuất hiện trong ${x.n} tin"><span>${esc(x.k)}</span>${x.n?`<b>${x.n}</b>`:""}</button>`).join("");
+ $("kw").innerHTML=kw.map((x,i)=>`<button data-t="${esc(x.k)}" ${x.r?`data-r="${esc(x.r)}" data-a="${esc(x.a||"")}"`:""} class="${i<3?"h1":""}" title="Xuất hiện trong ${x.n} tin"><span>${esc(x.k)}</span>${x.n?`<b>${x.n}</b>`:""}</button>`).join("");
  $("chips").innerHTML=(g.hot||[]).map(t=>`<button data-t="${esc(t)}">${esc(t)}</button>`).join("")||'<span class="empty">Chưa có chủ đề nổi bật.</span>';
  const nx=a&&a.next||[];$("nextbox").hidden=!nx.length;$("next").innerHTML=nx.map(n=>`<li>${esc(n)}</li>`).join("");
 }
@@ -254,8 +254,9 @@ function render(){const v=view();
  document.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r===region));
  renderHero(v);renderTabs(v);renderHome(v);renderList(v)}
 document.querySelector(".seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;region=b.dataset.r;try{localStorage.setItem("nh-region",region)}catch(_){}render()});
-$("q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();render()});
-const chipClick=e=>{const t=e.target.closest("button[data-t]");if(!t)return;$("q").value=t.dataset.t;q=t.dataset.t.toLowerCase();render();$("q").scrollIntoView({block:"center"})};
+$("q").addEventListener("input",e=>{qr=null;q=e.target.value.trim().toLowerCase();render()});
+const chipClick=e=>{const t=e.target.closest("button[data-t]");if(!t)return;$("q").value=t.dataset.t;q=t.dataset.t.toLowerCase();
+ qr=t.dataset.r?[new RegExp(t.dataset.r,"i"),...(t.dataset.a?[new RegExp(t.dataset.a)]:[])]:null;render();$("q").scrollIntoView({block:"center"})};
 $("chips").addEventListener("click",chipClick);$("kw").addEventListener("click",chipClick);
 addEventListener("hashchange",()=>{render();scrollTo({top:0})});
 $("today").textContent=new Date().toLocaleDateString("vi-VN",{weekday:"long",day:"numeric",month:"numeric"});
