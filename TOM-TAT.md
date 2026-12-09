@@ -8,9 +8,12 @@ Mục tiêu: viết `ai-summary.json` cho trang Bản tin hằng ngày, dựa tr
    - `generated`: giờ hiện tại, ISO 8601 múi giờ +07:00.
    - `based_on`: giá trị `updated` của news.json.
    - `headline`: một câu tóm ý chính của ngày, tối đa khoảng 30 chữ.
-   - `sections`: đúng 4 mục theo thứ tự stk, fin, pol, ai; mỗi mục `{"c": ..., "text": ...}` gồm 2 đến 4 câu.
-   - `watch`: 5 đến 7 tin cần chú ý nhất cho người đầu tư ở Việt Nam, mỗi tin `{"u","t","src","d","c","why"}`, trong đó u, t, src, d, c chép nguyên từ news.json, `why` là một câu ngắn nêu vì sao đáng chú ý.
+   - `sections`: đúng 4 mục theo thứ tự stk, fin, pol, ai; mỗi mục `{"c": ..., "text": ...}` gồm 4 đến 6 câu, có số liệu cụ thể (điểm số, %, tỷ đồng, mã cổ phiếu) và nối các tin liên quan thành một bức tranh dễ hiểu.
+   - `watch`: 5 đến 7 tin cần chú ý nhất cho người đầu tư ở Việt Nam, mỗi tin `{"u","t","src","d","c","why","detail"}`, trong đó u, t, src, d, c chép nguyên từ news.json.
+     - `why`: một câu nêu vì sao tin này đáng chú ý, cụ thể tác động tới ai hoặc thị trường nào.
+     - `detail`: 3 đến 5 câu đủ để người đọc hiểu mà không cần mở bài: chuyện gì xảy ra, ai liên quan, số liệu chính, bối cảnh (dẫn các tin liên quan khác trong news.json nếu có), và ý nghĩa với Việt Nam hoặc nhà đầu tư.
    - `next`: 2 đến 4 điều cần theo dõi tiếp.
+   Để viết `detail` có chiều sâu, hãy thử đọc bài gốc bằng WebFetch (báo Việt Nam như VnExpress, CafeF, Vietstock, GenK thường đọc được; BBC, Al Jazeera, CNBC thường bị chặn). Nếu không đọc được, dùng mô tả trong news.json và các tin cùng chủ đề. Tối đa khoảng 8 lần WebFetch mỗi lượt chạy.
 4. Quy tắc: chỉ dùng thông tin có trong news.json, không bịa số liệu, không đưa khuyến nghị mua bán. Số viết kiểu Việt Nam (1.671,98). Ưu tiên tin chứng khoán và kinh tế Việt Nam, lãi suất, xung đột ảnh hưởng thị trường.
 5. Kiểm tra file là JSON hợp lệ và mọi `u` trong `watch` có trong news.json.
 6. Commit chỉ file `ai-summary.json` lên `main` với lời nhắn "Tóm tắt AI <ngày giờ>" rồi push. Việc push sẽ tự kích hoạt đăng lại trang.

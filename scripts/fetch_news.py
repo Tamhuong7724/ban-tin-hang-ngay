@@ -15,7 +15,7 @@ from pathlib import Path
 VN_TZ = timezone(timedelta(hours=7))
 OUT = Path(__file__).resolve().parent.parent / "news.json"
 MAX_AGE = timedelta(hours=72)
-PER_CAT = 16
+PER_CAT = 24
 
 # (category, source, url, keyword filter or None)
 AI_WORDS = r"\bAI\b|trí tuệ nhân tạo|ChatGPT|OpenAI|Gemini|Claude|Anthropic|Nvidia|chip|robot|mô hình ngôn ngữ|dữ liệu"
@@ -97,7 +97,7 @@ def read_feed(cat, src, url, kw):
             continue
         if kw and not re.search(kw, t + " " + s, re.I):
             continue
-        out.append({"c": cat, "src": src, "t": t, "u": u, "d": d.isoformat(), "s": s[:240], "_d": d})
+        out.append({"c": cat, "src": src, "t": t, "u": u, "d": d.isoformat(), "s": s[:500], "_d": d})
     return out
 
 
