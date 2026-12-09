@@ -70,6 +70,12 @@ nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px 
 .watch ol li{padding:10px 0}.watch ol li:first-child{border-top:0;padding-top:0}
 .why{display:block;color:var(--red);font-size:13px;font-weight:600;margin-bottom:2px}
 .watch h4{font-size:16px}
+.aih{font:600 18px/1.4 "Noto Serif",serif;margin:0 0 12px;text-wrap:balance}
+.sum p b{color:var(--ink)}
+.by{font-size:13px;color:var(--mute);margin:0 0 12px}
+.next{margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--rule)}
+.next h3{font:600 15px/1.3 inherit;margin:0 0 6px}
+.next ul{margin:0;padding-left:18px;font-size:15px;color:var(--mute)}
 .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
 .cols>section{padding:20px 18px 28px;border-right:1px solid var(--rule)}
 .cols>section:first-child{padding-left:0}.cols>section:last-child{border:0;padding-right:0}
@@ -110,7 +116,7 @@ footer p{margin:4px 0;max-width:80ch}
   </div>
   <div class="brief" id="brief" hidden>
     <div class="sum"><h2>Tổng hợp hôm nay</h2><div id="sum"></div></div>
-    <aside class="watch"><h2>Tin cần chú ý</h2><ol id="watch"></ol></aside>
+    <aside class="watch"><h2>Tin cần chú ý</h2><ol id="watch"></ol><div id="next"></div></aside>
   </div>
   <div class="lead">
     <aside class="mkt" id="mkt"><h2>Chứng khoán Việt Nam</h2><p>Đang tải…</p></aside>
@@ -132,7 +138,7 @@ const CATS=[
 const VN=new Set(["VnExpress","CafeF","Vietstock","GenK"]);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const safeUrl=u=>/^https?:\/\//.test(u)?u:"#";
-let data=null,region="all",q="";
+let data=null,aiSum=null,region="all",q="";
 try{region=localStorage.getItem("nh-region")||"all"}catch(e){}
 const $=id=>document.getElementById(id);
 const fmtTime=d=>d.toLocaleString("vi-VN",{hour:"2-digit",minute:"2-digit",day:"2-digit",month:"2-digit"});
@@ -145,13 +151,20 @@ function srcLine(i){return `<div class="src"><b>${esc(i.src)}</b> · ${esc(ago(i
 function itemHTML(i){return `<li><h4><a href="${esc(safeUrl(i.u))}" target="_blank" rel="noopener">${esc(i.t)}</a></h4><p>${esc(i.s)}</p>${srcLine(i)}</li>`}
 function renderBrief(){const b=$("brief"),g=data&&data.digest;b.hidden=!g||!!view()||!!q;if(b.hidden)return;
  const by=Object.fromEntries(data.items.map(i=>[i.u,i])),srcs=new Set(data.items.map(i=>i.src)),m=data.market;
- let html=`<p>Đến ${esc(fmtTime(new Date(data.updated)))}, trang đã gom ${data.items.length} tin từ ${srcs.size} nguồn báo trong nước và quốc tế.</p>`;
- if(m&&m.idx&&m.idx[0]){const x=m.idx[0];html+=`<p>Phiên ${esc(m.date)}, VN-Index ${x.up?"tăng":"giảm"} ${esc(x.ch.replace(/^[+−-]/,""))} điểm (${esc(x.pct)}) ${x.up?"lên":"xuống"} ${esc(x.v)} điểm.</p>`}
- if(g.hot&&g.hot.length)html+=`<p>Chủ đề được nhiều báo nhắc tới, bấm để lọc:</p><div class="chips">${g.hot.map(t=>`<button data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>`;
- html+="<dl>"+CATS.map(c=>{const top=pick(c.k)[0],n=(g.cats&&g.cats[c.k]||{}).n??pick(c.k).length;
-  return `<dt><a href="#${c.h}">${esc(c.name)}</a></dt><dd>${n} tin${top?`. Mới nhất: <a href="${esc(safeUrl(top.u))}" target="_blank" rel="noopener">${esc(top.t)}</a>`:""}</dd>`}).join("")+"</dl>";
+ const ai=aiSum&&(Date.now()-new Date(aiSum.generated))<36*3600e3?aiSum:null;
+ let html="";
+ if(ai){html+=`<p class="by">Claude tóm tắt lúc ${esc(fmtTime(new Date(ai.generated)))}</p><p class="aih">${esc(ai.headline)}</p>`+
+   (ai.sections||[]).map(s=>`<p><b>${esc((CATS.find(c=>c.k===s.c)||{name:""}).name)}.</b> ${esc(s.text)}</p>`).join("")}
+ else{html+=`<p>Đến ${esc(fmtTime(new Date(data.updated)))}, trang đã gom ${data.items.length} tin từ ${srcs.size} nguồn báo trong nước và quốc tế.</p>`;
+  if(m&&m.idx&&m.idx[0]){const x=m.idx[0];html+=`<p>Phiên ${esc(m.date)}, VN-Index ${x.up?"tăng":"giảm"} ${esc(x.ch.replace(/^[+−-]/,""))} điểm (${esc(x.pct)}) ${x.up?"lên":"xuống"} ${esc(x.v)} điểm.</p>`}
+  html+="<dl>"+CATS.map(c=>{const top=pick(c.k)[0],n=(g.cats&&g.cats[c.k]||{}).n??pick(c.k).length;
+   return `<dt><a href="#${c.h}">${esc(c.name)}</a></dt><dd>${n} tin${top?`. Mới nhất: <a href="${esc(safeUrl(top.u))}" target="_blank" rel="noopener">${esc(top.t)}</a>`:""}</dd>`}).join("")+"</dl>"}
+ if(g.hot&&g.hot.length)html+=`<p style="margin-top:14px">Chủ đề được nhiều báo nhắc tới, bấm để lọc:</p><div class="chips">${g.hot.map(t=>`<button data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>`;
  $("sum").innerHTML=html;
- $("watch").innerHTML=(g.alerts||[]).map(a=>by[a.u]).filter(Boolean).map((i,k)=>`<li><span class="why">${esc(g.alerts.find(a=>a.u===i.u).why)}</span><h4><a href="${esc(safeUrl(i.u))}" target="_blank" rel="noopener">${esc(i.t)}</a></h4>${srcLine(i)}</li>`).join("")||'<li class="empty">Chưa có tin nổi bật.</li>';
+ const list=ai&&ai.watch&&ai.watch.length?ai.watch.map(w=>({...(by[w.u]||{}),...w})).filter(w=>w.t):(g.alerts||[]).map(a=>by[a.u]&&{...by[a.u],why:a.why}).filter(Boolean);
+ $("watch").innerHTML=(list.map(i=>`<li><span class="why">${esc(i.why)}</span><h4><a href="${esc(safeUrl(i.u))}" target="_blank" rel="noopener">${esc(i.t)}</a></h4>${srcLine(i)}</li>`).join("")||'<li class="empty">Chưa có tin nổi bật.</li>')
+;
+ $("next").innerHTML=ai&&ai.next&&ai.next.length?`<div class="next"><h3>Cần theo dõi tiếp</h3><ul>${ai.next.map(n=>`<li>${esc(n)}</li>`).join("")}</ul></div>`:"";
 }
 $("brief").addEventListener("click",e=>{const t=e.target.closest("button[data-t]");if(!t)return;$("q").value=t.dataset.t;q=t.dataset.t.toLowerCase();render();$("q").scrollIntoView({block:"start"})});
 function render(){
@@ -175,7 +188,8 @@ $("today").textContent=new Date().toLocaleDateString("vi-VN",{weekday:"long",day
 render();
 function load(){fetch("news.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{data=d;$("upd").textContent=fmtTime(new Date(d.updated));renderMarket();render()})
  .catch(()=>{if(!data)$("top").innerHTML='<p class="empty">Không tải được tin. Thử tải lại trang.</p>'})}
-load();setInterval(load,15*60*1000);
+function loadAi(){fetch("ai-summary.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(s=>{aiSum=s;render()}).catch(()=>{})}
+load();loadAi();setInterval(()=>{load();loadAi()},15*60*1000);
 }
 </script>
 </body>

@@ -1,0 +1,79 @@
+{
+ "generated": "2026-12-09T19:30:00+07:00",
+ "based_on": "2026-12-09T19:18:14+07:00",
+ "headline": "Chứng khoán Việt Nam bật tăng gần 30 điểm nhờ tin hoàn tất đàm phán thương mại với Mỹ; Trung Đông căng thẳng sau vụ Houthi tấn công Riyadh",
+ "sections": [
+  {
+   "c": "stk",
+   "text": "VN-Index tăng 29,02 điểm (+1,77%) lên 1.671,98, cắt chuỗi hai phiên giảm, sau khi Thủ tướng cho biết Việt Nam đã hoàn tất đàm phán Hiệp định Thương mại đối ứng với Mỹ. Khối ngoại quay lại mua ròng, dẫn đầu là VIC với 167 tỷ đồng; tự doanh công ty chứng khoán cũng mua ròng 159 tỷ đồng trên HoSE. Phiên trước đó (8/12), hai nhóm này bán ròng hơn 4.000 tỷ đồng."
+  },
+  {
+   "c": "fin",
+   "text": "Trong nước, phát hành trái phiếu doanh nghiệp tăng 69% theo VIS Rating. Quốc tế, nhà đầu tư chờ Fed ra quyết định lãi suất, thị trường trái phiếu Pháp biến động vì bất ổn chính trị, còn Spotify, Volkswagen và L&G tiếp tục cắt giảm nhân sự."
+  },
+  {
+   "c": "pol",
+   "text": "Houthi bắn tên lửa trúng tòa tháp Kingdom Tower ở Riyadh, ít nhất 13 người bị thương. Mỹ ra trừng phạt mới nhằm vào mạng lưới vận chuyển dầu Iran. Tại Israel, Quốc hội bãi bỏ cải cách tư pháp của ông Netanyahu, người đang kêu gọi biểu tình. Ở Ukraine, ông Putin tuyên bố sẽ chiếm toàn bộ Zaporizhzhia và Donetsk, trong khi Kyiv thay khoảng 50 chỉ huy cấp cao."
+  },
+  {
+   "c": "ai",
+   "text": "Chủ tịch Microsoft cảnh báo AI đang dần vượt tầm kiểm soát và kêu gọi luật an toàn ngay năm sau. Anthropic chặn dùng Claude để dò lỗ hổng mã hóa. Trong nước, Viettel đưa vào hoạt động hai trung tâm dữ liệu AI, còn TECHFEST 2026 và cuộc thi khởi nghiệp quốc gia cho thấy nhiều startup AI Việt."
+  }
+ ],
+ "watch": [
+  {
+   "u": "https://cafef.vn/thu-tuong-viet-nam-da-hoan-tat-dam-phan-hiep-dinh-thuong-mai-doi-ung-voi-hoa-ky-18826120914390059.chn",
+   "why": "Ảnh hưởng trực tiếp tới xuất khẩu và chứng khoán Việt Nam",
+   "t": "Thủ tướng: Việt Nam đã hoàn tất đàm phán Hiệp định Thương mại đối ứng với Hoa Kỳ",
+   "src": "CafeF",
+   "d": "2026-12-09T14:30:00+07:00"
+  },
+  {
+   "u": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0912-khoi-ngoai-quay-lai-mua-rong-1636-1522128.htm",
+   "why": "Khối ngoại đảo chiều mua ròng sau phiên bán ròng mạnh",
+   "t": "Nhịp đập Thị trường 09/12: Khối ngoại quay lại mua ròng",
+   "src": "Vietstock",
+   "d": "2026-12-09T16:57:00+07:00"
+  },
+  {
+   "u": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+   "why": "Fed sắp quyết định lãi suất, tác động tỷ giá và dòng vốn",
+   "t": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+   "src": "CNBC",
+   "d": "2026-12-09T12:00:02+00:00"
+  },
+  {
+   "u": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+   "why": "Xung đột Trung Đông leo thang, rủi ro cho giá dầu",
+   "t": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+   "src": "BBC",
+   "d": "2026-12-09T10:33:42+00:00"
+  },
+  {
+   "u": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
+   "why": "Trừng phạt dầu Iran có thể đẩy giá năng lượng",
+   "t": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
+   "src": "Al Jazeera",
+   "d": "2026-12-09T10:46:41+00:00"
+  },
+  {
+   "u": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss",
+   "why": "Chiến sự Ukraine có dấu hiệu leo thang",
+   "t": "Putin says Russia will take all of Zaporizhia, Donetsk regions",
+   "src": "Al Jazeera",
+   "d": "2026-12-09T11:33:10+00:00"
+  },
+  {
+   "u": "https://vnexpress.net/chu-tich-microsoft-ai-dang-dan-vuot-tam-kiem-soat-cua-chung-ta-5154057.html",
+   "why": "Xu hướng siết quản lý AI trên thế giới",
+   "t": "Chủ tịch Microsoft: 'AI đang dần vượt tầm kiểm soát của chúng ta'",
+   "src": "VnExpress",
+   "d": "2026-12-09T12:00:00+07:00"
+  }
+ ],
+ "next": [
+  "Nội dung chi tiết Hiệp định Thương mại đối ứng Việt Nam - Mỹ khi hai bên công bố",
+  "Quyết định lãi suất của Fed",
+  "Phiên 10/12: VN-Index có giữ được đà hồi phục và khối ngoại có tiếp tục mua ròng"
+ ]
+}
