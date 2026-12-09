@@ -15,7 +15,7 @@ from pathlib import Path
 VN_TZ = timezone(timedelta(hours=7))
 OUT = Path(__file__).resolve().parent.parent / "news.json"
 MAX_AGE = timedelta(hours=72)
-PER_CAT = 16
+PER_CAT = 24
 
 # (category, source, url, keyword filter or None)
 AI_WORDS = r"\bAI\b|trí tuệ nhân tạo|ChatGPT|OpenAI|Gemini|Claude|Anthropic|Nvidia|chip|robot|mô hình ngôn ngữ|dữ liệu"
@@ -31,6 +31,11 @@ FEEDS = [
     ("ai", "VnExpress", "https://vnexpress.net/rss/so-hoa.rss", AI_WORDS),
     ("ai", "GenK", "https://genk.vn/rss/ai.rss", None),
     ("ai", "TechCrunch", "https://techcrunch.com/category/artificial-intelligence/feed/", None),
+    ("ai", "Reuters", "https://news.google.com/rss/search?q=(AI+OR+%22artificial+intelligence%22)+site:reuters.com+when:2d&hl=en-US&gl=US&ceid=US:en", None),
+    ("ai", "MIT Tech Review", "https://www.technologyreview.com/topic/artificial-intelligence/feed", None),
+    ("ai", "The Verge", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", None),
+    ("ai", "Ars Technica", "https://arstechnica.com/ai/feed/", None),
+    ("ai", "Wired", "https://www.wired.com/feed/tag/ai/latest/rss", None),
     ("stk", "CafeF", "https://cafef.vn/thi-truong-chung-khoan.rss", None),
     ("stk", "Vietstock", "https://vietstock.vn/830/chung-khoan/co-phieu.rss", None),
     ("stk", "Vietstock", "https://vietstock.vn/1636/nhan-dinh-phan-tich/nhan-dinh-thi-truong.rss", None),
@@ -90,6 +95,8 @@ def read_feed(cat, src, url, kw):
     out = []
     for n in nodes[:30]:
         t = clean(text(n, "title"))
+        if src == "Reuters":
+            t = re.sub(r"\s+-\s+Reuters$", "", t)
         u = text(n, "link").strip()
         d = parse_date(text(n, "pubDate", "published", "updated", "date"))
         s = clean(text(n, "description", "summary"))
@@ -97,7 +104,7 @@ def read_feed(cat, src, url, kw):
             continue
         if kw and not re.search(kw, t + " " + s, re.I):
             continue
-        out.append({"c": cat, "src": src, "t": t, "u": u, "d": d.isoformat(), "s": s[:240], "_d": d})
+        out.append({"c": cat, "src": src, "t": t, "u": u, "d": d.isoformat(), "s": s[:500], "_d": d})
     return out
 
 
@@ -177,6 +184,102 @@ def _terms(it):
     return out
 
 
+# --- hot keywords: phrases that show up in many of today's headlines ---
+VI_STOP = set("""của và là có cho được với các những một trong người này đã sẽ không khi về từ theo tại đến ra lên
+sau trước hơn nhiều vào để như bị cũng thì mà nhưng đó nên rất vẫn còn đang hay hoặc phải nhất mới lại gì sao
+gần vừa đầu nay hôm thế nào ở bởi do qua giữa cùng nhau tới lần thêm chỉ chưa đây kia ai bao ông bà anh chị
+tôi chúng ta họ năm ngày tháng tuần giờ phút triệu tỷ nghìn đồng usd mỗi cả vì tin muốn sắp dần""".split())
+EN_STOP = set("""the a an and or of to in on for with from by at as is are was were be been has have had it its
+this that these those into over after before about amid than more most new says said say how why what who when
+will would could can may might not no but up out off down just now first last year years week day days their
+they them his her he she we our you your us after against under while also back make makes made get gets
+still being here there which where very much many some any all two three one five ten report reports""".split())
+
+
+def _now():
+    return datetime.now(timezone.utc)
+
+
+def _kw_units(it):
+    t = it["t"]
+    if it["src"] in ("VnExpress", "CafeF", "Vietstock", "GenK"):
+        syl = re.findall(r"[\wÀ-ỹ\-]+", t)
+        ok = [len(w) >= 2 and not w.isdigit() and w.lower() not in VI_STOP for w in syl]
+        out = set()
+        for n in (2, 3, 4):
+            for i in range(len(syl) - n + 1):
+                if all(ok[i:i + n]):
+                    out.add(" ".join(syl[i:i + n]))
+        return out
+    words = re.findall(r"[A-Za-z][A-Za-z\-']+", t)
+    out = set()
+    for w in words:
+        if w.lower() not in EN_STOP and len(w) >= 4 and w[0].isupper() or w.isupper() and len(w) >= 2:
+            out.add(w)
+    for a, b in zip(words, words[1:]):
+        if a.lower() not in EN_STOP and b.lower() not in EN_STOP and (len(a) > 2 or a.isupper()) and (len(b) > 2 or b.isupper()):
+            out.add(f"{a} {b}")
+    return out
+
+
+# "AI" alone says nothing: split AI news into concrete themes. r = what the page filters on.
+AI_ANY = r"\bAI\b|AI-|trí tuệ nhân tạo|OpenAI|ChatGPT|Anthropic|Claude|Gemini|LLM|chatbot"
+AI_THEMES = [
+    ("AI & an ninh mạng", r"hack|cyber|malware|security|an ninh mạng|bảo mật|tấn công mạng|lừa đảo|deepfake"),
+    ("AI agent", r"\bagents?\b|agentic|tác tử|đồng đội số"),
+    ("Trung tâm dữ liệu AI", r"data ?cent(?:er|re)|trung tâm dữ liệu|siêu máy tính|supercomputer"),
+    ("Chip AI", r"\bchips?\b|\bGPU|semiconductor|bán dẫn"),
+    ("AI & việc làm", r"\bjobs?\b|layoff|workers|việc làm|sa thải|cắt giảm nhân sự|lao động"),
+    ("Quản lý, kiểm soát AI", r"regulat|\blaws?\b|policy|policing|governance|kiểm soát|quản lý|luật|ban(?:s|ned)?\b"),
+    ("Đầu tư & cổ phiếu AI", r"bubble|jitters|stocks?|shares|valuation|invest|funding|raises|cổ phiếu|định giá|đầu tư|gọi vốn"),
+    ("Startup AI", r"startup|start-up|khởi nghiệp"),
+]
+
+
+def ai_themes(items):
+    out = []
+    for label, rx in AI_THEMES:
+        n = sum(1 for i in items if re.search(AI_ANY, i["t"] + " " + i["s"]) and re.search(rx, i["t"] + " " + i["s"], re.I))
+        if n >= 2:
+            out.append({"k": label, "n": n, "r": rx, "a": AI_ANY})
+    return out
+
+
+def _sub(a, b):
+    """True if word list a appears contiguously inside word list b."""
+    return any(b[i:i + len(a)] == a for i in range(len(b) - len(a) + 1))
+
+
+def hot_keywords(items, skip=(), n=14):
+    recent = [i for i in items if (_now() - _when(i)).total_seconds() < 86400]
+    count, forms = {}, {}
+    pool = recent if len(recent) >= 20 else items
+    for it in pool:
+        for u in _kw_units(it):
+            k = u.lower()
+            count[k] = count.get(k, 0) + 1
+            forms.setdefault(k, {}).setdefault(u, 0)
+            forms[k][u] += 1
+    skip = {s.lower() for s in skip} | {w.lower() for w in STOP} | {"vietstock daily", "việt nam", "chủ tịch", "quốc gia",
+        "tăng mạnh", "giảm mạnh", "bật tăng", "tài sản", "thủ tướng", "tổng thống", "cổ đông", "doanh nghiệp", "thị trường", "us", "uk", "ceo", "chứng khoán",
+        # "AI" alone is too broad: keep only specific AI phrases (company, product, topic)
+        "ai", "trí tuệ", "trí tuệ nhân tạo", "nhân tạo", "artificial intelligence", "generative ai", "ai model", "ai models",
+        "công nghệ", "the ai", "ai tạo sinh"}
+    cands = [k for k, c in count.items() if c >= 2 and k not in skip]
+    cands.sort(key=lambda k: (count[k] + 0.3 * k.count(" "), len(k)), reverse=True)
+    out = []
+    for k in cands:
+        kw = k.split()
+        if any(_sub(kw, o.split()) or _sub(o.split(), kw) for o in out):
+            continue
+        out.append(k)
+        if len(out) >= n:
+            break
+    words = [{"k": max(forms[k], key=forms[k].get), "n": count[k]} for k in out]
+    themes = sorted(ai_themes(pool), key=lambda x: -x["n"])[:4]
+    return sorted(themes + words, key=lambda x: -x["n"])[:n + len(themes) // 2]
+
+
 def build_digest(items, market, now):
     # hot terms: named in titles from at least two different sources
     srcs, count = {}, {}
@@ -223,7 +326,7 @@ def build_digest(items, market, now):
     for c in ("fin", "pol", "ai", "stk"):
         mine = [i for i in items if i["c"] == c]
         by_cat[c] = {"n": len(mine), "today": sum(1 for i in mine if _when(i).astimezone(VN_TZ).date() == today)}
-    return {"hot": hot, "alerts": picks, "cats": by_cat}
+    return {"hot": hot, "keywords": hot_keywords(items, hot), "alerts": picks, "cats": by_cat}
 
 
 def main():

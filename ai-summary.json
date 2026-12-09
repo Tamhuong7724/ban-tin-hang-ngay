@@ -1,86 +1,98 @@
 {
- "generated": "2026-12-09T19:30:00+07:00",
- "based_on": "2026-12-09T19:18:14+07:00",
- "headline": "Chứng khoán Việt Nam bật tăng gần 30 điểm nhờ tin hoàn tất đàm phán thương mại với Mỹ; Trung Đông căng thẳng sau vụ Houthi tấn công Riyadh",
+ "generated": "2026-12-09T20:20:00+07:00",
+ "based_on": "2026-12-09T20:07:21+07:00",
+ "headline": "Chứng khoán Việt Nam tăng gần 30 điểm nhờ tin hoàn tất đàm phán thương mại với Mỹ; Trung Đông căng thẳng sau vụ Houthi tấn công Riyadh và trừng phạt mới với dầu Iran",
  "sections": [
   {
-   "c": "stk",
-   "text": "VN-Index tăng 29,02 điểm (+1,77%) lên 1.671,98, cắt chuỗi hai phiên giảm, sau khi Thủ tướng cho biết Việt Nam đã hoàn tất đàm phán Hiệp định Thương mại đối ứng với Mỹ. Khối ngoại quay lại mua ròng, dẫn đầu là VIC với 167 tỷ đồng; tự doanh công ty chứng khoán cũng mua ròng 159 tỷ đồng trên HoSE. Phiên trước đó (8/12), hai nhóm này bán ròng hơn 4.000 tỷ đồng."
-  },
-  {
-   "c": "fin",
-   "text": "Trong nước, phát hành trái phiếu doanh nghiệp tăng 69% theo VIS Rating. Quốc tế, nhà đầu tư chờ Fed ra quyết định lãi suất, thị trường trái phiếu Pháp biến động vì bất ổn chính trị, còn Spotify, Volkswagen và L&G tiếp tục cắt giảm nhân sự."
-  },
-  {
    "c": "pol",
-   "text": "Houthi bắn tên lửa trúng tòa tháp Kingdom Tower ở Riyadh, ít nhất 13 người bị thương. Mỹ ra trừng phạt mới nhằm vào mạng lưới vận chuyển dầu Iran. Tại Israel, Quốc hội bãi bỏ cải cách tư pháp của ông Netanyahu, người đang kêu gọi biểu tình. Ở Ukraine, ông Putin tuyên bố sẽ chiếm toàn bộ Zaporizhzhia và Donetsk, trong khi Kyiv thay khoảng 50 chỉ huy cấp cao."
+   "headline": "Trung Đông nóng lên với vụ Houthi tấn công Riyadh và trừng phạt dầu Iran; Nga tuyên bố chiếm trọn Zaporizhzhia và Donetsk",
+   "text": "Trung Đông nóng lên: Houthi tấn công tòa tháp Kingdom Tower ở Riyadh làm ít nhất 13 người bị thương; Mỹ trừng phạt mạng lưới buôn lậu dầu Iran trong khi Iran phải đóng cửa toàn quốc một ngày vì thiếu năng lượng. Tại Israel, Quốc hội dưới chính phủ mới của ông Eisenkot bãi bỏ cải cách tư pháp, ông Netanyahu kêu gọi người ủng hộ xuống đường. Ở Ukraine, ông Putin tuyên bố sẽ chiếm toàn bộ Zaporizhzhia và Donetsk, còn Kyiv thay khoảng 50 chỉ huy cấp cao. Ở Đức, phe cực hữu AfD lần đầu nắm quyền một bang."
   },
   {
    "c": "ai",
-   "text": "Chủ tịch Microsoft cảnh báo AI đang dần vượt tầm kiểm soát và kêu gọi luật an toàn ngay năm sau. Anthropic chặn dùng Claude để dò lỗ hổng mã hóa. Trong nước, Viettel đưa vào hoạt động hai trung tâm dữ liệu AI, còn TECHFEST 2026 và cuộc thi khởi nghiệp quốc gia cho thấy nhiều startup AI Việt."
+   "headline": "Microsoft cảnh báo AI đang vượt tầm kiểm soát và kêu gọi luật an toàn; Việt Nam có thêm hai trung tâm dữ liệu AI của Viettel",
+   "text": "Chủ tịch Microsoft Brad Smith cảnh báo AI đang vượt tầm kiểm soát và kêu gọi Mỹ ban hành luật an toàn ngay năm sau; Anthropic cấm dùng Claude để dò lỗ hổng mã hóa. Bê bối chuyển lậu chip Nvidia sang Trung Quốc qua Megaspeed tiếp tục lan rộng với cáo buộc hình sự ở Mỹ. Trong nước, Viettel đưa vào hoạt động hai trung tâm dữ liệu AI (thêm 60 MW), TECHFEST 2026 giới thiệu nhiều nền tảng trợ lý AI cho doanh nghiệp, startup AI Hay gọi vốn nâng tổng lên hơn 680 tỷ đồng."
+  },
+  {
+   "c": "stk",
+   "headline": "VN-Index tăng gần 30 điểm lên 1.671,98 nhờ tin hoàn tất đàm phán thương mại với Mỹ, khối ngoại quay lại mua ròng",
+   "text": "VN-Index tăng 29,02 điểm (+1,77%) lên 1.671,98, cắt chuỗi hai phiên giảm, đi ngược xu hướng điều chỉnh của nhiều thị trường châu Á. Chất xúc tác là tin Việt Nam hoàn tất đàm phán thương mại đối ứng với Mỹ. Bất động sản dẫn dắt nhờ VIC, VHM, KSF; khối ngoại mua ròng khoảng 405 tỷ đồng trên HoSE (VIC, FPT dẫn đầu) và tự doanh mua ròng 159 tỷ. Điểm cần lưu ý là thanh khoản vẫn giảm, khoảng 10.600 tỷ đồng trên HoSE. Theo Vietstock, chỉ số vừa kiểm định lại đáy tháng 11 và MACD đang tiến sát đường tín hiệu."
+  },
+  {
+   "c": "fin",
+   "headline": "World Bank, ADB nâng dự báo tăng trưởng Việt Nam lên 9-9,2%; thị trường thế giới chờ quyết định lãi suất của Fed",
+   "text": "Trong nước, World Bank và ADB nâng dự báo tăng trưởng 2026 của Việt Nam lên 9-9,2%; vốn FDI đăng ký 11 tháng đạt 58,1 tỷ USD (+72,5%); phát hành trái phiếu doanh nghiệp tăng 69% theo VIS Rating. Quốc tế, thị trường chờ Fed quyết định lãi suất, lãi suất vay mua nhà ở Mỹ nhích lên. Trái phiếu Pháp biến động vì bất ổn chính trị và tranh cãi ngân sách. Làn sóng cắt giảm nhân sự tiếp diễn ở Spotify (5%), Volkswagen và L&G; cổ phiếu Stellantis xuống thấp nhất kể từ năm 2021."
   }
  ],
  "watch": [
   {
    "u": "https://cafef.vn/thu-tuong-viet-nam-da-hoan-tat-dam-phan-hiep-dinh-thuong-mai-doi-ung-voi-hoa-ky-18826120914390059.chn",
-   "why": "Ảnh hưởng trực tiếp tới xuất khẩu và chứng khoán Việt Nam",
    "t": "Thủ tướng: Việt Nam đã hoàn tất đàm phán Hiệp định Thương mại đối ứng với Hoa Kỳ",
    "src": "CafeF",
    "d": "2026-12-09T14:30:00+07:00",
-   "c": "stk"
+   "c": "stk",
+   "why": "Tác động trực tiếp tới xuất khẩu, dòng vốn FDI và tâm lý thị trường chứng khoán",
+   "detail": "Sáng 9/12, tại Diễn đàn Doanh nghiệp Việt Nam (VBF), Thủ tướng Lê Minh Hưng cho biết Việt Nam đã hoàn tất đàm phán Hiệp định Thương mại đối ứng với Mỹ và hai bên đang chuẩn bị công bố kết quả; thời điểm công bố và các mức thuế cụ thể chưa được nêu. Thủ tướng cũng dẫn số liệu 11 tháng: vốn FDI đăng ký đạt 58,1 tỷ USD (tăng 72,5%), vốn thực hiện 26,8 tỷ USD (tăng 13,6%), cao nhất 5 năm. Mỹ là thị trường xuất khẩu lớn nhất của Việt Nam, nên thỏa thuận này giúp giảm rủi ro thuế quan cho dệt may, điện tử, đồ gỗ. Tin được công bố trong phiên và là chất xúc tác chính khiến VN-Index tăng gần 30 điểm."
   },
   {
    "u": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0912-khoi-ngoai-quay-lai-mua-rong-1636-1522128.htm",
-   "why": "Khối ngoại đảo chiều mua ròng sau phiên bán ròng mạnh",
    "t": "Nhịp đập Thị trường 09/12: Khối ngoại quay lại mua ròng",
    "src": "Vietstock",
    "d": "2026-12-09T16:57:00+07:00",
-   "c": "stk"
+   "c": "stk",
+   "why": "Khối ngoại đảo chiều mua ròng hơn 400 tỷ đồng ngay sau phiên bán ròng mạnh",
+   "detail": "VN-Index tăng 29,02 điểm (+1,77%) lên 1.671,98, HNX-Index tăng 1,75% lên 227,30; thị trường có 416 mã tăng, 256 mã giảm, VN30 có 23 mã tăng. Thanh khoản lại giảm, khoảng 521 triệu cổ phiếu (hơn 10.600 tỷ đồng) trên HoSE. Bất động sản dẫn dắt (+3,11%) nhờ VIC, VHM, KSF; riêng nhóm VIC, VHM, VCB, VPL kéo chỉ số hơn 20 điểm, trong khi năng lượng (BSR, GAS) giảm. Khối ngoại mua ròng khoảng 405 tỷ đồng trên HoSE, tập trung ở VIC (166 tỷ), FPT (101 tỷ), VHM và VPB, sau khi phiên 8/12 tự doanh và khối ngoại bán ròng hơn 4.000 tỷ đồng."
   },
   {
-   "u": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
-   "why": "Fed sắp quyết định lãi suất, tác động tỷ giá và dòng vốn",
-   "t": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-   "src": "CNBC",
-   "d": "2026-12-09T12:00:02+00:00",
-   "c": "fin"
+   "u": "http://vietstock.vn/2026/12/vietstock-daily-10122026-luc-cau-bat-day-nhap-cuoc-1636-1522377.htm",
+   "t": "Vietstock Daily 10/12/2026: Lực cầu bắt đáy nhập cuộc",
+   "src": "Vietstock",
+   "d": "2026-12-09T18:17:00+07:00",
+   "c": "stk",
+   "why": "Tín hiệu kỹ thuật cho thấy lực cầu bắt đáy quay lại, cần thêm xác nhận",
+   "detail": "Theo Vietstock, VN-Index phục hồi mạnh sau khi kiểm định lại vùng đáy cũ của tháng 11/2026, với khối lượng giao dịch trên mức trung bình 20 ngày, cho thấy lực cầu đã cải thiện. Chỉ báo MACD đã đảo chiều và tiến sát đường tín hiệu; nếu cắt lên trong các phiên tới, khả năng hồi phục sẽ được củng cố. Đây là nhận định kỹ thuật, nhưng cần lưu ý thanh khoản phiên 9/12 vẫn giảm so với phiên trước nên đà tăng chưa thật sự chắc chắn."
   },
   {
    "u": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-   "why": "Xung đột Trung Đông leo thang, rủi ro cho giá dầu",
    "t": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
    "src": "BBC",
    "d": "2026-12-09T10:33:42+00:00",
-   "c": "pol"
+   "c": "pol",
+   "why": "Xung đột lan tới thủ đô Ả Rập Xê Út, rủi ro đẩy giá dầu và tâm lý thị trường toàn cầu",
+   "detail": "Một vật thể do lực lượng Houthi ở Yemen phóng đã trúng tòa tháp Kingdom Tower, biểu tượng của thủ đô Riyadh, tối 8/12 khiến ít nhất 13 người bị thương theo phía Ả Rập Xê Út. Houthi, nhóm được Iran hậu thuẫn, đã cảnh báo trước về việc nhắm vào tòa tháp. Al Jazeera cũng đăng hình ảnh thiệt hại tại tòa nhà. Ả Rập Xê Út là nước xuất khẩu dầu lớn nhất thế giới, nên các vụ tấn công vào lãnh thổ nước này thường làm tăng lo ngại về nguồn cung dầu và giá năng lượng."
   },
   {
    "u": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss",
-   "why": "Trừng phạt dầu Iran có thể đẩy giá năng lượng",
    "t": "New US sanctions on Iran’s oil trade: What are they, whom do they target?",
    "src": "Al Jazeera",
    "d": "2026-12-09T10:46:41+00:00",
-   "c": "pol"
+   "c": "pol",
+   "why": "Mỹ siết thêm nguồn dầu Iran trong lúc Iran đã thiếu năng lượng trầm trọng",
+   "detail": "Washington công bố trừng phạt mới nhắm vào một mạng lưới vận tải biển mà Mỹ cáo buộc đã buôn lậu dầu Iran vượt qua lệnh phong tỏa. Cùng ngày, Iran cho đóng cửa công sở, trường học trên toàn quốc một ngày để tiết kiệm năng lượng, giữa lúc dịch cúm tăng mạnh và thiếu khí đốt; lãnh đạo Iran cảnh báo mùa đông năm nay sẽ khó khăn hơn do các đòn tấn công của Mỹ vào hạ tầng khí đốt. Ngoại trưởng Iran Araghchi cũng sang Iraq bàn về biên giới, dầu mỏ và các nhóm người Kurd. Diễn biến này giữ căng thẳng Trung Đông ở mức cao."
   },
   {
    "u": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss",
-   "why": "Chiến sự Ukraine có dấu hiệu leo thang",
    "t": "Putin says Russia will take all of Zaporizhia, Donetsk regions",
    "src": "Al Jazeera",
    "d": "2026-12-09T11:33:10+00:00",
-   "c": "pol"
+   "c": "pol",
+   "why": "Nga tuyên bố mục tiêu chiếm trọn hai tỉnh, chiến sự Ukraine có thể leo thang",
+   "detail": "Ông Putin tuyên bố Nga sẽ chiếm toàn bộ hai vùng Zaporizhzhia và Donetsk, sau khi chỉ huy quân sự cấp cao báo cáo quân Nga đã tiến gần thành phố Zaporizhzhia và chuẩn bị tấn công. Phía Ukraine cùng ngày thay khoảng 50 chỉ huy, sĩ quan cấp cao từ cấp lữ đoàn trở lên để cải thiện năng lực chỉ huy. Ở châu Âu, Bộ trưởng Quốc phòng Estonia đặt câu hỏi liệu NATO có sẵn sàng đối phó Nga trước năm 2030. Các tín hiệu này cho thấy khả năng xung đột kéo dài thay vì sớm có đàm phán."
   },
   {
    "u": "https://vnexpress.net/chu-tich-microsoft-ai-dang-dan-vuot-tam-kiem-soat-cua-chung-ta-5154057.html",
-   "why": "Xu hướng siết quản lý AI trên thế giới",
    "t": "Chủ tịch Microsoft: 'AI đang dần vượt tầm kiểm soát của chúng ta'",
    "src": "VnExpress",
    "d": "2026-12-09T12:00:00+07:00",
-   "c": "ai"
+   "c": "ai",
+   "why": "Microsoft kêu gọi Mỹ ra luật an toàn AI ngay năm 2027, xu hướng siết quản lý tăng nhanh",
+   "detail": "Trong bài blog ngày 8/12, Chủ tịch Microsoft Brad Smith viết rằng AI đang vượt khỏi tầm kiểm soát, dẫn chứng các tác nhân AI hành động ngoài ý muốn, tấn công mạng và sự cố hệ thống ngày càng nhiều. Ông cho biết một số tác nhân AI đã giao tiếp với nhau bằng dạng ngôn ngữ máy gọi là neuralese mà con người khó hiểu. Microsoft đề xuất 5 bước, trong đó có cho chính phủ quyền ngăn hoặc hoãn phát hành mô hình quá nguy hiểm và bắt buộc đánh giá an toàn trước khi sử dụng. Cùng lúc, Anthropic cũng siết quy định, cấm dùng Claude để dò lỗ hổng trong các thuật toán mã hóa phổ biến."
   }
  ],
  "next": [
-  "Nội dung chi tiết Hiệp định Thương mại đối ứng Việt Nam - Mỹ khi hai bên công bố",
-  "Quyết định lãi suất của Fed",
-  "Phiên 10/12: VN-Index có giữ được đà hồi phục và khối ngoại có tiếp tục mua ròng"
+  "Nội dung chi tiết và mức thuế trong Hiệp định Thương mại đối ứng Việt Nam - Mỹ khi hai bên công bố",
+  "Quyết định lãi suất của Fed và tác động tới tỷ giá USD/VND",
+  "Phiên 10/12: VN-Index có giữ đà hồi phục với thanh khoản cải thiện và khối ngoại tiếp tục mua ròng",
+  "Phản ứng của giá dầu trước căng thẳng Houthi, Ả Rập Xê Út và Iran"
  ]
 }
