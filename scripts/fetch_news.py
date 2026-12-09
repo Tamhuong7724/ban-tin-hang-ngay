@@ -139,6 +139,93 @@ def find_market(items):
     return None
 
 
+# ---------- Daily digest: hot topics and stories worth attention ----------
+TOPICS = [
+    ("Thị trường chứng khoán", r"VN-Index|HNX-Index|khối ngoại|thị trường chứng khoán|S&P 500|Nasdaq|Dow Jones|stock market|sell-off|bán tháo", 3),
+    ("Kinh tế Việt Nam", r"Việt Nam\W+(?:Mỹ|Hoa Kỳ)|thương mại đối ứng|GDP|tăng trưởng kinh tế|dự báo tăng trưởng|Thủ tướng", 3),
+    ("Lãi suất, tiền tệ", r"lãi suất|tỷ giá|\bFed\b|interest rate|lạm phát|inflation|central bank|ngân hàng nhà nước", 3),
+    ("Thương mại", r"thuế quan|tariff|trade deal|trade war|xuất khẩu|export", 2),
+    ("Xung đột", r"chiến sự|chiến tranh|\bwar\b|tấn công|attack|tên lửa|missile|projectile|Houthi|Ukraine|Zaporizh|Donetsk|Gaza|Hezbollah|quân sự|military|troops", 3),
+    ("Chính trị", r"chính phủ|Quốc hội|government|election|bầu cử|trừng phạt|sanction|Knesset|parliament", 2),
+    ("Vàng, dầu, tiền số", r"giá vàng|\bgold\b|Bitcoin|tiền số|crypto|giá dầu|\boil\b|khí đốt", 2),
+    ("Trái phiếu", r"trái phiếu|\bbonds?\b", 1),
+    ("AI", r"\bAI\b|OpenAI|ChatGPT|Nvidia|Anthropic|Claude|Gemini|trí tuệ nhân tạo", 1),
+]
+GENERIC = {"Mỹ", "Trung Quốc", "Australia", "Việt", "Hoa"}
+STOP = set("""The This That What Why How When Who Weekly Interesting Một Những Các Vì Tại Sao Từ Khi Theo Phát Tin
+Mẹ Bên Chủ Nhịp Top Đọc Trung Cổ Quốc Thủ Bộ Tổng Phó Ông Bà Hai Ba Ngày Tháng Năm Phiên Giá Việt Nam""".split())
+ALIAS = {"Nga": "Nga", "Russia": "Nga", "Russian": "Nga", "Putin": "Nga", "Mỹ": "Mỹ", "US": "Mỹ", "Hoa": "Mỹ",
+         "Israel": "Israel", "Israeli": "Israel", "Netanyahu": "Israel", "Knesset": "Israel",
+         "Iran": "Iran", "Iranian": "Iran", "Houthi": "Houthi", "Houthis": "Houthi",
+         "Ukraine": "Ukraine", "Ukrainian": "Ukraine", "Nvidia": "Nvidia", "Microsoft": "Microsoft",
+         "VN-Index": "VN-Index", "Bitcoin": "Bitcoin", "Fed": "Fed", "Trung": "Trung Quốc", "China": "Trung Quốc", "Chinese": "Trung Quốc",
+         "Khối": "Khối ngoại", "Claude": "Anthropic", "Anthropic": "Anthropic", "OpenAI": "OpenAI", "ChatGPT": "OpenAI"}
+
+
+def _when(it):
+    return it.get("_d") or parse_date(it["d"])
+
+
+def _terms(it):
+    words = re.findall(r"[A-ZĐ][\w\-]+", it["t"])
+    out = set()
+    for i, w in enumerate(words):
+        if w in ALIAS:
+            out.add(ALIAS[w])
+        elif i > 0 and len(w) > 2 and w not in STOP and not it["t"].startswith(w):
+            out.add(w)
+    return out
+
+
+def build_digest(items, market, now):
+    # hot terms: named in titles from at least two different sources
+    srcs, count = {}, {}
+    for it in items:
+        for t in _terms(it):
+            srcs.setdefault(t, set()).add(it["src"])
+            count[t] = count.get(t, 0) + 1
+    hot = sorted((t for t in srcs if t not in GENERIC and len(srcs[t]) >= 2 and count[t] >= 2),
+                 key=lambda t: (len(srcs[t]), count[t]), reverse=True)[:8]
+
+    scored = []
+    for it in items:
+        txt = it["t"] + " " + it["s"]
+        tags = [(lab, w) for lab, rx, w in TOPICS if re.search(rx, txt, re.I)]
+        tags.sort(key=lambda x: -x[1])
+        mine = [t for t in hot if t in _terms(it)]
+        age = (now - _when(it)).total_seconds() / 3600
+        score = sum(w for _, w in tags[:2]) + 2 * min(len(mine), 2) + (2 if age <= 6 else 1 if age <= 12 else 0)
+        if mine:
+            why = f"Nhiều báo cùng đưa tin: {mine[0]}"
+        elif tags:
+            why = tags[0][0]
+        else:
+            why = "Tin mới"
+        scored.append((score, -age, it, why, mine[:1]))
+    scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
+
+    picks, per_cat, used = [], {}, set()
+    for cap in (1, 2):
+        for score, _, it, why, mine in scored:
+            if len(picks) >= 7:
+                break
+            if any(p["u"] == it["u"] for p in picks):
+                continue
+            if per_cat.get(it["c"], 0) >= cap or (mine and mine[0] in used):
+                continue
+            per_cat[it["c"]] = per_cat.get(it["c"], 0) + 1
+            used.update(mine)
+            picks.append({"u": it["u"], "why": why, "score": score})
+    picks.sort(key=lambda p: -p.pop("score"))
+
+    today = now.astimezone(VN_TZ).date()
+    by_cat = {}
+    for c in ("fin", "pol", "ai", "stk"):
+        mine = [i for i in items if i["c"] == c]
+        by_cat[c] = {"n": len(mine), "today": sum(1 for i in mine if _when(i).astimezone(VN_TZ).date() == today)}
+    return {"hot": hot, "alerts": picks, "cats": by_cat}
+
+
 def main():
     now = datetime.now(timezone.utc)
     all_items, errors = [], []
@@ -175,10 +262,11 @@ def main():
         return 0
 
     market = find_market([i for i in all_items if i["c"] in ("stk", "fin")]) or old.get("market")
+    digest = build_digest(items, market, now)
     for i in items:
         i.pop("_d", None)
     data = {"updated": now.astimezone(VN_TZ).isoformat(timespec="seconds"),
-            "market": market, "failed": errors, "items": items}
+            "market": market, "digest": digest, "failed": errors, "items": items}
     OUT.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"wrote {len(items)} items, market={'yes' if market else 'no'}, failed={errors}")
     return 0
