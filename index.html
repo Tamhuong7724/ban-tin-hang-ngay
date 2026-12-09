@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bản tin hằng ngày</title>
+<meta name="claude:search" content="Trang tin tức tổng hợp hằng ngày bằng tiếng Việt, gom tin từ các báo trong nước và quốc tế theo bốn mảng: tài chính, chính trị và chiến sự, AI, chứng khoán Việt Nam. Người đọc chọn mảng, lọc tin trong nước hoặc quốc tế, tìm theo từ khóa và bấm để đọc bài gốc. Trình bày như trang nhất một tờ báo, có ô chỉ số VN-Index ở đầu trang, dùng tốt trên điện thoại và máy tính.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Noto+Serif:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm newsroom, a paper you skim over coffee
+   IDEA: the front page of a Vietnamese daily, masthead, rules, columns
+   PICTURE: the market box with VN-Index set large beside the lead story
+   COLOUR and TYPE: newsprint white / ink night, one masthead red, green-red only for prices; Noto Serif heads, Be Vietnam Pro text
+   LAYOUT: masthead, sticky section tabs, lead row, then four ruled columns that stack on a phone */
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfaf7,#121214);--paper:light-dark(#ffffff,#1b1b1f);--ink:light-dark(#141414,#ecebe7);
+--mute:light-dark(#5f5f5f,#a4a3a0);--rule:light-dark(#dcd9d2,#33333a);--red:light-dark(#b3121f,#ff5a5f);
+--up:light-dark(#0b7a3b,#3ad07a);--down:light-dark(#c0222c,#ff6b6b);--chip:light-dark(#f1eee8,#26262c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+header.mast{border-bottom:3px double var(--ink);padding:22px 0 14px}
+.mrow{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+h1{font:700 clamp(32px,6vw,52px)/1.05 "Noto Serif",Georgia,serif;margin:0;letter-spacing:-.01em}
+h1 span{color:var(--red)}
+.meta{color:var(--mute);font-size:14px;text-align:right}
+.meta b{color:var(--ink);font-weight:600}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+.tabrow{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabrow a{flex:none;padding:12px 14px;min-height:44px;font-weight:500;color:var(--mute);border-bottom:3px solid transparent;white-space:nowrap}
+.tabrow a[aria-current=page]{color:var(--ink);border-color:var(--red)}
+.tabrow a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:14px 0}
+.seg{display:flex;background:var(--chip);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;color:var(--mute);font:500 14px/1 inherit;font-family:inherit;padding:0 14px;min-height:38px;border-radius:999px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--paper);color:var(--ink);box-shadow:0 1px 3px #0002}
+.tools input{flex:1 1 220px;font:16px inherit;font-family:inherit;padding:9px 14px;min-height:44px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);color:var(--ink)}
+.lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px;padding:8px 0 26px;border-bottom:1px solid var(--ink)}
+.mkt{background:var(--paper);border:1px solid var(--rule);border-top:4px solid var(--red);padding:18px 20px}
+.mkt h2{font:600 14px/1.3 inherit;margin:0 0 10px;color:var(--mute)}
+.ix{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:8px 0;border-bottom:1px solid var(--rule);flex-wrap:wrap}
+.ix:last-of-type{border:0}
+.ix .n{font-weight:600}
+.ix .v{font:700 clamp(28px,4.4vw,40px)/1 "Noto Serif",serif;white-space:nowrap}
+.ix .c{font-weight:600;white-space:nowrap}
+.up{color:var(--up)}.down{color:var(--down)}
+.mkt p{font-size:14px;color:var(--mute);margin:10px 0 0}
+.mkt p a{text-decoration:underline}
+.top .kick{color:var(--red);font-weight:600;font-size:14px}
+.top h2{font:700 clamp(26px,3.4vw,38px)/1.12 "Noto Serif",serif;margin:6px 0 10px;text-wrap:balance}
+.top h2 a:hover{text-decoration:underline}
+.top p{margin:0 0 10px;font-size:17px;max-width:62ch}
+.src{font-size:13px;color:var(--mute)}
+.src b{color:var(--ink);font-weight:600}
+.en{display:inline-block;font-size:12px;border:1px solid var(--rule);border-radius:4px;padding:0 5px;margin-left:6px;color:var(--mute)}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.cols>section{padding:20px 18px 28px;border-right:1px solid var(--rule)}
+.cols>section:first-child{padding-left:0}.cols>section:last-child{border:0;padding-right:0}
+.cols.one{grid-template-columns:minmax(0,1fr)}
+.cols.one>section{padding:20px 0;border:0}
+.cols.one ol{columns:2 320px;column-gap:40px}
+section h3{font:700 22px/1.2 "Noto Serif",serif;margin:0 0 4px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+section h3 a{font:500 13px "Be Vietnam Pro",sans-serif;color:var(--red);white-space:nowrap}
+ol{list-style:none;margin:0;padding:0}
+li{break-inside:avoid;padding:12px 0;border-top:1px solid var(--rule)}
+li h4{font:600 17px/1.35 "Noto Serif",serif;margin:0 0 4px}
+li h4 a:hover{text-decoration:underline}
+li p{margin:0 0 6px;font-size:15px;color:var(--mute)}
+.empty{color:var(--mute);padding:20px 0}
+footer{border-top:3px double var(--ink);margin-top:24px;padding:18px 0 40px;font-size:14px;color:var(--mute)}
+footer p{margin:4px 0;max-width:80ch}
+@media(max-width:1000px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.cols>section:nth-child(2){border:0;padding-right:0}.cols>section:nth-child(3){padding-left:0}}
+@media(max-width:700px){.lead{grid-template-columns:minmax(0,1fr);gap:18px}.cols{grid-template-columns:minmax(0,1fr)}.cols>section{padding:18px 0;border:0;border-top:2px solid var(--ink)}.meta{text-align:left}}
+@media(prefers-reduced-motion:no-preference){li{animation:in .35s ease both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+</style>
+</head>
+<body>
+<header class="wrap mast">
+  <div class="mrow">
+    <h1>Bản tin <span>hằng ngày</span></h1>
+    <div class="meta"><div id="today">Đang tải tin…</div><div>Cập nhật lúc <b id="upd">–</b></div></div>
+  </div>
+</header>
+<nav class="tabs" aria-label="Chuyên mục"><div class="wrap tabrow" id="tabs"></div></nav>
+<main class="wrap">
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Phạm vi">
+      <button data-r="all" aria-pressed="true">Tất cả</button>
+      <button data-r="vn" aria-pressed="false">Trong nước</button>
+      <button data-r="intl" aria-pressed="false">Quốc tế</button>
+    </div>
+    <input id="q" type="search" placeholder="Tìm tin, ví dụ: Nvidia, VN-Index, Iran" aria-label="Tìm tin">
+  </div>
+  <div class="lead">
+    <aside class="mkt" id="mkt"><h2>Chứng khoán Việt Nam</h2><p>Đang tải…</p></aside>
+    <article class="top" id="top"></article>
+  </div>
+  <div class="cols" id="cols"></div>
+</main>
+<footer class="wrap">
+  <p>Nguồn: VnExpress, CafeF, Vietstock, GenK, BBC, CNBC, Al Jazeera, TechCrunch. Trang tự lấy tin mới mỗi giờ. Mỗi tiêu đề dẫn tới bài gốc; tin quốc tế giữ nguyên tiếng Anh và có nhãn EN.</p>
+  <p>Trang là bản tổng hợp tại thời điểm cập nhật ghi ở đầu trang, không phải khuyến nghị đầu tư.</p>
+</footer>
+<script>
+{
+const CATS=[
+ {k:"fin",h:"tai-chinh",name:"Tài chính",full:"Tài chính Việt Nam & thế giới"},
+ {k:"pol",h:"the-gioi",name:"Chính trị & chiến sự",full:"Biến động chính trị & chiến tranh"},
+ {k:"ai",h:"ai",name:"AI",full:"AI toàn cầu & Việt Nam"},
+ {k:"stk",h:"chung-khoan",name:"Chứng khoán",full:"Biến động chứng khoán Việt Nam"}];
+const VN=new Set(["VnExpress","CafeF","Vietstock","GenK"]);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const safeUrl=u=>/^https?:\/\//.test(u)?u:"#";
+let data=null,region="all",q="";
+try{region=localStorage.getItem("nh-region")||"all"}catch(e){}
+const $=id=>document.getElementById(id);
+const fmtTime=d=>d.toLocaleString("vi-VN",{hour:"2-digit",minute:"2-digit",day:"2-digit",month:"2-digit"});
+function ago(iso){const d=new Date(iso),m=Math.round((Date.now()-d)/60000);
+ if(isNaN(m))return"";if(m<60)return Math.max(m,1)+" phút trước";const h=Math.round(m/60);if(h<24)return h+" giờ trước";return fmtTime(d)}
+function view(){const h=location.hash.slice(1);return CATS.find(c=>c.h===h)||null}
+function pick(cat){return data.items.filter(i=>(!cat||i.c===cat)&&(region==="all"||(region==="vn")===VN.has(i.src))
+ &&(!q||(i.t+" "+i.s+" "+i.src).toLowerCase().includes(q))).sort((a,b)=>new Date(b.d)-new Date(a.d))}
+function srcLine(i){return `<div class="src"><b>${esc(i.src)}</b> · ${esc(ago(i.d))}${VN.has(i.src)?"":'<span class="en">EN</span>'}</div>`}
+function itemHTML(i){return `<li><h4><a href="${esc(safeUrl(i.u))}" target="_blank" rel="noopener">${esc(i.t)}</a></h4><p>${esc(i.s)}</p>${srcLine(i)}</li>`}
+function render(){
+ const v=view();
+ $("tabs").innerHTML=[{h:"",name:"Trang nhất"},...CATS].map(c=>`<a href="#${c.h||"trang-nhat"}" ${(v?v.h===c.h:!c.h)?'aria-current="page"':""}>${esc(c.name)}</a>`).join("");
+ document.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r===region));
+ if(!data)return;
+ const pool=pick(v&&v.k), lead=(v?pool:pick("fin").concat(pick("pol")).sort((a,b)=>new Date(b.d)-new Date(a.d)))[0]||pool[0];
+ $("top").innerHTML=lead?`<div class="kick">${esc((CATS.find(c=>c.k===lead.c)||{}).full||"")}</div><h2><a href="${esc(safeUrl(lead.u))}" target="_blank" rel="noopener">${esc(lead.t)}</a></h2><p>${esc(lead.s)}</p>${srcLine(lead)}`:'<p class="empty">Không có tin khớp bộ lọc.</p>';
+ const cols=$("cols");cols.className="cols"+(v?" one":"");
+ cols.innerHTML=(v?[v]:CATS).map(c=>{let list=pick(c.k).filter(i=>i!==lead);if(!v)list=list.slice(0,6);
+  return `<section><h3>${esc(v?c.full:c.name)}${v?"":`<a href="#${c.h}">Xem hết</a>`}</h3>${list.length?`<ol>${list.map(itemHTML).join("")}</ol>`:'<p class="empty">Không có tin khớp bộ lọc.</p>'}</section>`}).join("");
+}
+function renderMarket(){const m=data.market;if(!m){$("mkt").innerHTML="<h2>Chứng khoán Việt Nam</h2><p>Chưa có số liệu phiên gần nhất.</p>";return}
+ $("mkt").innerHTML=`<h2>Chứng khoán Việt Nam · phiên ${esc(m.date)}</h2>`+m.idx.map(x=>`<div class="ix"><span class="n">${esc(x.n)}</span><span class="v">${esc(x.v)}</span><span class="c ${x.up?"up":"down"}">${x.up?"▲":"▼"} ${esc(x.ch)} (${esc(x.pct)})</span></div>`).join("")+`<p>${esc(m.note)} <a href="${esc(safeUrl(m.u))}" target="_blank" rel="noopener">Nguồn: ${esc(m.src)}</a></p>`}
+document.querySelector(".seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;region=b.dataset.r;try{localStorage.setItem("nh-region",region)}catch(_){}render()});
+$("q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();render()});
+addEventListener("hashchange",()=>{render();scrollTo({top:0})});
+$("today").textContent=new Date().toLocaleDateString("vi-VN",{weekday:"long",day:"numeric",month:"numeric",year:"numeric"});
+render();
+function load(){fetch("news.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{data=d;$("upd").textContent=fmtTime(new Date(d.updated));renderMarket();render()})
+ .catch(()=>{if(!data)$("top").innerHTML='<p class="empty">Không tải được tin. Thử tải lại trang.</p>'})}
+load();setInterval(load,15*60*1000);
+}
+</script>
+</body>
+</html>
