@@ -154,10 +154,10 @@ footer p{margin:4px 0;max-width:80ch}
 <script>
 {
 const CATS=[
- {k:"stk",h:"chung-khoan",name:"Chứng khoán",full:"Chứng khoán Việt Nam"},
- {k:"fin",h:"tai-chinh",name:"Tài chính",full:"Tài chính Việt Nam & thế giới"},
  {k:"pol",h:"the-gioi",name:"Chính trị & chiến sự",full:"Chính trị & chiến tranh"},
- {k:"ai",h:"ai",name:"AI",full:"AI toàn cầu & Việt Nam"}];
+ {k:"ai",h:"ai",name:"AI",full:"AI toàn cầu & Việt Nam"},
+ {k:"stk",h:"chung-khoan",name:"Chứng khoán",full:"Chứng khoán Việt Nam"},
+ {k:"fin",h:"tai-chinh",name:"Tài chính",full:"Tài chính Việt Nam & thế giới"}];
 const VN=new Set(["VnExpress","CafeF","Vietstock","GenK"]);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const safeUrl=u=>/^https?:\/\//.test(u||"")?u:"#";
