@@ -31,6 +31,16 @@ FEEDS = [
     ("ai", "VnExpress", "https://vnexpress.net/rss/so-hoa.rss", AI_WORDS),
     ("ai", "GenK", "https://genk.vn/rss/ai.rss", None),
     ("ai", "TechCrunch", "https://techcrunch.com/category/artificial-intelligence/feed/", None),
+    ("ai", "Reuters", "https://news.google.com/rss/search?q=(AI+OR+%22artificial+intelligence%22)+site:reuters.com+when:2d&hl=en-US&gl=US&ceid=US:en", None),
+    ("ai", "MIT Tech Review", "https://www.technologyreview.com/topic/artificial-intelligence/feed", None),
+    ("ai", "The Verge", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", None),
+    ("ai", "Ars Technica", "https://arstechnica.com/ai/feed/", None),
+    ("ai", "Wired", "https://www.wired.com/feed/tag/ai/latest/rss", None),
+    ("ai", "OpenAI", "https://openai.com/news/rss.xml", None),
+    ("ai", "Google AI", "https://blog.google/technology/ai/rss/", None),
+    ("ai", "VietnamNet", "https://vietnamnet.vn/rss/cong-nghe.rss", AI_WORDS),
+    ("ai", "Tuổi Trẻ", "https://tuoitre.vn/rss/nhip-song-so.rss", AI_WORDS),
+    ("ai", "Dân trí", "https://dantri.com.vn/rss/cong-nghe.rss", AI_WORDS),
     ("stk", "CafeF", "https://cafef.vn/thi-truong-chung-khoan.rss", None),
     ("stk", "Vietstock", "https://vietstock.vn/830/chung-khoan/co-phieu.rss", None),
     ("stk", "Vietstock", "https://vietstock.vn/1636/nhan-dinh-phan-tich/nhan-dinh-thi-truong.rss", None),
@@ -90,6 +100,8 @@ def read_feed(cat, src, url, kw):
     out = []
     for n in nodes[:30]:
         t = clean(text(n, "title"))
+        if src == "Reuters":
+            t = re.sub(r"\s+-\s+Reuters$", "", t)
         u = text(n, "link").strip()
         d = parse_date(text(n, "pubDate", "published", "updated", "date"))
         s = clean(text(n, "description", "summary"))

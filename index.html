@@ -163,7 +163,7 @@ footer p{margin:4px 0;max-width:80ch}
  <div class="cols" id="cols"></div>
 </main>
 <footer class="wrap">
- <p>Nguồn: VnExpress, CafeF, Vietstock, GenK, BBC, CNBC, Al Jazeera, TechCrunch. Tin tự cập nhật mỗi giờ; bấm vào tiêu đề để đọc bài gốc. Tin quốc tế giữ nguyên tiếng Anh (nhãn EN).</p>
+ <p>Nguồn: VnExpress, CafeF, Vietstock, GenK, VietnamNet, Tuổi Trẻ, Dân trí, BBC, CNBC, Al Jazeera, Reuters, MIT Technology Review, The Verge, Ars Technica, Wired, TechCrunch, blog OpenAI và Google AI. Tin tự cập nhật mỗi giờ; bấm vào tiêu đề để đọc bài gốc. Tin quốc tế giữ nguyên tiếng Anh (nhãn EN).</p>
  <p>Phần tóm tắt do Claude viết từ tiêu đề và mô tả bài báo. Đây là bản tổng hợp tin, không phải khuyến nghị đầu tư.</p>
 </footer>
 <script>
@@ -173,7 +173,7 @@ const CATS=[
  {k:"ai",h:"ai",name:"AI",full:"AI toàn cầu & Việt Nam"},
  {k:"stk",h:"chung-khoan",name:"Chứng khoán",full:"Chứng khoán Việt Nam"},
  {k:"fin",h:"tai-chinh",name:"Tài chính",full:"Tài chính Việt Nam & thế giới"}];
-const VN=new Set(["VnExpress","CafeF","Vietstock","GenK"]);
+const VN=new Set(["VnExpress","CafeF","Vietstock","GenK","VietnamNet","Tuổi Trẻ","Dân trí"]);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const safeUrl=u=>/^https?:\/\//.test(u||"")?u:"#";
 const $=id=>document.getElementById(id);
