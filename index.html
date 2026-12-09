@@ -56,6 +56,20 @@ nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px 
 .src{font-size:13px;color:var(--mute)}
 .src b{color:var(--ink);font-weight:600}
 .en{display:inline-block;font-size:12px;border:1px solid var(--rule);border-radius:4px;padding:0 5px;margin-left:6px;color:var(--mute)}
+.brief{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;padding:6px 0 26px;margin-bottom:22px;border-bottom:1px solid var(--ink)}
+.brief[hidden]{display:none}
+.brief h2{font:700 24px/1.2 "Noto Serif",serif;margin:0 0 10px}
+.sum p{margin:0 0 10px;font-size:16px;max-width:62ch}
+.sum dl{margin:12px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 12px;font-size:15px}
+.sum dt{font-weight:600;white-space:nowrap}.sum dd{margin:0;color:var(--mute)}
+.sum dd a:hover{text-decoration:underline;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0}
+.chips button{border:1px solid var(--rule);background:var(--paper);color:var(--ink);font:500 14px/1 inherit;font-family:inherit;padding:0 12px;min-height:36px;border-radius:999px;cursor:pointer}
+.chips button:hover{border-color:var(--red);color:var(--red)}
+.watch{background:var(--paper);border:1px solid var(--rule);border-left:4px solid var(--red);padding:16px 20px}
+.watch ol li{padding:10px 0}.watch ol li:first-child{border-top:0;padding-top:0}
+.why{display:block;color:var(--red);font-size:13px;font-weight:600;margin-bottom:2px}
+.watch h4{font-size:16px}
 .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
 .cols>section{padding:20px 18px 28px;border-right:1px solid var(--rule)}
 .cols>section:first-child{padding-left:0}.cols>section:last-child{border:0;padding-right:0}
@@ -73,7 +87,7 @@ li p{margin:0 0 6px;font-size:15px;color:var(--mute)}
 footer{border-top:3px double var(--ink);margin-top:24px;padding:18px 0 40px;font-size:14px;color:var(--mute)}
 footer p{margin:4px 0;max-width:80ch}
 @media(max-width:1000px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.cols>section:nth-child(2){border:0;padding-right:0}.cols>section:nth-child(3){padding-left:0}}
-@media(max-width:700px){.lead{grid-template-columns:minmax(0,1fr);gap:18px}.cols{grid-template-columns:minmax(0,1fr)}.cols>section{padding:18px 0;border:0;border-top:2px solid var(--ink)}.meta{text-align:left}}
+@media(max-width:700px){.brief{grid-template-columns:minmax(0,1fr);gap:18px}.lead{grid-template-columns:minmax(0,1fr);gap:18px}.cols{grid-template-columns:minmax(0,1fr)}.cols>section{padding:18px 0;border:0;border-top:2px solid var(--ink)}.meta{text-align:left}}
 @media(prefers-reduced-motion:no-preference){li{animation:in .35s ease both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
 </style>
 </head>
@@ -93,6 +107,10 @@ footer p{margin:4px 0;max-width:80ch}
       <button data-r="intl" aria-pressed="false">Quốc tế</button>
     </div>
     <input id="q" type="search" placeholder="Tìm tin, ví dụ: Nvidia, VN-Index, Iran" aria-label="Tìm tin">
+  </div>
+  <div class="brief" id="brief" hidden>
+    <div class="sum"><h2>Tổng hợp hôm nay</h2><div id="sum"></div></div>
+    <aside class="watch"><h2>Tin cần chú ý</h2><ol id="watch"></ol></aside>
   </div>
   <div class="lead">
     <aside class="mkt" id="mkt"><h2>Chứng khoán Việt Nam</h2><p>Đang tải…</p></aside>
@@ -125,11 +143,23 @@ function pick(cat){return data.items.filter(i=>(!cat||i.c===cat)&&(region==="all
  &&(!q||(i.t+" "+i.s+" "+i.src).toLowerCase().includes(q))).sort((a,b)=>new Date(b.d)-new Date(a.d))}
 function srcLine(i){return `<div class="src"><b>${esc(i.src)}</b> · ${esc(ago(i.d))}${VN.has(i.src)?"":'<span class="en">EN</span>'}</div>`}
 function itemHTML(i){return `<li><h4><a href="${esc(safeUrl(i.u))}" target="_blank" rel="noopener">${esc(i.t)}</a></h4><p>${esc(i.s)}</p>${srcLine(i)}</li>`}
+function renderBrief(){const b=$("brief"),g=data&&data.digest;b.hidden=!g||!!view()||!!q;if(b.hidden)return;
+ const by=Object.fromEntries(data.items.map(i=>[i.u,i])),srcs=new Set(data.items.map(i=>i.src)),m=data.market;
+ let html=`<p>Đến ${esc(fmtTime(new Date(data.updated)))}, trang đã gom ${data.items.length} tin từ ${srcs.size} nguồn báo trong nước và quốc tế.</p>`;
+ if(m&&m.idx&&m.idx[0]){const x=m.idx[0];html+=`<p>Phiên ${esc(m.date)}, VN-Index ${x.up?"tăng":"giảm"} ${esc(x.ch.replace(/^[+−-]/,""))} điểm (${esc(x.pct)}) ${x.up?"lên":"xuống"} ${esc(x.v)} điểm.</p>`}
+ if(g.hot&&g.hot.length)html+=`<p>Chủ đề được nhiều báo nhắc tới, bấm để lọc:</p><div class="chips">${g.hot.map(t=>`<button data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>`;
+ html+="<dl>"+CATS.map(c=>{const top=pick(c.k)[0],n=(g.cats&&g.cats[c.k]||{}).n??pick(c.k).length;
+  return `<dt><a href="#${c.h}">${esc(c.name)}</a></dt><dd>${n} tin${top?`. Mới nhất: <a href="${esc(safeUrl(top.u))}" target="_blank" rel="noopener">${esc(top.t)}</a>`:""}</dd>`}).join("")+"</dl>";
+ $("sum").innerHTML=html;
+ $("watch").innerHTML=(g.alerts||[]).map(a=>by[a.u]).filter(Boolean).map((i,k)=>`<li><span class="why">${esc(g.alerts.find(a=>a.u===i.u).why)}</span><h4><a href="${esc(safeUrl(i.u))}" target="_blank" rel="noopener">${esc(i.t)}</a></h4>${srcLine(i)}</li>`).join("")||'<li class="empty">Chưa có tin nổi bật.</li>';
+}
+$("brief").addEventListener("click",e=>{const t=e.target.closest("button[data-t]");if(!t)return;$("q").value=t.dataset.t;q=t.dataset.t.toLowerCase();render();$("q").scrollIntoView({block:"start"})});
 function render(){
  const v=view();
  $("tabs").innerHTML=[{h:"",name:"Trang nhất"},...CATS].map(c=>`<a href="#${c.h||"trang-nhat"}" ${(v?v.h===c.h:!c.h)?'aria-current="page"':""}>${esc(c.name)}</a>`).join("");
  document.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r===region));
  if(!data)return;
+ renderBrief();
  const pool=pick(v&&v.k), lead=(v?pool:pick("fin").concat(pick("pol")).sort((a,b)=>new Date(b.d)-new Date(a.d)))[0]||pool[0];
  $("top").innerHTML=lead?`<div class="kick">${esc((CATS.find(c=>c.k===lead.c)||{}).full||"")}</div><h2><a href="${esc(safeUrl(lead.u))}" target="_blank" rel="noopener">${esc(lead.t)}</a></h2><p>${esc(lead.s)}</p>${srcLine(lead)}`:'<p class="empty">Không có tin khớp bộ lọc.</p>';
  const cols=$("cols");cols.className="cols"+(v?" one":"");
