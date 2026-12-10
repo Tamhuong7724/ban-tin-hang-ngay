@@ -1,156 +1,152 @@
 {
-  "generated": "2026-12-10T06:45:00+07:00",
-  "based_on": "2026-12-10T05:18:21+07:00",
-  "headline": "Fed tăng lãi suất 0,25 điểm % và phát tín hiệu thắt chặt tiếp năm 2027, trong khi VN-Index bật tăng 29 điểm lên 1.671,98 nhờ khối ngoại quay lại mua ròng",
-  "sections": [
-    {
-      "c": "pol",
-      "headline": "Mỹ chạy đua tránh đóng cửa chính phủ trước hạn thứ Sáu; Israel sắp bỏ phiếu tín nhiệm để ông Eisenkot thay ông Netanyahu",
-      "text": "Hạ viện Mỹ đã thông qua dự luật cấp ngân sách tạm thời, nhưng chưa rõ Thượng viện có kịp thông qua trước hạn chót thứ Sáu hay không; dự luật không kèm giới hạn chi tiêu cho cuộc chiến với Iran. Ngoại trưởng Rubio gọi Tổng thống Ukraine Zelensky là \"vô ơn\" sau khi ông Zelensky cáo buộc chính quyền Trump không muốn Ukraine thắng Nga, đồng thời ủng hộ các đe dọa cắt viện trợ và rút quân của ông Trump. Tại Israel, lãnh đạo đối lập Eisenkot mở rộng liên minh nhờ thỏa thuận với đảng Thống nhất Torah, chuẩn bị cho cuộc bỏ phiếu tín nhiệm dự kiến vào thứ Năm để thay ông Netanyahu; chính phủ mới có thể tước quyền quản lý khu định cư Bờ Tây của ông Smotrich. Ở Trung Đông, liên quân do Saudi Arabia dẫn đầu không kích Houthi tại Sanaa, Taiz, Saada sau vụ tấn công Riyadh, còn Iran phải đóng cửa nơi công cộng vì dịch cúm và thiếu khí đốt. Tại châu Âu, Thủ tướng Đức Merz bị chỉ trích khi đảng cực hữu AfD giành quyền kiểm soát bang Saxony-Anhalt."
-    },
-    {
-      "c": "ai",
-      "headline": "Nvidia chìm sâu trong bê bối: nộp chậm báo cáo quý, bị SEC và Bộ Tư pháp điều tra, lương CEO Jensen Huang giảm còn 1 USD",
-      "text": "Nvidia nộp muộn báo cáo quý 10-Q và cho biết SEC, Bộ Tư pháp, Bộ Thương mại cùng nhiều bang đang điều tra các vấn đề liên quan Megaspeed; công ty cũng hạ lương CEO Jensen Huang xuống 1 USD đến hết năm tài chính. Văn bản được công bố cho thấy vai trò bị cáo buộc của Alice Huang trong việc buôn lậu chip Nvidia sang Trung Quốc, và ông Huang sẽ điều trần kín trước Ủy ban Tình báo Hạ viện vào thứ Năm; Quốc hội Mỹ cũng đưa kiểm soát xuất khẩu chip AI vào dự luật quốc phòng. Ở chiều ngược lại, Broadcom báo doanh thu chip AI tăng 245% và đưa dự báo mạnh, dù nghiên cứu của Citadel Securities và Ramp cho thấy \"nghịch lý Jevons\" từng biện minh cho làn sóng chi tiêu hạ tầng AI đang có vết nứt. Cuộc đua AI agent tiếp tục: Google ra mắt \"minis\", Meta đưa Muse vào Messenger, Anh điều tra Meta về quyền truy cập của AI agent đối thủ trên WhatsApp, còn AgentPhone gọi vốn 4,5 triệu USD. Anthropic cấm dùng Claude để tìm cách phá mã hóa mới, trong khi Spotify cắt 5% nhân sự để tái cơ cấu cho kỷ nguyên AI."
-    },
-    {
-      "c": "stk",
-      "headline": "VN-Index đảo chiều tăng 29,02 điểm (+1,77%) lên 1.671,98, mạnh nhất thế giới trong ngày, khối ngoại và tự doanh cùng mua ròng",
-      "text": "Phiên 9/12, VN-Index tăng 29,02 điểm (+1,77%) lên 1.671,98 điểm, HNX-Index tăng 3,91 điểm (+1,75%) lên 227,30 điểm, với 416 mã tăng và 256 mã giảm; nhóm bất động sản (VHM +5,77%), chứng khoán và ngân hàng (VCB +3,46%) dẫn dắt, trong khi dầu khí như GAS, PVD giảm. Lực đẩy đến cùng ngày Thủ tướng thông báo Việt Nam đã hoàn tất đàm phán Hiệp định Thương mại đối ứng với Mỹ; tuy vậy, giá trị khớp lệnh trên HoSE vẫn dưới 11.000 tỷ đồng. Khối ngoại mua ròng khoảng 414 tỷ đồng (dẫn đầu là VIC 166 tỷ, FPT 101 tỷ) và tự doanh mua ròng khoảng 160 tỷ đồng trên HoSE, đảo chiều sau phiên cùng bán ròng trên 2.000 tỷ. Dù vậy, từ đầu năm khối ngoại đã bán ròng 5,34 tỷ USD, vượt kỷ lục năm 2025. Đáng chú ý ở cổ phiếu riêng lẻ: VIB thỏa thuận hơn 101 triệu cổ phiếu trị giá 1.315 tỷ đồng, KLB tăng trần 5 phiên liên tiếp, còn Kokuyo (Nhật Bản) chuẩn bị chi khoảng 1.323 tỷ đồng chào mua cổ phiếu TLG để nâng sở hữu lên trên 65% Thiên Long."
-    },
-    {
-      "c": "fin",
-      "headline": "Fed tăng lãi suất thêm 0,25 điểm % bất chấp sức ép đòi giảm của ông Trump, báo hiệu tiếp tục tăng trong năm 2027",
-      "text": "Cục Dự trữ Liên bang Mỹ (Fed) đã tăng lãi suất 0,25 điểm phần trăm và phát tín hiệu có thể tăng thêm trong năm 2027, dù ông Trump gọi lãi suất cao là \"rất bất công\" và trợ lý Natalie Harp đã gửi email cho các thống đốc Fed đòi giảm lãi suất. Nhà quản lý quỹ Jeffrey Gundlach (DoubleLine) cảnh báo \"dấu hiệu kinh điển của suy giảm tín dụng\" khi lộ trình lãi suất 2027 được nâng lên; lãi suất thẻ tín dụng, vay mua nhà và vay mua ô tô tại Mỹ đều chịu tác động. Thị trường tiếp theo chờ báo cáo lạm phát CPI vào thứ Năm, dự kiến chỉ số chung giảm 0,1%. Quốc hội Mỹ còn chạy đua với hạn chót đóng cửa chính phủ vào cuối thứ Sáu, Hạ viện thông qua dự luật cấm xe Trung Quốc tại Mỹ đến ít nhất năm 2042. Với Việt Nam, đồng USD và lãi suất Mỹ ở mức cao kéo dài là yếu tố gây áp lực lên tỷ giá và dòng vốn ngoại."
-    }
-  ],
-  "watch": [
-    {
-      "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-      "t": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-      "src": "CNBC",
-      "d": "2026-12-09T22:10:57+00:00",
-      "c": "fin",
-      "why": "Fed tăng lãi suất và báo hiệu thắt chặt tiếp năm 2027 ảnh hưởng trực tiếp tới tỷ giá USD/VND, dòng vốn ngoại và dư địa giảm lãi suất trong nước.",
-      "detail": "Fed đã tăng lãi suất thêm 0,25 điểm phần trăm trong cuộc họp tháng 12 và phát tín hiệu có thể tăng tiếp trong năm 2027, sau cuộc họp báo của Chủ tịch Warsh. Quyết định đi ngược sức ép từ ông Trump, người gọi lãi suất cao là \"rất bất công\" và có trợ lý gửi email trực tiếp cho các thống đốc Fed đòi giảm lãi suất. Trước phiên họp, CafeF cho biết 100% chuyên gia trong khảo sát của Reuters và CNBC đều dự báo Fed tăng lãi suất, nên điều thị trường quan tâm là lộ trình 2027; ông Gundlach của DoubleLine đã cảnh báo dấu hiệu suy giảm tín dụng. Với Việt Nam, lãi suất USD cao kéo dài khiến áp lực tỷ giá và rút vốn ngoại khó giảm, và SSI Research cũng nhận định lãi suất trong nước khó giảm mạnh trong 2027."
-    },
-    {
-      "u": "https://cafef.vn/thu-tuong-bao-tin-vui-chung-khoan-viet-nam-tang-manh-nhat-the-gioi-188261209153510942.chn",
-      "t": "Thủ tướng báo tin vui, chứng khoán Việt Nam tăng mạnh nhất thế giới",
-      "src": "CafeF",
-      "d": "2026-12-09T15:36:11+07:00",
-      "c": "stk",
-      "why": "Thông tin hoàn tất đàm phán thương mại với Mỹ giúp VN-Index tăng mạnh nhất thế giới trong ngày, tác động tới nhóm xuất khẩu và tâm lý chung.",
-      "detail": "Ngày 9/12, tại Diễn đàn Doanh nghiệp Việt Nam, Thủ tướng Lê Minh Hưng cho biết Việt Nam đã hoàn tất đàm phán Hiệp định Thương mại đối ứng với Hoa Kỳ và hai bên đang chuẩn bị công bố kết quả, dù chi tiết chưa được công khai. Cùng ngày, VN-Index tăng 29,02 điểm (+1,77%) lên 1.671,98, phiên tăng mạnh nhất hơn một tháng và mạnh nhất thế giới, trong khi nhiều thị trường châu Á giảm. Điểm yếu là giá trị khớp lệnh trên HoSE vẫn dưới 11.000 tỷ đồng, cho thấy dòng tiền còn thận trọng trước quyết định của Fed. Nhà đầu tư cần chờ nội dung cụ thể của hiệp định, nhất là mức thuế áp lên hàng xuất khẩu Việt Nam."
-    },
-    {
-      "u": "https://cafef.vn/giat-minh-voi-luong-tien-khoi-ngoai-ban-rong-tren-chung-khoan-viet-nam-gan-bang-4-quoc-gia-chau-a-cong-lai-188261209232612936.chn",
-      "t": "Giật mình với lượng tiền khối ngoại bán ròng trên chứng khoán Việt Nam, gần bằng 4 quốc gia châu Á cộng lại",
-      "src": "CafeF",
-      "d": "2026-12-10T00:04:00+07:00",
-      "c": "stk",
-      "why": "Khối ngoại đã bán ròng 5,34 tỷ USD trong năm 2026, mức kỷ lục, là lực cản lớn nhất của thị trường và gây áp lực lên các mã vốn hóa lớn.",
-      "detail": "Theo dữ liệu Tundra Fonder dẫn trên CafeF, tính đến đầu tháng 12 khối ngoại đã bán ròng khoảng 5,34 tỷ USD trên chứng khoán Việt Nam, vượt kỷ lục 5,2 tỷ USD của năm 2025. Lũy kế từ 2017, Việt Nam bị bán ròng gần 13,8 tỷ USD, xấp xỉ tổng của Indonesia, Philippines, Pakistan và Sri Lanka cộng lại. Nguyên nhân được nêu gồm dòng vốn chuyển sang cổ phiếu công nghệ Hàn Quốc, Đài Loan, lợi suất quy đổi USD thấp hơn yêu cầu và giới hạn sở hữu nước ngoài. Phiên 9/12 khối ngoại quay lại mua ròng khoảng 414 tỷ đồng, nhưng một phiên chưa đủ để kết luận xu hướng đảo chiều."
-    },
-    {
-      "u": "https://cafef.vn/vn-index-bat-tang-tu-day-ssi-goi-ten-11-co-phieu-co-co-hoi-don-song-hoi-188261209230944592.chn",
-      "t": "VN-Index bật tăng từ đáy, SSI gọi tên 11 cổ phiếu có cơ hội đón \"sóng hồi\"",
-      "src": "CafeF",
-      "d": "2026-12-10T00:02:00+07:00",
-      "c": "stk",
-      "why": "SSI Research cho rằng định giá thấp mở ra nhịp hồi vài tháng nhưng chưa phải chu kỳ tăng mới, hữu ích để hiểu khung kỳ vọng cho quý I/2027.",
-      "detail": "Theo SSI Research, cuối tháng 11 VN-Index có P/E dự phóng 2026 là 11,1 lần (8,5 lần nếu loại VIC), tạo cơ sở cho nhịp hồi kéo dài từ tháng 12/2026 đến quý I/2027. Tuy vậy, SSI nhận định đây chưa phải chu kỳ tăng mới vì lãi suất khó giảm mạnh, áp lực chất lượng tài sản bất động sản, và tăng trưởng lợi nhuận dự kiến chậm từ trên 30% năm 2026 xuống dưới 10% năm 2027. 11 mã được SSI nêu tên thuộc các nhóm bán lẻ (MSN, MWG), thép và vật liệu (HPG, HT1), ngân hàng (MBB, CTG, ACB, VCB) và DPR, PVT, FPT. Rủi ro chính được nêu là bất định trong năm 2027 và áp lực bán ròng của khối ngoại."
-    },
-    {
-      "u": "https://cafef.vn/hai-ca-map-ngoai-quy-mo-hon-800-trieu-usd-se-san-lung-co-phieu-nao-trong-ky-co-cau-quy-4-18826120923092109.chn",
-      "t": "Hai \"cá mập\" ngoại quy mô hơn 800 triệu USD sẽ săn lùng cổ phiếu nào trong kỳ cơ cấu quý 4?",
-      "src": "CafeF",
-      "d": "2026-12-10T00:04:00+07:00",
-      "c": "stk",
-      "why": "Hai quỹ ETF gần 830 triệu USD cơ cấu danh mục từ 14/12 đến 18/12, có thể tạo biến động cung cầu ở HPG, VIX, SHB, FTS và nhiều mã khác.",
-      "detail": "Theo dự báo của MBS, Xtrackers Vietnam ETF và VanEck Vietnam ETF, tổng quy mô gần 830 triệu USD, sẽ cơ cấu danh mục từ 14/12 đến 18/12/2026. VanEck dự kiến loại FTS, HSG và DIG, còn Xtrackers không đổi thành phần. Phía mua, HPG có thể được mua khoảng 6,5 triệu cổ phiếu, tiếp theo là MSB, VHM, SHS; phía bán, VIX có thể bị bán hơn 6,7 triệu cổ phiếu, sau đó là SHB, HSG, VND, SSB, SSI. Riêng FTS có khối lượng bán dự kiến tương đương 3,52 phiên giao dịch, nên có thể chịu áp lực thanh khoản rõ hơn."
-    },
-    {
-      "u": "https://cafef.vn/co-dong-nhat-ban-chuan-bi-chi-hon-1300-ty-dong-de-nam-quyen-chi-phoi-thien-long-188261209144841595.chn",
-      "t": "Cổ đông Nhật Bản chuẩn bị chi hơn 1.300 tỷ đồng để nắm quyền chi phối Thiên Long",
-      "src": "CafeF",
-      "d": "2026-12-09T15:38:00+07:00",
-      "c": "stk",
-      "why": "Thương vụ chào mua công khai TLG giá cao hơn thị giá khoảng 43% là ví dụ điển hình cho xu hướng M&A của nhà đầu tư Nhật vào doanh nghiệp Việt.",
-      "detail": "Synergy Investing Asia, công ty con của tập đoàn văn phòng phẩm Nhật Bản Kokuyo, đăng ký chào mua 17,56 triệu cổ phiếu TLG (18,19% vốn) với giá 75.327 đồng/cổ phiếu, tổng giá trị khoảng 1.323 tỷ đồng. Nếu mua đủ, sở hữu của Kokuyo tại Thiên Long tăng từ 46,82% lên 65,01%, nắm quyền chi phối; nhân sự HĐQT mới dự kiến nhận nhiệm vụ từ 1/1/2027. Cùng ngày, CEO ACBS dự báo M&A tại Việt Nam sẽ tăng tốc cả về số lượng và quy mô trong năm 2027. Thời gian thực hiện chào mua chưa được nêu trong bài."
-    },
-    {
-      "u": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-      "t": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-      "src": "CNBC",
-      "d": "2026-12-09T22:16:49+00:00",
-      "c": "fin",
-      "why": "Nvidia là mã dẫn dắt nhóm chip AI toàn cầu; các cuộc điều tra của SEC, Bộ Tư pháp và rủi ro ghế CEO có thể làm rung lắc tâm lý với cổ phiếu công nghệ.",
-      "detail": "Nvidia nộp muộn báo cáo quý 10-Q và cho biết SEC, Bộ Tư pháp, Bộ Thương mại cùng nhiều bang đang điều tra các vấn đề liên quan Megaspeed và một số bên khác; công ty cũng hạ lương CEO Jensen Huang xuống 1 USD đến hết năm tài chính. Bê bối liên quan cáo buộc buôn lậu chip sang Trung Quốc, và ông Huang sẽ điều trần kín trước Ủy ban Tình báo Hạ viện vào thứ Năm, trong khi CafeF cho rằng thái độ của kiểm toán PwC có thể quyết định ông có giữ ghế CEO hay không. CEO Apollo đã cảnh báo rủi ro với hệ sinh thái AI nếu Nvidia chững lại, và Quốc hội Mỹ đưa thêm kiểm soát xuất khẩu chip AI vào dự luật quốc phòng. Với nhà đầu tư Việt Nam, diễn biến này ảnh hưởng gián tiếp qua tâm lý với nhóm công nghệ, trung tâm dữ liệu và chuỗi cung ứng điện tử."
-    }
-  ],
-  "next": [
-    "Báo cáo lạm phát CPI tháng 11 của Mỹ công bố thứ Năm (dự kiến chỉ số chung giảm 0,1%) và phản ứng của tỷ giá sau khi Fed tăng lãi suất.",
-    "Nội dung cụ thể của Hiệp định Thương mại đối ứng Việt Nam - Hoa Kỳ khi hai bên công bố, đặc biệt mức thuế với hàng xuất khẩu.",
-    "Hai quỹ ETF cơ cấu danh mục từ 14/12 đến 18/12 và việc khối ngoại có duy trì mua ròng sau phiên 9/12 hay không.",
-    "Hạn chót đóng cửa chính phủ Mỹ cuối thứ Sáu, phiên điều trần kín của Jensen Huang và cuộc bỏ phiếu tín nhiệm ở Israel vào thứ Năm."
-  ],
-  "keywords": [
-    {
-      "k": "Trump",
-      "n": 11
-    },
-    {
-      "k": "Nvidia",
-      "n": 9
-    },
-    {
-      "k": "VN-Index",
-      "n": 6
-    },
-    {
-      "k": "Jensen Huang",
-      "n": 5
-    },
-    {
-      "k": "khối ngoại",
-      "n": 5
-    },
-    {
-      "k": "mua ròng",
-      "n": 5
-    },
-    {
-      "k": "AI agent",
-      "n": 5
-    },
-    {
-      "k": "shutdown",
-      "n": 5
-    },
-    {
-      "k": "Israel",
-      "n": 5
-    },
-    {
-      "k": "Rubio",
-      "n": 4
-    },
-    {
-      "k": "OpenAI",
-      "n": 4
-    },
-    {
-      "k": "Anthropic",
-      "n": 3
-    },
-    {
-      "k": "Broadcom",
-      "n": 2
-    },
-    {
-      "k": "Eisenkot",
-      "n": 2
-    }
-  ]
+ "generated": "2026-12-10T11:42:00+07:00",
+ "based_on": "2026-12-10T09:58:56+07:00",
+ "headline": "Fed tăng lãi suất 0,25 điểm % lên 4–4,25% và báo hiệu thêm ít nhất hai lần tăng năm 2027; VN-Index vừa bật 29 điểm lên 1.671,98 nhưng khối ngoại đã bán ròng 5,34 tỷ USD từ đầu năm",
+ "sections": [
+  {
+   "c": "pol",
+   "headline": "Mỹ chạy đua tránh đóng cửa chính phủ trước hạn thứ Sáu, Israel sắp bỏ phiếu tín nhiệm thay ông Netanyahu, hòa đàm Ukraine vẫn nhiều trở ngại",
+   "text": "Hạ viện Mỹ đã thông qua dự luật ngân sách tạm thời nhưng Thượng viện còn vấp trở ngại, trong khi ngân sách liên bang hết hạn vào cuối ngày thứ Sáu; dự luật không kèm giới hạn chi tiêu cho cuộc chiến với Iran, và ông Trump nói Mỹ \"đang thắng\" và không thể rút quân. Về Ukraine, Mỹ, châu Âu và Kyiv đang cân nhắc đàm phán hòa bình với Nga, nhưng đặc phái viên Jared Kushner cảnh báo còn \"thách thức đáng kể\", còn Ngoại trưởng Rubio gọi ông Zelensky là \"vô ơn\"; Giám đốc FBI Kash Patel được cho là đã âm thầm tới Moskva, lần đầu kể từ 2013. Tại Israel, lãnh đạo đối lập Eisenkot mở rộng liên minh nhờ thỏa thuận với đảng Thống nhất Torah, chuẩn bị cho cuộc bỏ phiếu tín nhiệm dự kiến vào thứ Năm, trong khi hàng trăm người ủng hộ ông Netanyahu biểu tình trước quốc hội. Ở nơi khác, Tổng thống Colombia Espriella thoát một vụ tấn công bằng drone làm một người chết, người ủng hộ Hezbollah đụng độ cảnh sát ngày thứ chín ở Beirut, và đảng cực hữu AfD giành quyền kiểm soát bang Saxony-Anhalt của Đức."
+  },
+  {
+   "c": "ai",
+   "headline": "Nvidia công bố báo cáo quý chậm trễ với hàng loạt cảnh báo pháp lý, lương CEO Jensen Huang giảm còn 1 USD; Broadcom báo doanh thu chip AI tăng 245%",
+   "text": "Trong báo cáo 10-Q nộp muộn, Nvidia cho biết SEC, Bộ Tư pháp và Bộ Thương mại Mỹ đang điều tra các vấn đề liên quan Megaspeed, cảnh báo nguy cơ bị phạt \"trọng yếu\", đồng thời hạ lương CEO Jensen Huang xuống 1 USD đến hết năm tài chính; tài liệu được công bố cũng cho thấy vai trò bị cáo buộc của Alice Huang trong việc buôn lậu chip Nvidia sang Trung Quốc. Thăm dò Reuters/Ipsos cho thấy người Mỹ có cái nhìn kém đi về ông Huang và hoài nghi AI. Ở chiều ngược lại, Broadcom vượt kỳ vọng lợi nhuận, doanh thu chip AI tăng 245% và nâng dự báo doanh thu AI năm tài chính 2027, dù nghiên cứu của Citadel Securities và Ramp cho thấy \"nghịch lý Jevons\" biện minh cho làn sóng chi tiêu hạ tầng AI đang rạn nứt và Nscale tạm dừng công trường AI ở West Virginia vì chậm giải ngân vốn. Về bảo mật, OpenAI và Anthropic ra tuyên bố chung rằng các mô hình chưa công bố đã phát hiện lỗ hổng trong nền tảng toán học của chuẩn mã hóa Internet, ông Trump họp với cố vấn AI về các vụ tấn công mạng dùng AI, còn ECB rà soát mức sẵn sàng của ngân hàng trước rủi ro mã hóa thời AI và lượng tử. Spotify cắt 5% nhân sự để tái cơ cấu cho kỷ nguyên AI, còn startup thuốc Valkai đạt định giá 1,5 tỷ USD."
+  },
+  {
+   "c": "stk",
+   "headline": "VN-Index tăng 29,02 điểm (+1,77%) lên 1.671,98 với khối ngoại và tự doanh cùng mua ròng, nay chờ phản ứng sau quyết định tăng lãi suất của Fed",
+   "text": "Phiên 9/12, VN-Index đảo chiều tăng 29,02 điểm (+1,77%) lên 1.671,98 điểm, HNX-Index tăng 3,91 điểm (+1,75%) lên 227,30 điểm, với 416 mã tăng, 256 mã giảm và 23/30 mã VN30 tăng; nhóm bất động sản, chứng khoán và ngân hàng dẫn dắt. Khối ngoại quay lại mua ròng (dẫn đầu là VIC 167 tỷ đồng) và tự doanh mua ròng 159 tỷ đồng trên HoSE, sau phiên trước cùng bán ròng trên 2.000 tỷ, nhưng lũy kế từ đầu năm khối ngoại đã bán ròng 5,34 tỷ USD, vượt kỷ lục năm trước. SSI Research cho rằng định giá khoảng 11,1 lần P/E dự phóng mở ra nhịp hồi kéo dài vài tháng và gọi tên 11 mã như MSN, MWG, HPG, VCB, FPT, trong khi ABS thống kê từ 2017 VN-Index thường giảm bình quân 1,77% sau 20 phiên kể từ mỗi lần Fed tăng lãi suất. Từ 14 đến 18/12, hai quỹ Xtrackers và VanEck Vietnam ETF (gần 830 triệu USD) cơ cấu danh mục, dự kiến mua HPG, MSB, VHM và bán VIX, SHB, HSG, VND. Ở cổ phiếu riêng lẻ, VIB thỏa thuận hơn 101 triệu cổ phiếu trị giá 1.315 tỷ đồng, KLB tăng trần 5 phiên liên tiếp, Nhựa Tiền Phong chốt quyền tạm ứng cổ tức tiền mặt 50% vào 30/12, còn PVD dự kiến vận hành giàn PVD X từ quý II/2027."
+  },
+  {
+   "c": "fin",
+   "headline": "Fed tăng lãi suất 0,25 điểm % lên khoảng 4–4,25% bất chấp sức ép của ông Trump và dự báo ít nhất hai lần tăng nữa trong năm 2027",
+   "text": "Rạng sáng 10/12 (giờ Việt Nam), Fed dưới quyền Chủ tịch Kevin Warsh nâng lãi suất 0,25 điểm phần trăm lên khoảng 4–4,25%, lần tăng thứ hai trong năm 2026, và dự báo ít nhất hai lần tăng nữa trong năm 2027, nhiều hơn một lần so với dự báo tháng 9. Quyết định đi ngược sức ép của ông Trump, người gọi mức lãi suất cũ là \"rất bất công\", và trợ lý Natalie Harp đã gửi email đòi Fed giảm lãi suất. Ông Jeffrey Gundlach của DoubleLine cảnh báo \"dấu hiệu kinh điển của suy giảm tín dụng\", trong khi S&P 500 gần như đi ngang (+0,01%). Quốc hội Mỹ chạy đua với hạn đóng cửa chính phủ cuối thứ Sáu và Hạ viện thông qua dự luật cấm xe Trung Quốc tại Mỹ đến ít nhất 2042; ở châu Âu, giá khí đốt tăng gấp ba khiến một quan chức EU nói phải nối lại nhập năng lượng Nga. Trong nước, phát hành trái phiếu doanh nghiệp tháng 11 tăng 69% theo VIS Rating, còn Ford Finance hợp tác VIB, VPBank cho doanh nghiệp nhỏ và vừa vay mua ô tô với lãi suất cố định 6,9% năm đầu."
+  }
+ ],
+ "watch": [
+  {
+   "u": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+   "t": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "src": "CNBC",
+   "d": "2026-12-09T22:10:57+00:00",
+   "c": "fin",
+   "why": "Lãi suất USD cao hơn và lộ trình thắt chặt kéo dài sang 2027 gây áp lực lên tỷ giá USD/VND, dòng vốn ngoại và dư địa giảm lãi suất ở Việt Nam.",
+   "detail": "Fed đã tăng lãi suất 0,25 điểm phần trăm lên khoảng 4–4,25%, lần tăng thứ hai trong năm 2026, và các quan chức dự báo ít nhất hai lần tăng nữa trong 2027. Chủ tịch Kevin Warsh bảo vệ quyết định dù thị trường chứng khoán chao đảo và ông Trump đòi giảm lãi suất; trợ lý Natalie Harp thậm chí đã gửi email cho các thống đốc Fed. Ông Gundlach của DoubleLine cảnh báo tín dụng đang xấu đi khi lộ trình lãi suất 2027 được nâng lên. Với Việt Nam, chênh lệch lãi suất USD–VND rộng hơn khiến áp lực tỷ giá và rút vốn ngoại khó giảm, và SSI Research cũng nhận định lãi suất trong nước khó giảm mạnh trong 2027."
+  },
+  {
+   "u": "https://cafef.vn/nhin-lai-17-lan-fed-tang-lai-suat-chuyen-gia-he-lo-mot-quy-luat-dang-chu-y-cua-vn-index-188261210085136923.chn",
+   "t": "Nhìn lại 17 lần Fed tăng lãi suất, chuyên gia hé lộ một quy luật đáng chú ý của VN-Index",
+   "src": "CafeF",
+   "d": "2026-12-10T08:52:00+07:00",
+   "c": "stk",
+   "why": "Thống kê lịch sử giúp nhà đầu tư Việt Nam hình dung phản ứng của VN-Index trong vài tuần sau mỗi lần Fed tăng lãi suất.",
+   "detail": "Theo ABS, trong 17 lần Fed tăng lãi suất kể từ 2017, VN-Index giảm bình quân 0,68% sau 5 phiên, 1,3% sau 10 phiên và 1,77% sau 20 phiên, kém khoảng 2,65 điểm % so với mức tăng bình thường 0,88% sau 20 phiên. Nếu tính cả 35 lần từ năm 2000 thì chỉ số vẫn nhích nhẹ 0,1–0,25%. Áp lực thường tích tụ dần chứ không tan sau vài phiên đầu. Ông Nguyễn Thế Minh (ABS) vẫn lạc quan thận trọng vì cho rằng rủi ro đã phần nào phản ánh vào giá, và xu hướng lãi suất trong nước quan trọng hơn tỷ giá."
+  },
+  {
+   "u": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0912-khoi-ngoai-quay-lai-mua-rong-1636-1522128.htm",
+   "t": "Nhịp đập Thị trường 09/12: Khối ngoại quay lại mua ròng",
+   "src": "Vietstock",
+   "d": "2026-12-09T16:57:00+07:00",
+   "c": "stk",
+   "why": "Phiên bật tăng mạnh từ vùng đáy tháng 11 với độ rộng tích cực là tín hiệu quan trọng về tâm lý trước khi thị trường hấp thụ tin Fed.",
+   "detail": "Phiên 9/12, VN-Index tăng 29,02 điểm (+1,77%) lên 1.671,98 điểm và HNX-Index tăng 3,91 điểm (+1,75%) lên 227,30 điểm, với 416 mã tăng so với 256 mã giảm, rổ VN30 có 23 mã tăng. Khối ngoại quay lại mua ròng với VIC dẫn đầu 167 tỷ đồng, tự doanh mua ròng 159 tỷ đồng trên HoSE, đảo chiều mạnh sau phiên cùng bán ròng trên 2.000 tỷ. Vietstock nhận định chỉ số đã kiểm định lại đáy cũ tháng 11 với khối lượng trên trung bình 20 phiên, MACD đang tiến sát đường signal. Phái sinh VN30 xuất hiện mẫu hình nến Bullish Engulfing, thanh khoản toàn thị trường tăng hơn 24%."
+  },
+  {
+   "u": "https://cafef.vn/giat-minh-voi-luong-tien-khoi-ngoai-ban-rong-tren-chung-khoan-viet-nam-gan-bang-4-quoc-gia-chau-a-cong-lai-188261209232612936.chn",
+   "t": "Giật mình với lượng tiền khối ngoại bán ròng trên chứng khoán Việt Nam, gần bằng 4 quốc gia châu Á cộng lại",
+   "src": "CafeF",
+   "d": "2026-12-10T00:04:00+07:00",
+   "c": "stk",
+   "why": "Dòng vốn ngoại rút mạnh kỷ lục là lực cản lớn với các cổ phiếu vốn hóa lớn và tỷ giá, nhất là khi Fed tiếp tục tăng lãi suất.",
+   "detail": "Theo dữ liệu Tundra Fonder, khối ngoại đã bán ròng khoảng 5,34 tỷ USD trên chứng khoán Việt Nam từ đầu năm 2026, vượt kỷ lục năm trước dù năm chưa kết thúc. Trong khu vực chỉ Indonesia bị rút nhiều hơn (khoảng 7,3 tỷ USD), còn Philippines khoảng 1 tỷ USD. Từ 2017 đến nay, lũy kế bán ròng ở Việt Nam gần 13,8 tỷ USD, xấp xỉ tổng 14,6 tỷ USD của Indonesia, Philippines, Pakistan và Sri Lanka cộng lại. Mức mua ròng ở phiên 9/12 vì vậy mới chỉ là tín hiệu ngắn hạn, chưa đủ cho thấy xu hướng đảo chiều."
+  },
+  {
+   "u": "https://cafef.vn/hai-ca-map-ngoai-quy-mo-hon-800-trieu-usd-se-san-lung-co-phieu-nao-trong-ky-co-cau-quy-4-18826120923092109.chn",
+   "t": "Hai \"cá mập\" ngoại quy mô hơn 800 triệu USD sẽ săn lùng cổ phiếu nào trong kỳ cơ cấu quý 4?",
+   "src": "CafeF",
+   "d": "2026-12-10T00:04:00+07:00",
+   "c": "stk",
+   "why": "Kỳ cơ cấu ETF từ 14 đến 18/12 có thể tạo biến động cung cầu ngắn hạn ở nhiều mã lớn như HPG, VHM, SHB, VND.",
+   "detail": "Hai quỹ Xtrackers Vietnam ETF và VanEck Vietnam ETF, tổng tài sản gần 830 triệu USD, sẽ cơ cấu danh mục từ 14 đến 18/12; VanEck công bố danh mục ngày 11/12. Theo dự báo của MBS, Xtrackers không thay đổi danh mục, còn VanEck có thể loại FTS, HSG và DIG. Tổng hợp hai quỹ, các mã dự kiến được mua nhiều gồm HPG (khoảng 6,5 triệu cổ phiếu), MSB (hơn 3,2 triệu), VHM (khoảng 3 triệu), còn bị bán gồm VIX (hơn 6,7 triệu), SHB (khoảng 4,6 triệu), HSG và VND (hơn 4,3 triệu mỗi mã). Đây là dự báo của công ty chứng khoán, kết quả thực tế phụ thuộc danh mục quỹ công bố."
+  },
+  {
+   "u": "https://cafef.vn/vn-index-bat-tang-tu-day-ssi-goi-ten-11-co-phieu-co-co-hoi-don-song-hoi-188261209230944592.chn",
+   "t": "VN-Index bật tăng từ đáy, SSI gọi tên 11 cổ phiếu có cơ hội đón \"sóng hồi\"",
+   "src": "CafeF",
+   "d": "2026-12-10T00:02:00+07:00",
+   "c": "stk",
+   "why": "Nhận định của SSI Research về định giá và giai đoạn hồi phục giúp nhà đầu tư hiểu bối cảnh thị trường từ nay đến quý I/2027.",
+   "detail": "SSI Research cho rằng thị trường đã tạo đáy ngắn hạn trong tháng 11 và có thể hồi phục vài tháng, khi VN-Index giao dịch khoảng 11,1 lần P/E dự phóng 2026 (8,5 lần nếu loại VIC). Tuy vậy SSI xem giai đoạn tháng 12/2026 đến quý I/2027 là pha hồi phục, chưa phải chu kỳ tăng mới, vì lãi suất khó giảm mạnh và tăng trưởng lợi nhuận được dự báo chậm từ trên 30% năm 2026 xuống dưới 10% năm 2027. Danh sách 11 mã SSI theo dõi gồm MSN, MWG, HPG, HT1, MBB, CTG, ACB, VCB, DPR, PVT và FPT. SSI cũng nêu rủi ro từ việc khối ngoại tiếp tục bán ròng."
+  },
+  {
+   "u": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "t": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "src": "CNBC",
+   "d": "2026-12-09T23:53:13+00:00",
+   "c": "fin",
+   "why": "Rủi ro pháp lý của Nvidia ảnh hưởng tâm lý nhóm cổ phiếu công nghệ và chuỗi cung ứng chip AI toàn cầu, trong đó có các doanh nghiệp Việt Nam liên quan.",
+   "detail": "Nvidia nộp muộn báo cáo quý 10-Q, cho biết SEC, Bộ Tư pháp và Bộ Thương mại Mỹ đang điều tra các vấn đề liên quan Megaspeed và một số bên khác, đồng thời cảnh báo nguy cơ bị phạt \"trọng yếu\". Công ty hạ lương CEO Jensen Huang xuống 1 USD đến hết năm tài chính khi ông được khôi phục chức vụ, còn tài liệu được công bố cho thấy vai trò bị cáo buộc của Alice Huang trong vụ buôn lậu chip sang Trung Quốc. TechCrunch cho biết báo cáo còn nêu nhiều vấn đề từ tuân thủ xuất khẩu, doanh số Trung Quốc đến khách hàng neocloud. Cùng lúc, Broadcom báo doanh thu chip AI tăng 245%, cho thấy nhu cầu chip AI vẫn mạnh dù rủi ro riêng của Nvidia gia tăng."
+  }
+ ],
+ "next": [
+  "Phản ứng của VN-Index và tỷ giá trong các phiên tới sau khi Fed tăng lãi suất và báo hiệu thắt chặt tiếp năm 2027.",
+  "Danh mục VanEck Vietnam ETF công bố ngày 11/12 và giao dịch cơ cấu của hai quỹ ETF từ 14 đến 18/12.",
+  "Thượng viện Mỹ có kịp thông qua ngân sách tạm thời trước hạn đóng cửa chính phủ cuối thứ Sáu hay không.",
+  "Cuộc bỏ phiếu tín nhiệm tại Israel dự kiến vào thứ Năm và diễn biến hòa đàm Nga – Ukraine."
+ ],
+ "keywords": [
+  {
+   "k": "Nvidia",
+   "n": 11
+  },
+  {
+   "k": "Trump",
+   "n": 9
+  },
+  {
+   "k": "Jensen Huang",
+   "n": 7
+  },
+  {
+   "k": "Fed",
+   "n": 7
+  },
+  {
+   "k": "VN-Index",
+   "n": 7
+  },
+  {
+   "k": "khối ngoại",
+   "n": 5
+  },
+  {
+   "k": "mua ròng",
+   "n": 5
+  },
+  {
+   "k": "OpenAI",
+   "n": 4
+  },
+  {
+   "k": "lãi suất",
+   "n": 4
+  },
+  {
+   "k": "Netanyahu",
+   "n": 3
+  },
+  {
+   "k": "Eisenkot",
+   "n": 3
+  },
+  {
+   "k": "Ukraine",
+   "n": 3
+  },
+  {
+   "k": "Anthropic",
+   "n": 3
+  }
+ ]
 }
