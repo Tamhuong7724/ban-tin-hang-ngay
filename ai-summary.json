@@ -1,74 +1,83 @@
 {
- "generated": "2026-12-11T11:43:25+07:00",
- "based_on": "2026-12-11T10:44:14+07:00",
- "headline": "Wall Street giảm khoảng 3% và vàng mất gần 150 USD sau khi Fed tăng lãi suất; VN-Index đứng ở 1.672 điểm với thanh khoản thấp, PNJ và KLB tăng trần",
+ "generated": "2026-12-11T17:43:19+07:00",
+ "based_on": "2026-12-11T16:54:27+07:00",
+ "headline": "VN-Index lùi về khoảng 1.660 điểm khi khối ngoại bán ròng 744 tỷ đồng, vàng trong nước giảm mạnh, còn dầu mất khoảng 5% nhờ kỳ vọng hạ nhiệt chiến sự Iran",
  "sections": [
   {
    "c": "pol",
-   "headline": "Tân Thủ tướng Israel Gadi Eisenkot họp nội các đầu tiên, ông Putin nói có thể có cuộc gặp ba bên với ông Trump và ông Tập Cận Bình",
-   "text": "Ông Gadi Eisenkot chính thức thay ông Benjamin Netanyahu, mở cuộc họp đầu tiên của chính phủ thứ 38 của Israel và cam kết phục vụ mọi người dân; lãnh đạo nhiều nước hoan nghênh sau giai đoạn Israel bị cô lập quốc tế dưới thời ông Netanyahu. Giới quan sát cho rằng ông Trump mất một đồng minh thân thiết nhưng có thể có đối tác tốt hơn để xử lý các vấn đề Gaza và Trung Đông. Cuộc chiến giữa Mỹ và Iran đã kéo dài chín tháng, Tehran phải đóng cửa một số trường học để tiết kiệm năng lượng vì thiếu hụt. Tại cuộc họp báo dài 4 tiếng, ông Putin cho rằng có thể có thêm cuộc gặp giữa ông, ông Trump và ông Tập Cận Bình như ở Thâm Quyến hồi tháng 11, trong khi Hy Lạp từ chối góp thêm ngân sách mua vũ khí Mỹ cho Ukraine. Ở châu Á, Thủ tướng Thái Lan Anutin Charnvirakul vượt qua bỏ phiếu bất tín nhiệm với 346 phiếu ủng hộ, còn tại Mỹ, ông Trump đề xuất án tù chung thân cho nghi phạm 13 tuổi trong vụ đầu bếp gốc Hoa bị đánh chết, quỹ ủng hộ gia đình nạn nhân đạt 10 triệu USD."
+   "headline": "Ông Trump chúc mừng tân Thủ tướng Israel Gadi Eisenkot, ông Netanyahu tuyên bố sẽ giành lại ghế",
+   "text": "Ông Trump chúc mừng ông Gadi Eisenkot và mời ông tới Nhà Trắng khi chính phủ mới của Israel nhậm chức, nội các mang đậm màu an ninh với một cựu lãnh đạo Shin Bet và một thiếu tướng về hưu. Ông Netanyahu lần đầu lên tiếng sau khi mất ghế, tuyên bố quyết tâm trở lại nắm quyền, sau màn từ chối rời bục phát biểu gây hỗn loạn tại quốc hội. Ở Trung Đông, Mỹ chưa làm rõ vụ F-16 rơi ở eo biển Hormuz, Hạ viện Mỹ thông qua bước đầu nghị quyết dừng chiến tranh với Iran dù Nhà Trắng phản đối, còn Iran chịu đồng nội tệ mất giá và lạm phát sau hơn 100 ngày bị Mỹ siết kinh tế. Houthi leo thang tấn công khiến Thái tử Ả-rập Xê-út Mohammed bin Salman sẽ vắng mặt ở Thượng đỉnh G20 tại Florida tuần tới, trong khi biểu tình ủng hộ Hezbollah ở Beirut bước sang ngày thứ 10. Tại Mỹ, các lãnh đạo Quốc hội gấp rút tránh nguy cơ chính phủ đóng cửa trước hạn chót thứ Sáu."
   },
   {
    "c": "ai",
-   "headline": "Nghị sĩ Mỹ chỉ trích Nvidia dù có biện pháp chống buôn lậu chip, lo ngại vốn cho AI kéo cổ phiếu công nghệ lao dốc",
-   "text": "Sau gần ba giờ điều trần kín, lần thứ ba trong tháng, nhiều thành viên Ủy ban Tình báo Hạ viện Mỹ gọi lời khai của CEO Jensen Huang là \"thảm họa phản gián\", dù Nvidia cam kết giữ quyền sở hữu hệ thống AI cung cấp cho các nhà cung cấp đám mây để chống chuyển chip sang Trung Quốc. Cổ phiếu Nvidia đã trả lại gần hết mức tăng có được từ ngày 23/11, và trong phiên 10/12 mất hơn 5%, AMD và Intel giảm khoảng 7%, CoreWeave và Nebius giảm 6% đến 10% sau khi Nscale dừng xây trung tâm dữ liệu cho Anthropic vì thiếu vốn. Theo Artificial Analysis, không còn mô hình AI nào của Trung Quốc trong top 10, trong khi nghiên cứu của Harvard cho thấy chưa đầy 3% người Mỹ trả tiền cho gói AI. Anthropic ra mắt Claude Duet, trợ lý tự đọc email, lịch và nhắn tin cho người dùng trước, còn CEO Dario Amodei được Time chọn là Nhân vật của năm 2026. Ở Việt Nam, chuyên gia FPT Smart Cloud dùng AI phát hiện 3 lỗ hổng bảo mật được Microsoft ghi nhận và vá ngày 8/12."
+   "headline": "Lo ngại về nguồn vốn cho AI lan sang thị trường tín dụng và chứng khoán châu Á, Nvidia trả lại toàn bộ mức tăng từ ngày 23/11",
+   "text": "Reuters cho biết cổ phiếu toàn cầu trượt giá vì lo ngại chuyện tài trợ vốn cho AI, đẩy trái phiếu Mỹ tăng, và làn sóng vay nợ cho AI bắt đầu làm rung chuyển thị trường tín dụng; chứng khoán châu Á cũng bị kéo xuống theo. Nscale, công ty được Nvidia hậu thuẫn, tạm dừng xây trung tâm dữ liệu cho Anthropic vì thiếu vốn, còn cổ phiếu Nvidia đã trả lại gần như toàn bộ mức tăng có được sau ngày 23/11. Các nghị sĩ hai đảng Mỹ vẫn quan ngại về an ninh quốc gia sau phiên điều trần kín mới nhất với CEO Jensen Huang, dù ông tỏ thái độ hối lỗi hơn. Cùng lúc, Anthropic nâng mức đánh giá rủi ro thảm họa từ AI, CEO Dario Amodei được TIME chọn là Nhân vật của năm 2026, và Anthropic ra mắt Claude Duet, trợ lý tự đọc email và lịch rồi nhắn trước cho người dùng. Ở Việt Nam, chuyên gia FPT Smart Cloud dùng AI phát hiện 3 lỗ hổng bảo mật được Microsoft ghi nhận và vá ngày 8/12."
   },
   {
    "c": "stk",
-   "headline": "VN-Index giữ 1.672,03 điểm nhưng thanh khoản khớp lệnh HOSE chỉ khoảng 7.000 tỷ đồng, dòng tiền dồn vào vài mã như PNJ, KLB, HSG",
-   "text": "Phiên 10/12, VN-Index đảo chiều trong phiên chiều để đóng cửa tăng 0,05 điểm lên 1.672,03 điểm, HNX-Index tăng 0,34 điểm lên 227,64 điểm, với 36 mã tăng trần như HSG, PAN, ELC và TCI giảm sàn. Giá trị khớp lệnh HOSE chỉ khoảng 7.000 tỷ đồng, thấp nhất từ 10/4/2025, trong khi phái sinh bình quân tháng 12 vượt 43.000 tỷ đồng mỗi phiên; khối ngoại bán ròng gần 66 tỷ đồng, mua ròng FPT, HPG, SHB và bán VHM, VPL, còn tự doanh mua ròng gần 190 tỷ đồng ở HDB. Sáng 11/12, PNJ tăng trần với gần 15 triệu cổ phiếu khớp sau chính sách trao giá trị đồng hành hoặc đổi sản phẩm cho khách mua trang sức trước 1/12, dù vẫn thấp hơn khoảng 67% so với giữa tháng 9. KLB đã tăng khoảng 85% sau 12 phiên lên 18.900 đồng mỗi cổ phiếu, ngân hàng giải trình không có thông tin trọng yếu nào chưa công bố. Ngành điện đối mặt nguy cơ thiếu 4.256 MW năm 2027 nhưng 21/28 cổ phiếu điện vẫn giảm từ đầu năm, HDG giảm 32,7%, trong khi thống kê của ABS cho thấy VN-Index bình quân giảm 1,77% trong 20 phiên sau các lần Fed tăng lãi suất."
+   "headline": "VN-Index giảm 12 điểm về 1.660 điểm, khối ngoại bán ròng 744 tỷ đồng với riêng HDB hơn 520 tỷ",
+   "text": "Phiên 11/12, VN-Index giảm 12 điểm (-0,7%) về 1.660 điểm, HOSE có 192 mã giảm so với 108 mã tăng, khớp lệnh trên HOSE chỉ hơn 7.960 tỷ đồng sau phiên tăng 29,02 điểm lên 1.671,98 ngày 9/12. Khối ngoại bán ròng 744 tỷ đồng trên ba sàn, tập trung ở HDB (521 tỷ đồng), PNJ (80 tỷ) và STB (46 tỷ), trong khi mua ròng FPT (109 tỷ), SHB và TCB. Cổ phiếu KLB mất hơn 4% xuống 18.150 đồng trong phiên sáng sau khi KienlongBank giải trình không can thiệp vào giao dịch, sau chuỗi 12 phiên tăng hơn 85% đưa vốn hóa từ khoảng 7.640 tỷ lên trên 14.000 tỷ đồng. PNJ lại tăng trần nhờ chính sách thu đổi trang sức mới, dù lợi nhuận 9 tháng giảm 71% và cổ phiếu vẫn thấp hơn gần 67% so với giữa tháng 9. Sau khi Fed tăng 25 điểm cơ bản lên 4-4,25%, thống kê 17 lần tăng lãi suất từ 2017 cho thấy VN-Index trung bình giảm 1,77% sau 20 phiên; ngành điện cũng chịu áp lực với 21/28 mã giảm từ đầu năm dù nguy cơ thiếu 4.256 MW công suất năm 2027."
   },
   {
    "c": "fin",
-   "headline": "Fed tăng lãi suất lên 4% đến 4,25%, chứng khoán Mỹ giảm khoảng 3% và vàng thế giới mất 149 USD, vàng miếng SJC giảm 1,2 triệu đồng",
-   "text": "Fed nâng lãi suất 25 điểm cơ bản lên vùng 4% đến 4,25% và báo hiệu tăng thêm ít nhất hai lần năm 2027, khi CPI tháng 11 của Mỹ vẫn tăng 3,7% so với cùng kỳ. Phiên 10/12, Dow Jones mất hơn 1.500 điểm (3,1%), S&P 500 và Nasdaq giảm khoảng 3% vì lo ngại đầu tư AI và lạm phát dai dẳng, Caterpillar mất 8%. Vàng thế giới giảm 149 USD xuống 3.682 USD/ounce, thấp nhất hơn một tháng, và sáng 11/12 còn khoảng 3.665 USD do USD lên cao nhất nhiều tháng. Trong nước, vàng miếng SJC giảm 1,2 triệu đồng còn 131,3 đến 135,3 triệu đồng/lượng, vẫn cao hơn giá thế giới quy đổi khoảng 19,2 triệu đồng. Hà Nội hỗ trợ doanh nghiệp tới 50% chi phí thử nghiệm đổi mới sáng tạo, còn hàng nhập online giá dưới một triệu đồng với doanh số nghìn tỷ đồng đang tạo sức ép lên sản xuất và phân phối nội địa."
+   "headline": "Dầu giảm khoảng 5% nhờ kỳ vọng hạ nhiệt chiến sự Iran, vàng trong nước xuống đáy một tuần",
+   "text": "Giá dầu giảm khoảng 5% trong ngày 11/12 khi các diễn biến chính trị ở Mỹ và Israel làm tăng hy vọng xung đột Iran hạ nhiệt, sau khi Brent hồi phục trong phiên 10/12 vì bất ổn vận chuyển dầu ở Trung Đông. Vàng miếng SJC giảm 1,2 triệu đồng/lượng xuống 135,3 triệu đồng/lượng chiều bán, vàng nhẫn PNJ giảm tới 4 triệu đồng/lượng, đưa giá vàng trong nước về đáy một tuần. Ông Trump nói sẽ gia hạn đình chiến thương mại với Trung Quốc vốn hết hạn ngày 10/1/2027, nhưng hai bên còn bất đồng về đất hiếm, nông sản và quy định hạn chế bán chip AI. Kinh tế Anh không tăng trưởng trong tháng 10, thấp hơn kỳ vọng, dù các ngành gắn với AI vẫn tăng nhanh. Trong nước, ngân hàng được phép đóng tài khoản không giao dịch từ 3 năm nếu chưa sinh trắc học hoặc thông tin hết hạn, và TP Huế đặt mục tiêu tăng trưởng GRDP năm 2027 từ 10% trở lên."
   }
  ],
  "watch": [
+  {
+   "u": "https://cafef.vn/khoi-ngoai-manh-tay-xa-hon-500-ty-dong-mot-co-phieu-ngan-hang-trong-phien-cuoi-tuan-188261211155936216.chn",
+   "t": "Khối ngoại mạnh tay \"xả\" hơn 500 tỷ đồng một cổ phiếu ngân hàng trong phiên cuối tuần",
+   "src": "CafeF",
+   "d": "2026-12-11T16:01:00+07:00",
+   "c": "stk",
+   "why": "Khối ngoại bán ròng 744 tỷ đồng và VN-Index mất mốc 1.670 điểm cho thấy áp lực ngắn hạn lên nhóm ngân hàng và vốn hóa lớn.",
+   "detail": "VN-Index đóng phiên 11/12 ở khoảng 1.660 điểm, giảm 12 điểm (-0,7%), với 192 mã giảm và 108 mã tăng trên HOSE. Thanh khoản khớp lệnh HOSE chỉ hơn 7.960 tỷ đồng, tổng giá trị giao dịch ba sàn khoảng 15.500 tỷ đồng. Khối ngoại bán ròng 734 tỷ đồng trên HOSE, riêng HDB 521 tỷ đồng, kế đến PNJ 80 tỷ, STB 46 tỷ, VPL 40 tỷ và PVT 36 tỷ. Chiều mua, FPT được mua ròng 109 tỷ đồng, SHB 29 tỷ, TCB 27 tỷ. Diễn biến này đảo chiều so với phiên 9/12 khi khối ngoại quay lại mua ròng và VN-Index tăng 1,77%."
+  },
   {
    "u": "https://cafef.vn/fed-tang-lai-suat-chuyen-gia-chi-ten-4-nhom-co-phieu-hiem-hoi-co-kha-nang-nguoc-dong-188261210220502466.chn",
    "t": "Fed tăng lãi suất, chuyên gia chỉ tên 4 nhóm cổ phiếu hiếm hoi có khả năng \"ngược dòng\"",
    "src": "CafeF",
    "d": "2026-12-11T00:03:00+07:00",
    "c": "stk",
-   "why": "Fed tăng lãi suất và báo hiệu tăng tiếp năm 2027 là yếu tố bất lợi cho dòng tiền vào chứng khoán Việt Nam, nhất là nhóm chứng khoán, bất động sản, ngân hàng.",
-   "detail": "Fed tăng 25 điểm cơ bản, đưa lãi suất điều hành lên vùng 4% đến 4,25%, và báo hiệu tăng thêm ít nhất hai đợt trong năm 2027. Thống kê 17 lần Fed tăng lãi suất từ 2017 đến 2026 cho thấy VN-Index bình quân giảm 0,68% sau 5 phiên, 1,3% sau 10 phiên và 1,77% sau 20 phiên. Trong 37 nhóm ngành, chỉ 4 nhóm có trung vị hiệu suất dương sau 20 phiên: thuốc lá (+1,68%), phần mềm và dịch vụ điện toán (+0,96%), lâm nghiệp và giấy (+0,74%), viễn thông cố định (+0,42%). Đây là số liệu quá khứ, không bảo đảm lặp lại."
+   "why": "Fed vừa tăng lãi suất 25 điểm cơ bản, thống kê lịch sử cho thấy VN-Index thường chịu áp lực trong 20 phiên sau đó.",
+   "detail": "Fed tăng 25 điểm cơ bản, đưa lãi suất lên vùng 4-4,25%, và phát tín hiệu tăng thêm ít nhất hai lần trong năm 2027. Theo thống kê của ABS trên 17 lần Fed tăng lãi suất từ 2017 đến 2026, VN-Index trung bình giảm 1,77% sau 20 phiên. Nhóm nhạy cảm lãi suất giảm nhiều: chứng khoán -3,55%, bất động sản -1,85%, ngân hàng -0,99%, còn thiết bị và dịch vụ dầu khí -6,21%. Bốn nhóm có trung vị hiệu suất dương là thuốc lá, phần mềm và dịch vụ điện toán, lâm nghiệp và giấy, viễn thông cố định. Bài viết lưu ý kết quả lịch sử không đủ để ra quyết định đầu tư."
   },
   {
-   "u": "https://vnexpress.net/vang-chung-khoan-my-cung-bi-ban-thao-5154856.html",
-   "t": "Vàng, chứng khoán Mỹ cùng bị bán tháo",
+   "u": "https://vnexpress.net/co-phieu-kienlongbank-rot-gia-sau-giai-thich-khong-can-thiep-vao-giao-dich-5155026.html",
+   "t": "Cổ phiếu KienlongBank rớt giá sau giải thích 'không can thiệp vào giao dịch'",
    "src": "VnExpress",
-   "d": "2026-12-11T07:26:09+07:00",
+   "d": "2026-12-11T14:16:54+07:00",
    "c": "fin",
-   "why": "Chứng khoán Mỹ và vàng cùng bị bán mạnh sau lạm phát cao và Fed tăng lãi suất, tác động trực tiếp tới tâm lý nhà đầu tư và giá vàng trong nước.",
-   "detail": "Phiên 10/12, Dow Jones giảm hơn 1.500 điểm (3,1%) về mức thấp nhất từ đầu tháng 11, S&P 500 và Nasdaq mỗi chỉ số giảm khoảng 3%. Nguyên nhân là lo ngại về vốn đầu tư cho AI, khi Nscale dừng xây trung tâm dữ liệu cho Anthropic, cùng lạm phát dai dẳng với CPI tháng 11 tăng 3,7% so với cùng kỳ; Nvidia mất hơn 5%, AMD và Intel giảm khoảng 7%. Vàng thế giới giảm 149 USD xuống 3.682 USD/ounce, sáng 11/12 còn khoảng 3.665 USD, do lãi suất và đồng USD tăng. Trong nước, vàng miếng SJC giảm 1,2 triệu đồng còn 131,3 đến 135,3 triệu đồng/lượng."
+   "why": "Cú đảo chiều của KLB sau 12 phiên tăng nóng là lời nhắc về rủi ro ở các mã tăng mạnh không có thông tin hỗ trợ.",
+   "detail": "KLB tăng 12 phiên liên tiếp, trong đó 5 phiên trần từ 3 đến 9/12, tổng cộng hơn 85% trong khoảng nửa tháng, đưa vốn hóa từ khoảng 7.640 tỷ đồng lên trên 14.000 tỷ đồng. Chiều 10/12, KienlongBank giải trình hoạt động kinh doanh bình thường, nhiều chỉ tiêu đạt và vượt kế hoạch, đà tăng do cung cầu và Phó chủ tịch HĐQT Nguyễn Thị Hồng Hạnh khẳng định ngân hàng không can thiệp vào giao dịch. Sáng 11/12, KLB giảm hơn 4% xuống 18.150 đồng, dẫn đầu mức giảm nhóm ngân hàng, với gần 1 triệu cổ phiếu được giao dịch. Vietstock cũng ghi nhận ngân hàng không phát sinh thông tin trọng yếu để giải thích mức tăng."
   },
   {
-   "u": "https://cafef.vn/thi-truong-phai-sinh-soi-dong-giua-luc-ndt-chan-chang-buon-giao-dich-co-phieu-co-so-188261210223503135.chn",
-   "t": "Thị trường phái sinh sôi động giữa lúc NĐT chán chẳng buồn giao dịch cổ phiếu cơ sở",
+   "u": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "t": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "src": "CNBC",
+   "d": "2026-12-11T08:52:24+00:00",
+   "c": "fin",
+   "why": "Giá dầu giảm khoảng 5% giúp giảm áp lực chi phí và lạm phát cho các nước nhập khẩu như Việt Nam, nhưng tác động lên cổ phiếu dầu khí.",
+   "detail": "Theo CNBC, giá dầu giảm khoảng 5% trong ngày thứ Sáu 11/12 khi diễn biến chính trị ở Mỹ và Israel làm tăng hy vọng xung đột Iran hạ nhiệt. Tại Israel, ông Gadi Eisenkot đã thay ông Netanyahu làm Thủ tướng và được ông Trump mời tới Nhà Trắng; tại Mỹ, Hạ viện thông qua bước đầu nghị quyết dừng chiến tranh với Iran dù Nhà Trắng phản đối. Trước đó, Brent đã hồi phục trong phiên 10/12 do bất ổn vận chuyển dầu tại Trung Đông, và vụ F-16 Mỹ rơi ở eo biển Hormuz vẫn chưa được làm rõ. Với nhà đầu tư Việt Nam, giá dầu biến động mạnh ảnh hưởng tới giá xăng, lạm phát và nhóm cổ phiếu dầu khí như PVS, PVT vốn bị khối ngoại bán ròng hôm nay."
+  },
+  {
+   "u": "https://cafef.vn/gia-vang-hom-nay-11-12-pnj-giam-soc-4-trieu-dong-luong-vang-trong-nuoc-xuong-day-1-tuan-188261211104112366.chn",
+   "t": "Giá vàng hôm nay 11/12: PNJ giảm sốc 4 triệu đồng/lượng, vàng trong nước xuống đáy 1 tuần",
    "src": "CafeF",
-   "d": "2026-12-11T00:01:00+07:00",
+   "d": "2026-12-11T10:41:00+07:00",
    "c": "stk",
-   "why": "Thanh khoản cổ phiếu cơ sở xuống thấp nhất hơn một năm cho thấy dòng tiền đang đứng ngoài, hạn chế sức bật của VN-Index.",
-   "detail": "Giá trị khớp lệnh trên HOSE phiên 10/12 chỉ khoảng 7.000 tỷ đồng, thấp nhất kể từ 10/4/2025, và từ đầu tháng 12 thanh khoản khớp lệnh luôn dưới 10.000 tỷ đồng mỗi phiên, thấp nhất hai năm. Ngược lại, phái sinh bình quân tháng 12 vượt 43.000 tỷ đồng mỗi phiên, tháng thứ hai tăng liên tiếp. Dư nợ margin lập kỷ lục mới nhưng chủ yếu đến từ khoản vay dạng deal của tổ chức, cổ đông lớn, lãnh đạo doanh nghiệp. Vietstock cũng nhận định khối lượng giao dịch dưới trung bình 20 phiên cho thấy tâm lý thận trọng, dù MACD và Stochastic đã phát tín hiệu khởi sắc."
+   "why": "Vàng trong nước giảm 1,2 đến 4 triệu đồng/lượng trong một buổi sáng, ảnh hưởng trực tiếp người đang nắm giữ vàng miếng và vàng nhẫn.",
+   "detail": "Sáng 11/12, giá vàng trong nước đồng loạt giảm 1,2 đến 1,3 triệu đồng/lượng, riêng vàng nhẫn PNJ giảm tới 4 triệu đồng/lượng. Vàng miếng SJC mất 1,2 triệu đồng ở cả hai chiều, xuống 135,3 triệu đồng/lượng chiều bán, và các thương hiệu SJC, DOJI, Phú Quý, BTMC cùng lao dốc. Giá vàng gần như quay về điểm xuất phát của tuần trước, xuống đáy một tuần. Diễn biến này diễn ra ngay sau quyết định tăng lãi suất của Fed."
   },
   {
-   "u": "https://cafef.vn/pnj-chay-hang-sau-khi-tung-chinh-sach-bat-ngo-188261211103630866.chn",
-   "t": "PNJ \"cháy hàng\" sau khi tung chính sách bất ngờ",
+   "u": "https://cafef.vn/tong-thong-my-donald-trump-noi-se-gia-han-dinh-chien-thuong-mai-voi-trung-quoc-188261211135503633.chn",
+   "t": "Tổng thống Mỹ Donald Trump nói sẽ gia hạn đình chiến thương mại với Trung Quốc",
    "src": "CafeF",
-   "d": "2026-12-11T10:39:00+07:00",
-   "c": "stk",
-   "why": "PNJ tăng trần nhờ chính sách mới cho khách hàng giữa lúc chịu áp lực mua lại trang sức lớn, đáng chú ý với cổ đông và người mua trang sức PNJ.",
-   "detail": "PNJ cho khách mua kim cương hoặc trang sức vỏ vàng, bạch kim trước 1/12/2026 lựa chọn giữ sản phẩm và nhận thêm giá trị đồng hành để mua hàng mới, hoặc đổi sang sản phẩm mới, áp dụng từ 8/12/2026 đến 8/2/2027; giá trị này không quy đổi ra tiền mặt. Phiên 11/12, cổ phiếu tăng trần với gần 15 triệu đơn vị khớp và trắng bên bán, lần đầu đóng cửa tím từ ngày 20/10, nhưng vẫn thấp hơn khoảng 67% so với giữa tháng 9. Nghĩa vụ mua lại của PNJ đã tăng từ khoảng 21.000 lên gần 26.000 tỷ đồng tính đến 30/11, lợi nhuận 9 tháng giảm 71% còn khoảng 471 tỷ đồng, và công ty dự kiến huy động khoảng 8.000 tỷ đồng vốn mới. Chính sách mới giúp giảm áp lực tiền mặt nhưng rủi ro tài chính vẫn lớn."
-  },
-  {
-   "u": "http://vietstock.vn/2026/12/khong-phat-sinh-thong-tin-trong-yeu-vi-sao-thi-gia-klb-tang-85-sau-12-phien-830-1522816.htm",
-   "t": "Không phát sinh thông tin trọng yếu, vì sao thị giá KLB tăng 85% sau 12 phiên?",
-   "src": "Vietstock",
-   "d": "2026-12-11T10:00:00+07:00",
-   "c": "stk",
-   "why": "KLB tăng nóng 85% trong 12 phiên mà không có thông tin trọng yếu, cho thấy rủi ro biến động mạnh ở cổ phiếu ngân hàng nhỏ.",
-   "detail": "Cổ phiếu KLB của KienlongBank tăng khoảng 85% trong 12 phiên liên tiếp từ 25/11 đến 10/12, trong đó có 5 phiên tăng trần từ 3/12 đến 9/12, đóng cửa 18.900 đồng mỗi cổ phiếu ngày 10/12. Ngân hàng giải trình hoạt động bình thường, phần lớn chỉ tiêu kinh doanh đạt và vượt kế hoạch, giá tăng do cung cầu và ngân hàng không can thiệp. Đợt tăng nóng diễn ra trong khi thanh khoản chung của thị trường xuống thấp nhất hơn một năm."
+   "d": "2026-12-11T15:40:00+07:00",
+   "c": "fin",
+   "why": "Đình chiến thương mại Mỹ Trung được gia hạn giúp giảm rủi ro thuế quan cho chuỗi cung ứng châu Á, trong đó có hàng xuất khẩu Việt Nam.",
+   "detail": "Ông Trump cho biết sẽ gia hạn thỏa thuận đình chiến thương mại với Trung Quốc, hiện có hiệu lực đến 10/1/2027, nhưng không nêu thời hạn mới. Hai bên còn bất đồng về việc Trung Quốc nới kiểm soát xuất khẩu đất hiếm, cam kết mua đậu tương và nông sản, cùng dự luật hạn chế bán chip AI và thiết bị sản xuất chip cho Trung Quốc mà Bắc Kinh dọa trả đũa. Hồi tháng 9, hai bên đồng ý cắt thuế với khoảng 30 tỷ USD hàng hóa mỗi bên, nhưng việc giảm thuế chính thức chưa có hiệu lực trước tháng 1/2027. Cuộc gặp Trump và Tập Cận Bình tại Thượng đỉnh G20 tuần tới nếu diễn ra sẽ là lần thứ tư trong năm 2026."
   },
   {
    "u": "http://vietstock.vn/2026/12/nganh-dien-truoc-nguy-co-thieu-cung-nam-2027-75-co-phieu-van-chim-trong-sac-do-830-1522808.htm",
@@ -76,80 +85,71 @@
    "src": "Vietstock",
    "d": "2026-12-11T09:25:32+07:00",
    "c": "stk",
-   "why": "Nguy cơ thiếu điện năm 2027 ảnh hưởng tới sản xuất và nhóm cổ phiếu điện, vốn phần lớn vẫn giảm giá trong năm 2026.",
-   "detail": "Nhu cầu điện có thể tăng khoảng 12% mỗi năm giai đoạn 2027 đến 2028, trong khi giai đoạn 2025 đến 2030 cần khoảng 116 GW công suất mới nhưng mới có khoảng 4,6 GW vận hành; Bộ Công Thương ước tính thiếu 4.256 MW năm 2027 và hơn 13.000 MW từ năm 2029. Giá thị trường điện tháng 10/2026 đạt 1.787 đồng/kWh, gấp 3,4 lần cùng kỳ, thủy điện 10 tháng giảm 16,2%. Dù vậy, 21/28 cổ phiếu ngành điện giảm từ đầu năm, mạnh nhất là HDG (-32,7%), TV2 (-23,66%), HND (-21,28%), chỉ PGV (+12,04%) và POW (+0,78%) tăng. Theo MBS, PC1 có thể tăng lợi nhuận hơn 40% năm 2027, còn POW dự kiến giảm."
-  },
-  {
-   "u": "https://vnexpress.net/nghi-si-my-chi-trich-tham-hoa-phan-gian-sau-phien-dieu-tran-kin-voi-jensen-huang-5154848.html",
-   "t": "Nghị sĩ Mỹ chỉ trích 'thảm họa phản gián' sau phiên điều trần kín với Jensen Huang",
-   "src": "VnExpress",
-   "d": "2026-12-11T07:23:46+07:00",
-   "c": "pol",
-   "why": "Bê bối chip Nvidia bị buôn lậu sang Trung Quốc kéo nhóm cổ phiếu AI và bán dẫn toàn cầu, ảnh hưởng tới chuỗi cung ứng có liên quan tới Việt Nam.",
-   "detail": "Nhiều thành viên Ủy ban Tình báo Hạ viện Mỹ thất vọng sau gần ba giờ chất vấn CEO Jensen Huang, gọi đây là \"thảm họa phản gián\" và cho rằng ông thiếu nhận thức về an ninh quốc gia. Đây là lần thứ ba trong tháng ông Huang ra trước Quốc hội; Nvidia cam kết giữ quyền sở hữu các hệ thống AI cung cấp cho nhà cung cấp đám mây để ngăn chip bị chuyển sang Trung Quốc. Cổ phiếu Nvidia đã trả lại gần hết mức tăng kể từ ngày 23/11 và giảm hơn 5% trong phiên 10/12. Wired nhận xét tranh cãi quanh Nvidia đang làm lu mờ câu hỏi vì sao cần kiểm soát chip với Trung Quốc."
+   "why": "Nguy cơ thiếu điện năm 2027 liên quan sản xuất của doanh nghiệp, trong khi 75% cổ phiếu ngành điện vẫn giảm giá từ đầu năm.",
+   "detail": "Báo cáo của Bộ Công Thương ước tính hệ thống có thể thiếu 4.256 MW công suất năm 2027 và trên 13.000 MW từ năm 2029, trong khi SHS dự báo nhu cầu điện tăng khoảng 12% mỗi năm giai đoạn 2027-2028. Dù vậy, 21/28 mã ngành điện được theo dõi giảm giá từ đầu năm 2026, mạnh nhất là HDG (-32,7%), TV2 (-23,66%) và HND (-21,28%), còn PGV tăng 12,04% và POW tăng 0,78%. MBS cũng dự phóng lợi nhuận ngành điện năm 2027 phân hóa rõ, có doanh nghiệp lớn tăng hơn 40% nhưng có tên tuổi sụt giảm. Điều này cho thấy triển vọng thiếu hụt nguồn điện chưa đủ tạo động lực chung cho nhóm cổ phiếu này."
   }
  ],
  "next": [
-  "Diễn biến VN-Index quanh 1.672 điểm và liệu thanh khoản khớp lệnh HOSE có quay lại trên 10.000 tỷ đồng",
-  "Phản ứng của giá vàng SJC và vàng thế giới quanh mốc 3.700 USD/ounce sau khi Fed báo hiệu tăng thêm lãi suất năm 2027",
-  "Phiên điều trần thứ Hai của Thống đốc Fed Lisa Cook và các biện pháp tiếp theo của Mỹ với chip Nvidia",
-  "Kế hoạch huy động vốn của PNJ và diễn biến cổ phiếu KLB sau đợt tăng nóng"
+  "Dòng tiền khối ngoại sau phiên bán ròng 744 tỷ đồng, đặc biệt ở HDB và nhóm ngân hàng, và liệu thanh khoản HOSE có thoát khỏi vùng 8.000 tỷ đồng",
+  "Diễn biến chiến sự Iran và giá dầu sau khi chính phủ mới của ông Eisenkot nhậm chức và Hạ viện Mỹ thúc nghị quyết dừng chiến tranh",
+  "Nguy cơ chính phủ Mỹ đóng cửa và cuộc gặp Trump và Tập Cận Bình tại Thượng đỉnh G20 tuần tới quanh việc gia hạn đình chiến thương mại",
+  "Mức độ lo ngại về nguồn vốn cho AI trên thị trường tín dụng và tác động lên cổ phiếu công nghệ như Nvidia"
  ],
  "keywords": [
   {
-   "k": "Nvidia",
-   "n": 9
-  },
-  {
-   "k": "Eisenkot",
-   "n": 7
-  },
-  {
-   "k": "Jensen Huang",
+   "k": "Israel",
    "n": 6
   },
   {
    "k": "Netanyahu",
-   "n": 6
+   "n": 5
+  },
+  {
+   "k": "Eisenkot",
+   "n": 4
+  },
+  {
+   "k": "Trump",
+   "n": 4
+  },
+  {
+   "k": "Giá vàng",
+   "n": 4
+  },
+  {
+   "k": "KienlongBank",
+   "n": 3
+  },
+  {
+   "k": "Nvidia",
+   "n": 3
   },
   {
    "k": "Anthropic",
    "n": 3
   },
   {
-   "k": "đầu bếp gốc Hoa",
+   "k": "Iran",
    "n": 3
   },
   {
-   "k": "Fed",
+   "k": "cổ tức",
+   "n": 3
+  },
+  {
+   "k": "G20",
    "n": 2
   },
   {
-   "k": "giá vàng",
+   "k": "PNJ",
    "n": 2
   },
   {
-   "k": "VN-Index",
+   "k": "Houthi",
    "n": 2
   },
   {
-   "k": "chip smuggling",
-   "n": 2
-  },
-  {
-   "k": "Bamboo Airways",
-   "n": 2
-  },
-  {
-   "k": "ngành điện",
-   "n": 2
-  },
-  {
-   "k": "Iran",
-   "n": 2
-  },
-  {
-   "k": "phái sinh",
+   "k": "Dario Amodei",
    "n": 2
   }
  ]
