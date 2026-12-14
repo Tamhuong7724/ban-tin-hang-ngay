@@ -1,74 +1,83 @@
 {
-  "generated": "2026-12-14T11:43:07+07:00",
-  "based_on": "2026-12-14T10:43:21+07:00",
-  "headline": "Thanh khoản chứng khoán xuống đáy dù lãi suất huy động hạ nhiệt, trong khi ông Trump dọa tấn công Iran và G20 tại Mỹ khai mạc tuần này.",
+  "generated": "2026-12-14T17:42:00+07:00",
+  "based_on": "2026-12-14T15:24:18+07:00",
+  "headline": "VN-Index hồi gần 15 điểm phiên sáng khi thị trường đếm ngược tới ngày gần 300 mã HNX chuyển sang HoSE, còn G20 khai mạc tại Miami giữa căng thẳng Mỹ - Iran.",
   "sections": [
     {
       "c": "pol",
-      "headline": "G20 ở Florida thành tâm điểm ngoại giao khi Trump dọa chuyển sang tấn công Iran và Israel có chính phủ mới.",
-      "text": "Hội nghị thượng đỉnh G20 tuần này tại Mỹ được siết an ninh chưa từng có ở hạt Miami-Dade, với tiêm kích và drone được điều động; Reuters nhận định một ông Trump suy yếu tới G20 để tìm thắng lợi. Thủ tướng Anh Burnham tuyên bố sẽ đòi ngừng bắn ngay lập tức ở Ukraine nếu ông Putin dự họp qua video, còn Tổng thống Brazil Lula xác nhận gặp ông Tập, ông Carney và bà Sheinbaum nhưng chưa có lịch gặp riêng ông Trump. Ở Trung Đông, ông Trump nói Mỹ có thể chuyển sang 'tấn công' và 'kết thúc tất cả' với Iran khi cuộc chiến bước sang tháng thứ mười, trong khi Ngoại trưởng Iran khẳng định không có giải pháp quân sự. Tân Thủ tướng Israel Gadi Eisenkot sẽ tới Mar-a-Lago tuần tới, giữa lúc hàng nghìn người cánh hữu biểu tình ở Tel Aviv theo lời kêu gọi của cựu Thủ tướng Netanyahu và tân Ngoại trưởng Israel thừa nhận 'thảm họa nhân đạo' ở Gaza. Động đất ở tỉnh Cam Túc, Trung Quốc làm ít nhất 39 người chết, và cựu Thủ tướng Canada Paul Martin, một kiến trúc sư của G20, qua đời ở tuổi 88."
+      "headline": "G20 khai mạc tại Miami trong lúc ông Trump dọa chuyển sang tấn công Iran và Iran tiếp tục tập kích vùng Vịnh.",
+      "text": "Hội nghị thượng đỉnh G20 diễn ra hai ngày 14 và 15/12 tại Miami với đợt siết an ninh chưa từng có, Mỹ điều cả tiêm kích và drone bảo vệ. Thủ tướng Anh Burnham tuyên bố sẽ đòi ông Putin ngừng bắn ngay ở Ukraine nếu lãnh đạo Nga dự họp qua video, trong khi ít nhất 14 vận tải cơ Il-76 của Nga đã bay tới Kaliningrad trong hai ngày giữa lúc căng thẳng với NATO tăng. Ở Trung Đông, cuộc chiến với Iran bước sang tháng thứ mười: ông Trump nói Mỹ có thể chuyển sang 'tấn công' để 'kết thúc tất cả', Iran nhận đã dùng drone tấn công một căn cứ không quân của Kuwait, và ông Trump tỏ ra 'không vui' với việc Houthi nhắm vào Saudi Arabia. Tân Thủ tướng Israel Gadi Eisenkot sẽ tới Florida gặp ông Trump tuần tới để bàn về Gaza và Iran. Tại Trung Quốc, trận động đất 5,8 độ ở Cam Túc đã làm ít nhất 61 người chết, buộc ông Tập ra chỉ thị khẩn giữa chuyến công du Mỹ."
     },
     {
       "c": "ai",
-      "headline": "Niềm tin và an toàn AI lên đầu chương trình nghị sự, từ Microsoft, Anthropic tới Thủ tướng Australia.",
-      "text": "Chủ tịch Microsoft Brad Smith hối thúc Quốc hội Mỹ nhanh chóng đặt ra các biện pháp bảo vệ AI vì thiếu niềm tin của công chúng có thể kìm hãm đổi mới, cùng lúc sự cố dịch vụ toàn cầu của Microsoft khiến IndiGo, hãng bay lớn nhất Ấn Độ, hủy hàng trăm chuyến. Anthropic khảo sát 490.074 người dùng Claude và Claude Code và yêu cầu lớn nhất là an toàn AI, còn Thủ tướng Australia kêu gọi con người giữ quyền kiểm soát AI giữa làn sóng tấn công mạng. Về đầu tư, Reuters cho biết giao dịch cổ phiếu AI từng rất nóng ở châu Á đang bị nghi ngờ khi chính phủ can thiệp, chứng khoán châu Á hồi phục và hướng sự chú ý vào các ngân hàng trung ương cùng Nvidia, trong khi ông Kashkari của Fed nói chưa thấy dấu hiệu bong bóng AI. GenK chỉ ra nghịch lý cơn sốt AI có thể khiến laptop giảm từ 16GB xuống 8GB RAM và DDR4 quay lại. Ở Việt Nam, CEO Sky Mavis Nguyễn Thành Trung cho rằng Việt Nam còn khoảng 2 đến 3 năm để tận dụng làn sóng AI."
+      "headline": "An toàn AI thành chủ đề nóng khi lãnh đạo Anthropic, Microsoft và cựu nhân viên các phòng lab cùng lên tiếng, còn OpenAI được cho là hụt doanh thu.",
+      "text": "CEO Anthropic Dario Amodei thừa nhận 'chúng tôi không biết' các mô hình AI hoạt động thế nào, ví việc làm ra chúng giống trồng cây hơn xây cầu; khảo sát của Anthropic với 490.074 người dùng Claude và Claude Code cho thấy yêu cầu lớn nhất là an toàn AI. Chủ tịch Microsoft Brad Smith kêu gọi Quốc hội Mỹ nhanh chóng đặt hàng rào bảo vệ, cảnh báo thiếu niềm tin của công chúng có thể kìm hãm đổi mới. Cựu nhân viên an toàn của OpenAI và Anthropic đang vận động nhà lập pháp làm chậm việc phát triển AI tiên phong. Về kinh doanh, OpenAI được cho là đã hụt phần lớn mục tiêu doanh thu tháng 11, và một nhà phân tích cho rằng Nvidia nên hạ dự báo tăng trưởng doanh thu 2027 từ 75% xuống 55 đến 60% để giúp nhóm chip tạo đáy. Trong nước, CEO Sky Mavis Nguyễn Thành Trung cho rằng Việt Nam còn khoảng 2 đến 3 năm để tận dụng làn sóng AI."
     },
     {
       "c": "stk",
-      "headline": "VN-Index quanh 1.660 điểm với thanh khoản chỉ 15.200 tỷ đồng/phiên, thấp hơn đỉnh đầu năm hơn 60%.",
-      "text": "Phiên 11/12, VN-Index giảm 11,93 điểm (−0,71%) xuống 1.660,1 điểm và HNX-Index giảm 0,36% còn 226,83 điểm, với độ rộng nghiêng hẳn về bên bán (55 mã tăng, 306 mã giảm). Thanh khoản bình quân tháng 12/2026 chỉ còn khoảng 15.200 tỷ đồng/phiên, giảm hơn 60% so với đỉnh đầu năm, dù lãi suất huy động đã đảo chiều hạ nhiệt từ hai tháng trước; MBS cho rằng tiền gửi kỳ hạn dài chỉ quay lại chứng khoán khi đáo hạn. Giới phân tích dự báo chỉ số tích lũy trong vùng 1.630 đến 1.690 điểm cuối năm, còn về dài hạn một công ty chứng khoán đưa kịch bản 1.900 điểm năm 2027 khi lãi suất hạ từ Quý 3/2027. Áp lực bán giải chấp vẫn hiện diện với RYG và LCG, SGI Capital cho rằng bất động sản trầm lắng buộc một số nhà đầu tư bán cổ phiếu lấy tiền mặt, trong khi Vietstock điểm 10 mã nóng tuần này gồm ACB, DPM, FPT, GAS, OCB, PLX, STB, SHB, VNM, VJC. Tuần 14-18/12 có các đợt chốt quyền cổ tức, cao nhất 27,5% ở Masan High-Tech Materials (MSR), cùng Vinamilk và Minh Phú."
+      "headline": "Thị trường hồi phục phiên sáng nhưng thanh khoản vẫn ở đáy, mọi sự chú ý dồn vào ngày 28/12 hợp nhất sàn.",
+      "text": "Phiên sáng 14/12, VN-Index tăng gần 15 điểm (+0,9%) lên 1.674,99 điểm, HNX-Index tăng 0,97% lên 229,04 điểm, với 346 mã tăng và 216 mã giảm; phiên trước đó (11/12) VN-Index đóng cửa ở 1.660,1 điểm, giảm 11,93 điểm. Thanh khoản tháng 12 chỉ bình quân 15.200 tỷ đồng/phiên, giảm hơn 60% so với đỉnh đầu năm dù lãi suất huy động đã hạ nhiệt từ hai tháng trước, vì nhiều tiền còn bị khóa trong sổ tiết kiệm kỳ hạn dài. Ngày 28/12, gần 300 cổ phiếu niêm yết trên HNX sẽ chuyển sang HoSE và được tính ngay vào VN-Index, đồng thời thị trường chia thành hai bảng Prime Board và Standard Board theo quy chế VNX vừa ban hành. Tuần này có nhiều doanh nghiệp chốt quyền cổ tức như Masan High-Tech Materials (tỷ lệ cao nhất 27,5%), Vinamilk, Minh Phú. Ở chiều tiêu cực, cổ phiếu DCL của Dược Cửu Long giảm sàn phiên thứ 19 liên tiếp, còn một cổ phiếu ngân hàng tăng 100% sau 3 tuần, vốn hóa thêm khoảng 7.500 tỷ đồng."
     },
     {
       "c": "fin",
-      "headline": "Rủi ro Iran và lãi suất cao chi phối tài chính, còn Việt Nam đón đơn hàng Boeing trước thỏa thuận thương mại với Mỹ.",
-      "text": "Sun PhuQuoc Airways đặt mua tới 20 máy bay Boeing 777-9 ngay trước thời điểm dự kiến ký thỏa thuận thương mại Mỹ - Việt Nam, một tín hiệu đáng chú ý cho quan hệ thương mại song phương. Ở Trung Đông, Iran tuyên bố năm tàu chở dầu trúng thủy lôi ở eo biển Hormuz nhưng Mỹ bác bỏ, còn ông Trump nói có thể 'tấn công' Iran, khiến rủi ro nguồn cung dầu vẫn treo lơ lửng. Tại Mỹ, lạm phát dai dẳng và quyết tâm tăng lãi suất của Fed làm dấy lên lo ngại suy thoái, trong khi Chủ tịch Fed Kevin Warsh sắp phải đối mặt vụ việc Lisa Cook. Trong nước, vay mua nhà, xe ảm đạm vì lãi suất cao khiến nhân viên ngân hàng phải chạy chỉ tiêu bằng bán chéo thẻ, bảo hiểm; giá vàng miếng SJC đứng ở 136 triệu đồng/lượng, cao hơn thế giới hơn 18 triệu đồng/lượng. Tổng thống Hàn Quốc Lee Jae Myung nói với CNBC rằng lúc này có thể là 'thời điểm rẻ nhất' của chứng khoán Hàn Quốc, phản ánh nỗ lực xóa 'Korea discount'."
+      "headline": "Doanh nghiệp Việt ký loạt thỏa thuận lớn với Mỹ, nổi bật là đơn hàng tối đa 20 máy bay Boeing 777X trị giá 19,5 tỷ USD.",
+      "text": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước Tô Lâm, Sun PhuQuoc Airways ký thỏa thuận mua tối đa 20 máy bay Boeing 777X trị giá 19,5 tỷ USD, còn Vietnam Airlines thuê 19 chiếc 737-8 với giá trị hơn 3 tỷ USD. Ông Tô Lâm cũng đề nghị FedEx phát triển đầu mối hàng hóa hàng không tại Long Thành và Gia Bình, và T&T Group hợp tác với hai đối tác Mỹ sản xuất biocarbon tại Việt Nam. Trong nước, đến 3/12, 20 bộ, cơ quan trung ương mới giải ngân gần 120.000 tỷ đồng vốn đầu tư công, đạt 75,2% kế hoạch, thấp hơn bình quân cả nước. Giá vàng miếng SJC đứng ở 136 triệu đồng/lượng, cao hơn thế giới hơn 18 triệu đồng, người mua ở đỉnh đầu tuần trước đang lỗ 5 đến 7 triệu đồng/lượng. Quốc tế, ông Trump nói thỏa thuận thương mại Mỹ - Ấn Độ 'rất gần', còn sự cố Microsoft toàn cầu khiến IndiGo hủy hàng trăm chuyến bay."
     }
   ],
   "watch": [
+    {
+      "u": "https://cafef.vn/dung-2-tuan-nua-hang-trieu-nha-dau-tu-chung-khoan-se-chung-kien-mot-thay-doi-mang-tinh-lich-su-18826121415065186.chn",
+      "t": "Đúng 2 tuần nữa, hàng triệu nhà đầu tư chứng khoán sẽ chứng kiến một thay đổi mang tính lịch sử",
+      "src": "CafeF",
+      "d": "2026-12-14T15:07:00+07:00",
+      "c": "stk",
+      "why": "Thay đổi cấu trúc thị trường lớn nhất trong nhiều năm, ảnh hưởng trực tiếp tới VN-Index, các quỹ chỉ số và nhà đầu tư đang nắm cổ phiếu sàn HNX.",
+      "detail": "Ngày 28/12, khoảng 299 cổ phiếu niêm yết trên HNX sẽ chuyển sang HoSE, nâng số mã trên HoSE lên khoảng 703 và được tính vào VN-Index ngay từ phiên đầu. Phiên cuối trên HNX là 23/12, các mã tạm ngừng giao dịch 24 đến 25/12, biên độ giá giảm từ ±10% xuống ±7%. HNX-Index và HNX30 sẽ ngừng cập nhật từ 28/12. Cùng ngày, cổ phiếu HoSE được chia thành Prime Board và Standard Board; theo quy chế VNX vừa ban hành, bảng Chính yêu cầu vốn điều lệ từ 1.000 tỷ đồng và không thuộc diện cảnh báo, kiểm soát. Nhà đầu tư nên kiểm tra mã mình đang giữ sẽ thuộc bảng nào."
+    },
     {
       "u": "https://cafef.vn/lai-suat-huy-dong-ha-nhiet-vi-sao-thanh-khoan-chung-khoan-van-xuong-day-188261214100618666.chn",
       "t": "Lãi suất huy động hạ nhiệt, vì sao thanh khoản chứng khoán vẫn \"xuống đáy\"?",
       "src": "CafeF",
       "d": "2026-12-14T10:07:00+07:00",
       "c": "stk",
-      "why": "Thanh khoản là yếu tố quyết định sức bật của VN-Index cuối năm, và bài viết giải thích vì sao tiền rẻ hơn vẫn chưa chảy vào cổ phiếu.",
-      "detail": "Theo số liệu MBS được CafeF dẫn, thanh khoản toàn thị trường tháng 12/2026 bình quân khoảng 15.200 tỷ đồng/phiên, giảm 7,7% so với tháng 11 và thấp hơn hơn 60% so với đỉnh khoảng 38.600 tỷ đồng/phiên hồi tháng 1. Lãi suất huy động kỳ hạn 6 đến 12 tháng từng lên 8,1% vào tháng 9 trước khi Ngân hàng Nhà nước chỉ đạo giảm ít nhất 0,5 điểm phần trăm, chấm dứt 11 tháng tăng liên tục. Nguyên nhân chính là tiền đã bị khóa trong tiền gửi kỳ hạn dài lãi cao, và MBS cho rằng dòng tiền này chỉ quay lại chứng khoán khi đáo hạn, thường sau 3 đến 6 tháng. Điều này khớp với nhận định VN-Index tích lũy trong vùng 1.630 đến 1.690 điểm những tuần cuối năm."
+      "why": "Giải thích vì sao tiền chưa quay lại chứng khoán dù lãi suất đã giảm, yếu tố quyết định sức bật của thị trường cuối năm.",
+      "detail": "Thanh khoản tháng 12/2026 bình quân chỉ 15.200 tỷ đồng/phiên, giảm hơn 60% so với đỉnh 38.643 tỷ đồng/phiên hồi tháng 1. Theo MBS, khi lãi suất tiết kiệm lên đỉnh 9 đến 9,5% hồi tháng 9, nhiều tiền đã bị khóa vào kỳ hạn 6 đến 24 tháng, nên dù lãi suất giảm từ tháng 10, dòng tiền thường mất 3 đến 6 tháng mới quay lại. Cùng lúc, MBS cho rằng dòng tiền bắt đáy đang được kích hoạt ở vùng chiết khấu sâu. Bối cảnh vĩ mô vẫn tích cực với GDP 11 tháng tăng 9,01%, cho thấy điểm nghẽn nằm ở dòng tiền hơn là ở nền kinh tế."
     },
     {
-      "u": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
-      "t": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
-      "src": "CNBC",
-      "d": "2026-12-14T03:13:05+00:00",
-      "c": "fin",
-      "why": "Đơn hàng xuất hiện ngay trước khi Mỹ và Việt Nam dự kiến ký thỏa thuận thương mại, có ý nghĩa với xuất khẩu và quan hệ thương mại song phương.",
-      "detail": "Sun PhuQuoc Airways đặt mua tới 20 máy bay Boeing 777-9, được công bố ngay trước thời điểm dự kiến ký thỏa thuận thương mại Mỹ - Việt Nam. Các đơn hàng máy bay lớn thường đi kèm các thỏa thuận thương mại song phương, giúp cân bằng phần nào thặng dư thương mại của Việt Nam với Mỹ. Thỏa thuận này diễn ra cùng tuần với hội nghị G20 tại Mỹ, nơi triển vọng ký kết các thỏa thuận thương mại là một trong những tâm điểm kinh tế theo VnExpress. Nhà đầu tư nên theo dõi nội dung chính thức của thỏa thuận khi được công bố, vì đó mới là yếu tố tác động tới các ngành xuất khẩu."
-    },
-    {
-      "u": "https://cafef.vn/dong-tien-bat-day-duoc-kich-hoat-ctck-he-lo-6-nhom-co-phieu-tiem-nang-co-the-giai-ngan-188261214100510119.chn",
-      "t": "Dòng tiền \"bắt đáy\" được kích hoạt, CTCK hé lộ 6 nhóm cổ phiếu tiềm năng có thể giải ngân",
-      "src": "CafeF",
-      "d": "2026-12-14T10:07:00+07:00",
+      "u": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1412-duy-tri-sac-xanh-1636-1523487.htm",
+      "t": "Nhịp đập Thị trường 14/12: Duy trì sắc xanh",
+      "src": "Vietstock",
+      "d": "2026-12-14T13:02:00+07:00",
       "c": "stk",
-      "why": "Đưa ra các vùng hỗ trợ, kháng cự cụ thể của VN-Index và nhóm ngành mà một công ty chứng khoán lớn đang theo dõi cho mùa cuối năm.",
-      "detail": "MBS cho rằng thị trường đã phản ánh phần lớn rủi ro sau ba tháng giảm liên tiếp, VN-Index giảm 6,97% từ đầu năm và 14,12% so với đỉnh tháng 5/2026, trong đó nhóm Midcap và Smallcap giảm hơn 21%. Thống kê 10 năm cho thấy tháng 12 có xác suất tăng điểm khoảng 60% với hiệu suất bình quân 1,65%. MBS xác định vùng hỗ trợ 1.620 đến 1.640 điểm, kháng cự 1.710 đến 1.720 điểm, và nêu sáu nhóm ngành đáng chú ý gồm ngân hàng, công nghệ, Vingroup, sản xuất điện, cao su tự nhiên và bất động sản khu công nghiệp. Đây là quan điểm của một công ty chứng khoán, cần đặt cạnh thực tế thanh khoản đang ở mức thấp."
+      "why": "Cho thấy lực cầu quay lại đầu tuần sau phiên giảm 11,93 điểm cuối tuần trước.",
+      "detail": "Hết phiên sáng 14/12, VN-Index tăng gần 15 điểm (+0,9%) lên 1.674,99 điểm, HNX-Index tăng 0,97% lên 229,04 điểm. Độ rộng nghiêng về bên mua với 346 mã tăng, 216 mã giảm và 979 mã đứng giá. Phiên 11/12, VN-Index đóng cửa 1.660,1 điểm, giảm 0,71% trong cảnh phân hóa mạnh. Dù vậy, thanh khoản cả tháng vẫn ở mức thấp, nên đà hồi cần thêm dòng tiền để được xác nhận."
     },
     {
-      "u": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
-      "t": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-      "src": "CNBC",
-      "d": "2026-12-14T03:10:30+00:00",
-      "c": "fin",
-      "why": "Một bước leo thang ở Iran có thể đẩy giá dầu lên, tác động tới lạm phát, tỷ giá và nhóm cổ phiếu dầu khí của Việt Nam.",
-      "detail": "Ông Trump nói Mỹ có thể chuyển sang thế 'tấn công' và 'kết thúc tất cả' với Iran, khi cuộc chiến đã bước sang tháng thứ mười và trở thành tâm điểm tranh cãi quanh dự luật quốc phòng thường niên của Mỹ. Trước đó, Iran tuyên bố năm tàu chở dầu trúng thủy lôi và bốc cháy ở eo biển Hormuz dù có Mỹ hộ tống, nhưng Mỹ bác bỏ thông tin này. Ngoại trưởng Iran Araghchi khẳng định không có giải pháp quân sự, trong khi giao tranh vẫn diễn ra ở Yemen. Ông Trump cũng sẽ tiếp tân Thủ tướng Israel Eisenkot tại Mar-a-Lago tuần tới để bàn về Gaza và Iran."
-    },
-    {
-      "u": "https://cafef.vn/dong-tien-ho-hung-chung-khoan-can-dich-nam-2026-ra-sao-188261213214303589.chn",
-      "t": "Dòng tiền hờ hững, chứng khoán cán đích năm 2026 ra sao?",
+      "u": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-viet-nam-vua-co-thuong-vu-lon-gan-20-ty-usd-voi-boeing-188261214110206092.chn",
+      "t": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, Việt Nam vừa có thương vụ lớn gần 20 tỷ USD với Boeing",
       "src": "CafeF",
-      "d": "2026-12-13T21:42:00+07:00",
+      "d": "2026-12-14T11:47:00+07:00",
       "c": "stk",
-      "why": "Cho biết vùng điểm mà giới phân tích kỳ vọng VN-Index dao động trong những tuần cuối năm 2026.",
-      "detail": "VN-Index được dự báo nhiều khả năng tiếp tục tích lũy trong vùng 1.630 đến 1.690 điểm khi bước vào những tuần giao dịch cuối năm. Thanh khoản suy yếu, khối ngoại duy trì bán ròng và dòng tiền phân hóa khiến thị trường khó bứt phá, dù các công ty chứng khoán vẫn đánh giá tích cực cơ hội hồi phục. Phiên 11/12, VN-Index giảm 11,93 điểm (−0,71%) xuống 1.660,1 điểm. Vietstock Weekly cũng nhận định thị trường giằng co, với MACD và Stochastic Oscillator vẫn dưới đường signal và đường SMA 100 tuần là ngưỡng hỗ trợ đáng chú ý."
+      "why": "Thương vụ hàng không lớn nhất trong ngày, liên quan trực tiếp tới quan hệ thương mại Việt - Mỹ và ngành hàng không.",
+      "detail": "Sun PhuQuoc Airways ký thỏa thuận mua tối đa 20 máy bay Boeing 777X trị giá 19,5 tỷ USD, dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước Tô Lâm. Cùng dịp, Vietnam Airlines ký hợp đồng thuê 19 chiếc 737-8 trị giá hơn 3 tỷ USD và thỏa thuận hợp tác về động cơ. Ông Tô Lâm cũng đề nghị FedEx phát triển đầu mối hàng hóa hàng không tại Long Thành và Gia Bình. Chuỗi thỏa thuận này cho thấy Việt Nam đang tăng mua hàng hóa giá trị cao từ Mỹ, góp phần cân bằng thương mại hai nước."
+    },
+    {
+      "u": "https://cafef.vn/tong-thong-my-trump-canh-bao-phu-quyet-du-luat-quoc-phong-quyet-giu-quyen-hanh-dong-voi-iran-188261214135608872.chn",
+      "t": "Tổng thống Mỹ Trump cảnh báo phủ quyết dự luật quốc phòng, quyết giữ quyền hành động với Iran",
+      "src": "CafeF",
+      "d": "2026-12-14T14:41:00+07:00",
+      "c": "fin",
+      "why": "Rủi ro leo thang chiến sự với Iran có thể tác động tới giá dầu, vàng và tâm lý thị trường toàn cầu.",
+      "detail": "Ông Trump tuyên bố có thể phủ quyết dự luật ủy quyền quốc phòng nếu văn bản hạn chế việc dùng ngân sách cho chiến dịch quân sự nhằm vào Iran. Theo CNBC, ông còn nói Mỹ có thể chuyển sang 'tấn công' để 'kết thúc tất cả' khi cuộc chiến bước sang tháng thứ mười. Cùng ngày, Iran nhận đã tấn công bằng drone một căn cứ không quân của Kuwait và Kuwait lên án các vụ tấn công lặp lại. Diễn biến này diễn ra đúng lúc G20 họp tại Miami, nên các phát biểu bên lề hội nghị đáng theo dõi."
+    },
+    {
+      "u": "https://cafef.vn/gia-vang-the-gioi-giam-nhe-trong-nuoc-the-nao-188261214100230447.chn",
+      "t": "Giá vàng thế giới giảm nhẹ, trong nước thế nào?",
+      "src": "CafeF",
+      "d": "2026-12-14T10:33:00+07:00",
+      "c": "stk",
+      "why": "Chênh lệch giá vàng trong nước và thế giới vẫn rất lớn, rủi ro cao cho người mua vàng ở vùng đỉnh.",
+      "detail": "Sáng 14/12, giá vàng thế giới giảm nhẹ, còn vàng miếng SJC đứng ở 136 triệu đồng/lượng, cao hơn thế giới hơn 18 triệu đồng/lượng. Theo CafeF, người mua vàng ở vùng đỉnh đầu tuần trước nếu bán ra sáng nay đang lỗ 5 đến 7 triệu đồng/lượng. Vàng nhẫn PNJ là thương hiệu tăng mạnh nhất trong các thương hiệu được khảo sát. Mức chênh hơn 18 triệu đồng khiến giá trong nước dễ biến động mạnh nếu chính sách quản lý thị trường vàng thay đổi."
     },
     {
       "u": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-tu-14-18-12-ty-le-cao-nhat-275-188261214100432722.chn",
@@ -76,44 +85,23 @@
       "src": "CafeF",
       "d": "2026-12-14T10:09:00+07:00",
       "c": "stk",
-      "why": "Cổ đông các mã MSR, VNM, NLG, MPC cần nắm ngày chốt quyền và ngày nhận cổ tức tiền mặt trong tuần này.",
-      "detail": "Tuần 14-18/12 có khoảng 15 doanh nghiệp chốt quyền cổ tức, trong đó 12 doanh nghiệp trả bằng tiền mặt. Mức cao nhất là 27,5% (2.750 đồng/cổ phiếu) của Masan High-Tech Materials (MSR), chốt quyền ngày 18/12 và thanh toán ngày 25/12. Vinamilk (VNM) trả 15% (1.500 đồng/cổ phiếu), dự kiến thanh toán ngày 25/3/2027; Nam Long (NLG) trả 2,5% và Minh Phú (MPC) trả 5%, cùng chốt quyền ngày 18/12. VNM cũng nằm trong danh sách 10 cổ phiếu nóng tuần này theo Vietstock."
-    },
-    {
-      "u": "https://vnexpress.net/kho-cho-vay-vi-lai-suat-cao-nhan-vien-ngan-hang-chay-chi-tieu-ban-cheo-san-pham-5154790.html",
-      "t": "Khó cho vay vì lãi suất cao, nhân viên ngân hàng chạy chỉ tiêu bán chéo sản phẩm",
-      "src": "VnExpress",
-      "d": "2026-12-14T09:03:38+07:00",
-      "c": "fin",
-      "why": "Cho thấy tín dụng tiêu dùng và cho vay mua nhà đang chững lại vì lãi suất cao, ảnh hưởng tới tăng trưởng của ngân hàng và bất động sản.",
-      "detail": "Vay mua nhà, mua xe ảm đạm vì lãi suất cao khiến nhân viên tín dụng cá nhân phải xoay xở chạy KPI bằng cách mở tài khoản hộ kinh doanh, bán thẻ tín dụng và bảo hiểm. Tình trạng này diễn ra dù lãi suất huy động đã bắt đầu giảm từ khoảng hai tháng trước, cho thấy độ trễ trước khi lãi suất cho vay hạ theo. Bối cảnh này cũng phù hợp với nhận định của SGI Capital rằng bất động sản trầm lắng đang buộc một số nhà đầu tư bán cổ phiếu để có tiền mặt. Với nhà đầu tư, đây là chỉ báo cần theo dõi cho tăng trưởng tín dụng và lợi nhuận nhóm ngân hàng."
+      "why": "Lịch chốt quyền cổ tức tiền mặt cuối năm, quan trọng với nhà đầu tư theo chiến lược cổ tức.",
+      "detail": "Tuần 14 đến 18/12 có khoảng 15 doanh nghiệp chốt quyền, trong đó 12 trả cổ tức bằng tiền, tỷ lệ từ khoảng 1% đến 27,5%. Cao nhất là Masan High-Tech Materials (MSR) với 27,5%, tức 2.750 đồng/cổ phiếu, chốt ngày 18/12. Vinamilk (VNM) tạm ứng 15% (1.500 đồng/cổ phiếu), Minh Phú (MPC) trả 5% và Nam Long (NLG) tạm ứng 2,5%. VNM cũng nằm trong danh sách 10 cổ phiếu nóng tuần này của Vietstock."
     }
   ],
   "next": [
-    "Nội dung thỏa thuận thương mại Mỹ - Việt Nam và các cuộc gặp tại G20 tuần này, nhất là cuộc gặp lãnh đạo Mỹ - Trung.",
-    "Thanh khoản và giao dịch khối ngoại trên HoSE, xem VN-Index có giữ được vùng 1.620 đến 1.640 điểm hay không.",
-    "Diễn biến Iran và eo biển Hormuz sau tuyên bố của ông Trump, tác động lên giá dầu và giá vàng.",
-    "Tốc độ giảm lãi suất cho vay sau khi lãi suất huy động đã hạ nhiệt."
+    "Phát biểu và kết quả hội nghị G20 tại Miami ngày 14 và 15/12, đặc biệt về Ukraine, Iran và thương mại.",
+    "Danh sách cổ phiếu vào Prime Board và Standard Board, phiên cuối trên HNX ngày 23/12 và phiên đầu trên HoSE ngày 28/12.",
+    "Thanh khoản có cải thiện khi sổ tiết kiệm lãi suất cao bắt đầu đáo hạn hay không.",
+    "Diễn biến cuộc chiến Mỹ - Iran và tranh cãi quanh dự luật quốc phòng Mỹ."
   ],
   "keywords": [
     {
       "k": "Trump",
-      "n": 9
-    },
-    {
-      "k": "Israel",
       "n": 8
     },
     {
       "k": "G20",
-      "n": 8
-    },
-    {
-      "k": "VN-Index",
-      "n": 5
-    },
-    {
-      "k": "lãi suất",
       "n": 4
     },
     {
@@ -121,35 +109,47 @@
       "n": 4
     },
     {
-      "k": "Gaza",
+      "k": "Israel",
       "n": 4
     },
     {
-      "k": "Fed",
+      "k": "Anthropic",
       "n": 4
     },
     {
-      "k": "Putin",
-      "n": 3
+      "k": "OpenAI",
+      "n": 4
     },
     {
-      "k": "Netanyahu",
+      "k": "HoSE",
       "n": 3
-    },
-    {
-      "k": "thanh khoản",
-      "n": 2
     },
     {
       "k": "giá vàng",
-      "n": 2
-    },
-    {
-      "k": "giải chấp",
-      "n": 2
+      "n": 3
     },
     {
       "k": "Microsoft",
+      "n": 3
+    },
+    {
+      "k": "Boeing",
+      "n": 2
+    },
+    {
+      "k": "Prime Board",
+      "n": 2
+    },
+    {
+      "k": "Cam Túc",
+      "n": 2
+    },
+    {
+      "k": "Nano Banana 3",
+      "n": 2
+    },
+    {
+      "k": "Tô Lâm",
       "n": 2
     }
   ]
