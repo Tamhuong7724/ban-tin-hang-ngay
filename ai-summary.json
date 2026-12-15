@@ -1,131 +1,127 @@
 {
- "generated": "2026-12-15T11:43:05+07:00",
- "based_on": "2026-12-15T09:50:17+07:00",
- "headline": "Việt Nam và Mỹ kết thúc đàm phán Hiệp định thương mại đối ứng, trong khi VN-Index chỉ nhích lên 1.662,02 điểm và dòng tiền rời nhóm ngân hàng.",
+ "generated": "2026-12-15T17:43:30+07:00",
+ "based_on": "2026-12-15T16:05:44+07:00",
+ "headline": "VN-Index giằng co quanh 1.659 điểm khi khối ngoại mua ròng trở lại, G20 chia rẽ về Ukraine và lo ngại về AI kéo cổ phiếu công nghệ toàn cầu.",
  "sections": [
   {
    "c": "pol",
-   "headline": "Thượng đỉnh G20 tại Florida xoay quanh thương mại song phương của Mỹ, chiến sự Nga - Ukraine và căng thẳng Iran ở eo biển Hormuz.",
-   "text": "Bên lề G20 tại Trump National Doral Miami, Việt Nam và Mỹ ký tuyên bố chung kết thúc đàm phán Hiệp định thương mại đối ứng, còn Mỹ và Ấn Độ ký thỏa thuận thương mại với mục tiêu kim ngạch 500 tỷ USD vào năm 2030. Tổng Bí thư, Chủ tịch nước Tô Lâm đề xuất ba định hướng chiến lược với G20, tập trung đổi mới mô hình phát triển gắn với năng suất, khoa học công nghệ và đổi mới sáng tạo. Ông Putin phát biểu qua video rằng chiến sự ở Ukraine 'không phải cuộc xâm lược', đồng thời ra lệnh ba đợt ngừng bắn dịp Giáng sinh và năm mới, trong khi châu Âu tính toán phương án bảo vệ Ukraine trị giá hàng trăm tỷ USD. Ở Trung Đông, Iran tuyên bố tám tàu chở dầu trúng thủy lôi ở eo biển Hormuz trong một ngày, còn chính phủ mới của Thủ tướng Eisenkot tại Israel được Morocco cử đại sứ đầu tiên và EU cử bà Kallas sang bàn 'tái thiết' quan hệ. Ông Trump cũng tuyên bố Thổ Nhĩ Kỳ đã từ bỏ S-400 để mua F-35 của Mỹ."
+   "headline": "G20 tại Miami chia rẽ về Ukraine và thương mại, trong khi căng thẳng ở eo biển Hormuz lại nóng lên.",
+   "text": "Hội nghị thượng đỉnh G20 ở Miami khai mạc với các nhà lãnh đạo chia rẽ về chiến sự Ukraine, thương mại quốc tế và quy định AI. Tổng thống Nga Putin nói cuộc chiến không phải là 'xâm lược' và cho rằng lệnh trừng phạt khiến châu Âu 'phi công nghiệp hóa', còn ông Trump đáp lại chỉ trích của châu Âu bằng câu 'phải có hai người mới nhảy được tango' và công bố tiến triển về ngừng bắn, trao đổi tù binh. Ukraine nói Nga định đưa thêm hơn 40.000 binh sĩ tới Kaliningrad, nhưng Litva cho biết chưa có thông tin tình báo xác nhận. Ở Trung Đông, một tàu chở LNG của Qatar bị 'vật thể không xác định' đánh trúng tại eo biển Hormuz, và Houthi bắn rơi UAV Bayraktar Akinci trị giá 30-50 triệu USD của Arab Saudi. Các rủi ro này đáng chú ý với giá năng lượng và vận tải biển."
   },
   {
    "c": "ai",
-   "headline": "Oracle và Cloudflare báo tin tốt về nhu cầu AI, nhưng Phố Wall vẫn giảm 1% vì lo ngại AI và làn sóng tấn công mạng dùng AI lan rộng.",
-   "text": "Oracle vượt kỳ vọng lợi nhuận và dự báo, doanh thu đám mây tăng 80%, khẳng định đã 'đủ vốn' cho kế hoạch xây hạ tầng AI tới năm 2030, dù lượng hợp đồng tồn đọng giảm bất chấp 42 tỷ USD hợp đồng mới. Cloudflare ký thỏa thuận AI trị giá 8,6 tỷ USD và nâng dự báo doanh thu, Perplexity gọi vốn ở mức định giá 35 tỷ USD với sự tham gia của Nvidia. Dù vậy các chỉ số Phố Wall giảm 1% vì lo ngại AI kéo dài, trong khi Nvidia vướng bê bối liên quan CEO và giới lập pháp Mỹ chuẩn bị chất vấn ông Lutnick. Gần 80 cơ quan chính phủ Mỹ như NASA, Bộ Năng lượng bị hacker dùng AI tấn công qua lỗ hổng phần mềm Microsoft, Athene của Apollo cũng báo rò rỉ dữ liệu. Về sản phẩm, OpenAI ra Skydive điều khiển máy tính bằng giọng nói, Apple hoãn Siri Recap và Live Rewind trên Apple Watch, còn Phó chủ tịch Apple Greg Joswiak cho biết Siri AI có tiếng Việt chỉ sau hai tháng nhờ kiến trúc mới."
+   "headline": "Lo ngại về AI lan rộng: Nvidia mất toàn bộ thành quả từ khi Jensen Huang trở lại, Oracle bị soi về hợp đồng tồn đọng.",
+   "text": "Cổ phiếu Nvidia giảm 3,1% xuống 123,62 USD, thấp nhất từ tháng 5/2025, đồng thời có tin Nvidia dừng giao một số chip AI sang Trung Quốc và cho Amazon tới một năm để thanh toán chip. Oracle khẳng định đủ vốn cho đầu tư AI tới 2030, nhưng lượng hợp đồng tồn đọng giảm dù ký thêm 42 tỷ USD, góp phần khiến Wall Street giảm 1% và chứng khoán châu Á xuống đáy ba tuần. Về an ninh, gần 80 cơ quan chính phủ Mỹ như NASA, Bộ Năng lượng bị tấn công bằng AI qua lỗ hổng phần mềm Microsoft. Quản lý cũng siết hơn: cơ quan cạnh tranh Anh buộc Meta cho AI agent đối thủ hoạt động trên WhatsApp, Florida điều tra trợ lý Muse của Meta. Tại Việt Nam, VSAP Lab đóng gói vi mạch công suất 3 triệu sản phẩm mỗi năm đi vào vận hành, và Techcombank dự kiến chi hơn 306 tỷ đồng trong 5 năm cho nền tảng dữ liệu và AI."
   },
   {
    "c": "stk",
-   "headline": "VN-Index chỉ nhích 1,92 điểm lên 1.662,02 sau khi có lúc tăng hơn 18 điểm, dòng tiền chuyển sang nhóm chứng khoán và rời ngân hàng.",
-   "text": "Phiên 14/12, VN-Index tăng 1,92 điểm (+0,12%) lên 1.662,02 điểm, HNX-Index tăng 1,49 điểm (+0,66%) lên 228,32 điểm, với 331 mã tăng và 324 mã giảm. PNJ tăng trần phiên thứ hai liên tiếp, hồi gần 14%, KLB cũng 'trắng bên bán', còn khối ngoại bán ròng gần 700 tỷ đồng HDB và tự doanh gom 750 tỷ đồng GEE. Trong tuần 07-11/12, giá trị giao dịch bình quân trên HOSE tăng 14,4% lên khoảng 14.500 tỷ đồng/phiên, dòng tiền tập trung vào nhóm chứng khoán như ORS, TVS và xây dựng như PC1, trong khi thanh khoản ngân hàng giảm khoảng 40-50%. HoSE công bố 131 mã dự kiến vào Prime Board gồm VIC, VCB, HPG, FPT, VNM, MSN, MWG, còn GVR, HVN, DGC, BCM, GEE ở Standard Board. Chuyên gia cho rằng VN-Index đã giằng co hai tháng từ trên 1.740 điểm về quanh 1.660 điểm và kỳ vọng dòng tiền cải thiện quanh quý I/2027."
+   "headline": "VN-Index giằng co quanh 1.659 điểm, khối ngoại mua ròng trở lại nhưng hơn 6.500 tỷ đồng cổ phiếu ngân hàng sang tay thỏa thuận.",
+   "text": "Phiên 15/12, VN-Index giảm 2,84 điểm (-0,17%) xuống 1.659,18 điểm, sau phiên 14/12 đóng ở 1.662,02 điểm; Vietstock ghi nhận nến thân nhỏ và khối lượng dưới trung bình 20 phiên, cho thấy tâm lý còn thận trọng. Khối ngoại mua ròng khoảng 126 tỷ đồng, mạnh nhất ở FPT (136 tỷ) và HPG (74 tỷ), nhưng bán ròng MSB 119 tỷ. Gần 288 triệu cổ phiếu ngân hàng, giá trị hơn 6.500 tỷ đồng, được thỏa thuận, dẫn đầu là LPB. MBS tính rằng nếu loại nhóm Vingroup, VN-Index đã giảm 13,4% từ đầu năm thay vì khoảng 7%. Nhìn sang 2027, SHS đặt kịch bản cơ sở VN-Index ở 1.900 điểm (biên 1.550-1.950), còn HOSE dự kiến đưa 131 mã vào Prime Board từ 28/12; cổ phiếu PNJ tăng trần 3 phiên liền sau khi chạm đáy 10 năm."
   },
   {
    "c": "fin",
-   "headline": "Việt Nam chốt nội dung Hiệp định thương mại đối ứng với Mỹ trong lúc kinh tế Trung Quốc tiếp tục yếu và lãi suất trong nước là tâm điểm.",
-   "text": "Việt Nam và Mỹ kết thúc đàm phán Hiệp định thương mại đối ứng; 11 tháng qua Việt Nam xuất khẩu sang Mỹ hơn 179 tỷ USD, kim ngạch hai chiều khoảng 200,4 tỷ USD, nhưng thuế suất cụ thể chưa được công bố. Mỹ cũng ký thỏa thuận với Ấn Độ, theo đó New Delhi dự kiến mua 500 tỷ USD hàng Mỹ, còn chỉ số kinh tế tháng 11 của Trung Quốc kém kỳ vọng khi đầu tư tiếp tục sụt giảm. Trong nước, Dragon Capital cho biết hơn 150.000 tỷ đồng đã được bổ sung vào hệ thống ngân hàng, giúp áp lực lãi suất dần được giải tỏa, trong khi SGI Capital cảnh báo định giá cổ phiếu ngân hàng có thể về nền thấp mới như Thái Lan, Trung Quốc. Làn sóng IPO khoảng 61.000 tỷ đồng và dòng vốn ngoại ước 2,2 tỷ USD từ nâng hạng FTSE được kỳ vọng mở dư địa cho công ty chứng khoán. Rio Tinto đầu tư thêm 4 tỷ USD (hơn 100.000 tỷ đồng) vào đồng, đặt cược vào nhu cầu từ trung tâm dữ liệu."
+   "headline": "Việt Nam tiến gần hiệp định thương mại với Mỹ và tính phát hành trái phiếu quốc tế, trong khi vàng giảm sâu.",
+   "text": "Thủ tướng cho biết Việt Nam và Mỹ sẽ ký Hiệp định thương mại đối ứng trong thời gian sớm nhất, và Bộ Tài chính đề nghị Citigroup tư vấn phát hành trái phiếu quốc tế trước nhu cầu vốn đầu tư khoảng 1.480 tỷ USD giai đoạn 2026-2030. Thaco đề xuất khu công nghiệp gần 800 ha, vốn 4,8 tỷ USD tại Chu Lai. Giá vàng thế giới thủng mốc 3.700 USD/ounce do sức ép đồng USD và kỳ vọng Fed tiếp tục tăng lãi suất, quỹ SPDR Gold Trust bán ròng hơn 5 tấn trong một phiên, kéo giá vàng trong nước về mức thấp nhất 12 ngày, nhẫn trơn PNJ giảm 2 triệu đồng. Thị trường trái phiếu doanh nghiệp đối mặt 229 nghìn tỷ đồng đáo hạn trong 12 tháng tới, tăng từ 182 nghìn tỷ, cao điểm tháng 6/2027. Trên thế giới, Mỹ - Trung bước vào G20 với 'thỏa thuận đình chiến' thương mại chỉ kéo dài tới 10/1, còn lợi suất trái phiếu Mỹ đi ngang chờ số liệu lạm phát giá sản xuất."
   }
  ],
  "watch": [
   {
-   "u": "https://cafef.vn/viet-nam-va-my-ky-tuyen-bo-chung-ket-thuc-dam-phan-hiep-dinh-thuong-mai-doi-ung-188261215072227127.chn",
-   "t": "Việt Nam và Mỹ ký Tuyên bố chung kết thúc đàm phán Hiệp định Thương mại đối ứng",
+   "u": "https://cafef.vn/hang-nghin-ty-dong-co-phieu-ngan-hang-bat-ngo-duoc-sang-tay-giua-luc-chung-khoan-am-dam-188261215154513667.chn",
+   "t": "Hàng nghìn tỷ đồng cổ phiếu ngân hàng bất ngờ được sang tay giữa lúc chứng khoán ảm đạm",
    "src": "CafeF",
-   "d": "2026-12-15T07:29:02+07:00",
-   "c": "fin",
-   "why": "Hiệp định ART sẽ quyết định mức thuế Mỹ áp lên hàng Việt Nam, tác động trực tiếp tới doanh nghiệp xuất khẩu và tâm lý thị trường chứng khoán.",
-   "detail": "Rạng sáng 15/12 (giờ Việt Nam), Tổng Bí thư, Chủ tịch nước Tô Lâm và Tổng thống Donald Trump ký Tuyên bố chung kết thúc đàm phán nội dung Hiệp định Thương mại đối ứng, công bằng và cân bằng (ART), sau quá trình đàm phán từ tháng 4/2025 với 7 phiên trực tiếp chính thức. Hai bên sẽ hoàn tất thủ tục trong nước để ký kết và thực thi; mức thuế suất cụ thể chưa được công bố. Trong 11 tháng, Việt Nam xuất khẩu sang Mỹ hơn 179 tỷ USD, nhập khẩu 21,36 tỷ USD, kim ngạch hai chiều khoảng 200,4 tỷ USD và xuất siêu 157,67 tỷ USD. Ông Trump đánh giá thỏa thuận đạt 'tiêu chuẩn vàng', còn cùng ngày FPT ký hợp tác với đối tác Mỹ WellLink Innovations về y tế số và AI."
+   "d": "2026-12-15T15:45:00+07:00",
+   "c": "stk",
+   "why": "Hơn 6.500 tỷ đồng cổ phiếu ngân hàng sang tay qua thỏa thuận cho thấy dòng vốn lớn đang tái cơ cấu sở hữu ở nhóm ngân hàng, nhóm có vốn hóa chi phối VN-Index.",
+   "detail": "Phiên 15/12, gần 288 triệu cổ phiếu ngân hàng được giao dịch thỏa thuận trên HOSE, giá trị khoảng 6.539 tỷ đồng. Dẫn đầu là LPB với hơn 83,5 triệu cổ phiếu (khoảng 2.606 tỷ đồng) chuyển nhượng ở giá 31.200 đồng, thấp hơn 7,1% so với giá đóng cửa; tiếp theo là STB khoảng 1.123 tỷ đồng và MSB khoảng 1.056 tỷ đồng. Cùng phiên, VN-Index giảm 2,84 điểm (-0,17%) xuống 1.659,18 điểm, còn khối ngoại bán ròng mạnh nhất MSB với 119 tỷ đồng. Diễn biến này đi ngược bối cảnh tuần 7-11/12 khi dòng tiền bị rút mạnh khỏi nhóm ngân hàng theo Vietstock."
   },
   {
-   "u": "https://vnexpress.net/nha-dau-tu-mon-moi-cho-chung-khoan-cat-chuoi-giam-am-i-5156149.html",
-   "t": "Nhà đầu tư mòn mỏi chờ chứng khoán cắt chuỗi giảm âm ỉ",
-   "src": "VnExpress",
-   "d": "2026-12-15T07:00:00+07:00",
-   "c": "fin",
-   "why": "Bài viết giải thích vì sao VN-Index giằng co kéo dài và khi nào chuyên gia kỳ vọng dòng tiền quay lại, hữu ích cho người đang nắm giữ cổ phiếu.",
-   "detail": "Trong hai tháng, VN-Index lùi từ trên 1.740 điểm cuối tháng 10 về quanh 1.660 điểm, đáy 1.629 điểm ngày 26/11 là mức thấp nhất 8 tháng. Chuyên gia chỉ ra các nguyên nhân: khối ngoại bán ròng 4 năm liên tiếp, lãi suất tiết kiệm khoảng 7-9%/năm hấp dẫn hơn chứng khoán, khẩu vị rủi ro giảm cùng lo ngại bong bóng AI, giá dầu và tỷ giá. Ông Nguyễn Thế Minh (ABS) cho rằng gốc rễ là chu kỳ lãi suất, còn bà Đỗ Minh Trang (ACBS) kỳ vọng dòng tiền trong nước quay lại từ cuối năm và vốn ngoại trở lại trong quý I/2027, với kỳ đánh giá FTSE Russell tháng 3/2027 là chất xúc tác. Định giá đã về vùng tương đương năm 2022 nhưng khối ngoại chưa đảo chiều rõ."
+   "u": "https://cafef.vn/phien-15-12-khoi-ngoai-bat-ngo-mua-rong-hon-tram-ty-dong-nguoc-chieu-xa-manh-mot-co-phieu-ngan-hang-188261215155417291.chn",
+   "t": "Phiên 15/12: Khối ngoại bất ngờ mua ròng hơn trăm tỷ đồng, ngược chiều \"xả\" mạnh một cổ phiếu ngân hàng",
+   "src": "CafeF",
+   "d": "2026-12-15T15:55:00+07:00",
+   "c": "stk",
+   "why": "Khối ngoại quay lại mua ròng, tập trung vào FPT và HPG, là tín hiệu đáng theo dõi cho dòng vốn ngoại cuối năm.",
+   "detail": "Trong phiên 15/12, khối ngoại mua ròng khoảng 126 tỷ đồng toàn thị trường, riêng HOSE khoảng 123 tỷ đồng. Các mã được mua ròng nhiều nhất trên HOSE là FPT (136 tỷ đồng), HPG (74 tỷ), CTG (58 tỷ), SSI (57 tỷ) và MBB (44 tỷ); chiều bán ròng mạnh nhất là MSB (119 tỷ), tiếp đến VHM, VIC, TPB và STB khoảng 34-36 tỷ mỗi mã. Trên HNX, khối ngoại mua ròng khoảng 13 tỷ đồng, dẫn đầu là CEO. Tuy vậy, VN-Index vẫn đóng cửa giảm nhẹ 0,17% xuống 1.659,18 điểm, với 150 mã tăng và 140 mã giảm trên HOSE."
   },
   {
-   "u": "http://vietstock.vn/2026/12/nhom-chung-khoan-co-tuan-hut-tien-ngan-hang-lai-bi-rut-tien-manh-830-1523643.htm",
-   "t": "Nhóm chứng khoán có tuần hút tiền, ngân hàng lại bị rút tiền mạnh",
+   "u": "http://vietstock.vn/2026/12/danh-sach-du-kien-phan-bang-hose-131-ma-vao-prime-board-nhieu-doanh-nghiep-lon-van-o-standard-board-830-1523904.htm",
+   "t": "Danh sách dự kiến phân bảng HOSE: 131 mã vào Prime Board, nhiều doanh nghiệp lớn vẫn ở Standard Board",
    "src": "Vietstock",
-   "d": "2026-12-15T09:11:14+07:00",
+   "d": "2026-12-15T11:53:59+07:00",
    "c": "stk",
-   "why": "Cho thấy dòng tiền đang dịch chuyển khỏi ngân hàng sang chứng khoán và xây dựng, giúp nhận diện nhóm ngành được chú ý.",
-   "detail": "Tuần 07-11/12, VN-Index chỉ tăng 0,03% lên 1.660,1 điểm nhưng thanh khoản cải thiện: giá trị giao dịch bình quân trên HOSE khoảng 14.500 tỷ đồng/phiên, tăng 14,4%; trên HNX tăng hơn 46% lên 677 tỷ đồng/phiên. Nhóm chứng khoán hút tiền mạnh nhất, khối lượng ORS tăng khoảng 300%, TVS gần 250%, cùng LPS, BSI, APS, MBS. Nhóm xây dựng cũng hút tiền với PC1, LCG, HHV, C69, trong khi thanh khoản ngân hàng như TCB, MBB, OCB, STB giảm khoảng 40-50% và nhiều mã bất động sản như NTL, VRE, CEO giảm mạnh. Diễn biến này khớp với kỳ vọng làn sóng IPO khoảng 61.000 tỷ đồng và dòng vốn ngoại ước 2,2 tỷ USD từ nâng hạng FTSE sẽ mở dư địa cho công ty chứng khoán."
+   "why": "Việc chia HOSE thành Prime Board và Standard Board từ 28/12 có thể thay đổi cách nhà đầu tư và các quỹ nhìn nhận từng cổ phiếu.",
+   "detail": "Ngày 14/12, Sở Giao dịch Chứng khoán Việt Nam (VNX) ban hành quy chế phân loại cổ phiếu niêm yết trên HOSE thành Prime Board và Standard Board, hiệu lực từ 28/12. Một mã vào Prime khi có vốn điều lệ từ 1.000 tỷ đồng, đạt các ngưỡng về room ngoại và free-float, đồng thời không thuộc diện cảnh báo, kiểm soát hay hạn chế giao dịch. Theo danh sách dự kiến, 131 trên 412 mã vào Prime, trong đó có VCB, VIC, HPG và FPT; nhiều mã vốn lớn như GVR, VAB, BVB vẫn ở Standard do vướng tiêu chí sở hữu nước ngoài, còn PGV, BCM, VGC, GEE bị loại vì free-float thấp. Đây là bước chuẩn hóa thị trường đáng chú ý trong bối cảnh Việt Nam hướng tới nâng hạng và thu hút vốn ngoại."
   },
   {
-   "u": "https://cafef.vn/pnj-tang-tran-vn-index-hut-hoi-cuoi-phien-188261214170201944.chn",
-   "t": "PNJ tăng trần, VN-Index hụt hơi cuối phiên",
+   "u": "https://cafef.vn/vn-index-chi-giam-7-vi-sao-nhieu-nha-dau-tu-van-thua-lo-nang-188261215142609891.chn",
+   "t": "VN-Index chỉ giảm 7%, vì sao nhiều nhà đầu tư vẫn thua lỗ nặng?",
    "src": "CafeF",
-   "d": "2026-12-14T17:59:00+07:00",
+   "d": "2026-12-15T14:26:00+07:00",
    "c": "stk",
-   "why": "Khối ngoại bán ròng sang phiên thứ ba, tập trung vào HDB, trong khi chỉ số không giữ được đà tăng là tín hiệu dòng tiền còn yếu.",
-   "detail": "Phiên 14/12, VN-Index có lúc tăng hơn 18 điểm nhưng chỉ giữ được 1,92 điểm (+0,12%), đóng cửa ở 1.662,02 điểm; HNX-Index tăng 1,49 điểm (+0,66%) lên 228,32 điểm, độ rộng cân bằng với 331 mã tăng và 324 mã giảm. PNJ tăng trần phiên thứ hai liên tiếp, hồi gần 14%, cùng KLB 'trắng bên bán', còn Vinhomes hồi hơn 11% từ đáy 8 tháng. Khối ngoại bán ròng gần 700 tỷ đồng ở HDB, trong khi tự doanh gom 750 tỷ đồng GEE, mạnh nhất từ đầu tháng 12. Vietstock thấy nến bóng trên dài khi chỉ số thử lại đường Middle của Bollinger Bands, khối lượng dưới trung bình 20 ngày nên dòng tiền chưa đủ mạnh để bứt phá."
+   "why": "Chỉ số chung chỉ giảm 7% nhưng phần lớn ngành giảm sâu hơn nhiều, giải thích vì sao nhiều nhà đầu tư cá nhân thua lỗ năm 2026.",
+   "detail": "Từ đầu năm 2026, VN-Index giảm khoảng 7%, nhưng theo tính toán của MBS, nếu loại bốn mã nhóm Vingroup (VIC, VHM, VRE, VPL) thì mức giảm lên tới 13,4%; riêng VIC đóng góp khoảng 124,5 điểm cho chỉ số. Nhiều ngành mất giá mạnh: công nghệ giảm 42,8%, bất động sản 36,9%, bán lẻ 22,7%, chứng khoán 22,2%, trong khi nhóm Vingroup tăng 28,8%. Chỉ số vốn hóa vừa và nhỏ giảm 21,4% và 23,3%, VN30 giảm 13,5%. MBS cho rằng thị trường có thể có nhịp hồi kỹ thuật vào các tuần cuối năm sau ba tháng giảm, nhưng sự phân hóa giữa các ngành vẫn còn lớn."
   },
   {
-   "u": "https://cafef.vn/nong-hose-cong-bo-danh-sach-131-co-phieu-du-kien-lot-prime-board-188261214212930896.chn",
-   "t": "NÓNG: HoSE công bố danh sách 131 cổ phiếu dự kiến lọt Prime Board",
-   "src": "CafeF",
-   "d": "2026-12-14T21:30:00+07:00",
-   "c": "stk",
-   "why": "Phân loại Prime Board và Standard Board có thể ảnh hưởng tới dòng tiền vào từng mã khi HoSE và HNX hợp nhất.",
-   "detail": "HoSE công bố 131 cổ phiếu dự kiến vào Bảng Chính (Prime Board), gồm nhiều mã vốn hóa lớn như VIC, VCB, HPG, FPT, VNM, MSN, MWG. Một số mã quen thuộc như GVR, HVN, DGC, BCM và GEE nằm ở Bảng Tiêu chuẩn (Standard Board). Đáng chú ý, GEE dù ở Bảng Tiêu chuẩn vẫn được tự doanh công ty chứng khoán mua ròng 750 tỷ đồng ngày 14/12. Danh sách vẫn là dự kiến, nhà đầu tư nên kiểm tra mã mình nắm giữ thuộc bảng nào."
+   "u": "https://vnexpress.net/viet-nam-de-nghi-citigroup-tu-van-kha-nang-phat-hanh-trai-phieu-quoc-te-5156353.html",
+   "t": "Việt Nam đề nghị Citigroup tư vấn khả năng phát hành trái phiếu quốc tế",
+   "src": "VnExpress",
+   "d": "2026-12-15T13:40:29+07:00",
+   "c": "fin",
+   "why": "Kế hoạch phát hành trái phiếu quốc tế gắn với nhu cầu vốn khổng lồ giai đoạn 2026-2030 và mục tiêu nâng hạng tín nhiệm, ảnh hưởng tới lãi suất và dòng vốn.",
+   "detail": "Bộ Tài chính đề nghị Citigroup tư vấn khả năng Việt Nam phát hành trái phiếu quốc tế khi điều kiện thuận lợi, đồng thời phối hợp để sớm đạt xếp hạng tín nhiệm mức đầu tư trước năm 2030. Nhu cầu vốn đầu tư toàn xã hội giai đoạn 2026-2030 ước khoảng 1.480 tỷ USD, gấp hơn 2,2 lần 5 năm trước, trong đó vốn trong nước dự kiến chiếm trên 80%. Việt Nam vừa được Moody's nâng lên Ba1 và R&I của Nhật nâng lên BBB-. Tin này đi cùng việc Thủ tướng cho biết Việt Nam và Mỹ sẽ sớm ký Hiệp định thương mại đối ứng, góp phần giảm bất định cho dòng vốn ngoại."
   },
   {
-   "u": "https://cafef.vn/hon-150000-ty-dong-duoc-bo-sung-vao-he-thong-ngan-hang-dragon-capital-nhin-thay-tin-hieu-gi-cho-chung-khoan-188261214220843712.chn",
-   "t": "Hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng, Dragon Capital nhìn thấy tín hiệu gì cho chứng khoán?",
-   "src": "CafeF",
-   "d": "2026-12-15T00:01:00+07:00",
-   "c": "stk",
-   "why": "Thanh khoản được bơm vào hệ thống giúp giải tỏa áp lực lãi suất, yếu tố chuyên gia coi là gốc rễ khiến chứng khoán giằng co.",
-   "detail": "Dragon Capital cho biết hơn 150.000 tỷ đồng đã được bổ sung vào hệ thống ngân hàng, và những chuyển động trên thị trường tiền tệ đang tạo điều kiện để áp lực lãi suất dần được giải tỏa. Quỹ cũng nhận định định giá thị trường đã chiết khấu đáng kể. Ở chiều ngược lại, SGI Capital lưu ý bài học Thái Lan và Trung Quốc, nơi định giá cổ phiếu ngân hàng giảm sâu về nền thấp mới sau chu kỳ bùng nổ tín dụng và bất động sản. Cùng tuần, dòng tiền rút mạnh khỏi nhóm ngân hàng với thanh khoản giảm khoảng 40-50% ở nhiều mã."
+   "u": "https://vnexpress.net/thu-tuong-viet-my-se-ky-hiep-dinh-thuong-mai-doi-ung-trong-thoi-gian-som-nhat-5156318.html",
+   "t": "Thủ tướng: Việt - Mỹ sẽ ký Hiệp định thương mại đối ứng 'trong thời gian sớm nhất'",
+   "src": "VnExpress",
+   "d": "2026-12-15T11:57:42+07:00",
+   "c": "fin",
+   "why": "Hiệp định thương mại đối ứng với Mỹ quyết định môi trường thuế cho hàng xuất khẩu lớn nhất của Việt Nam và tâm lý thị trường.",
+   "detail": "Thủ tướng Lê Minh Hưng cho biết Việt Nam và Mỹ sẽ ký Hiệp định thương mại đối ứng trong thời gian sớm nhất, sau khi hai bên ký tuyên bố chung kết thúc đàm phán. Theo SSI Research, việc hoàn tất đàm phán giúp giảm bất định thương mại nhưng tác động phân hóa: cảng biển và bất động sản khu công nghiệp được kỳ vọng hưởng lợi rõ hơn, dệt may ít thay đổi về vị thế cạnh tranh, thủy sản chịu áp lực giá. Cùng ngày, Thaco đề xuất khu công nghiệp 4,8 tỷ USD tại Chu Lai, cho thấy dòng đầu tư vào khu công nghiệp đang được chú ý. Ở cấp toàn cầu, G20 tại Miami diễn ra trong lúc thỏa thuận ngừng leo thang thương mại Mỹ - Trung chỉ còn hiệu lực đến 10/1."
   },
   {
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
-   "t": "Iran war live: Rezaei threatens to hit ‘any location’ used for US attacks",
-   "src": "Al Jazeera",
-   "d": "2026-12-15T00:00:00+00:00",
-   "c": "pol",
-   "why": "Mìn ở eo biển Hormuz đe dọa tuyến vận chuyển dầu, có thể đẩy giá năng lượng và tác động tới lạm phát, tỷ giá ở Việt Nam.",
-   "detail": "Lực lượng vũ trang Iran cho biết tám tàu chở dầu đã trúng thủy lôi ở eo biển Hormuz trong một ngày, và ông Rezaei đe dọa tấn công 'bất kỳ địa điểm nào' được dùng cho các cuộc tấn công của Mỹ. Cuộc chiến còn để lại hệ quả trong nước Mỹ, khi Hải quân thừa nhận 124 vụ tự tử bất thành kể từ khi chiến tranh Iran bắt đầu. Ở Yemen, Houthi cáo buộc liên quân do Saudi Arabia dẫn đầu không kích một nhà tù ở Saada làm hàng chục người chết. Chuyên gia trong nước cũng nêu giá dầu là một trong những bất định khiến khẩu vị rủi ro của nhà đầu tư giảm."
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
+   "t": "Asia stocks hit three-week low as Nvidia, Oracle add to AI worries",
+   "src": "Reuters",
+   "d": "2026-12-15T07:08:59+00:00",
+   "c": "ai",
+   "why": "Làn sóng lo ngại về AI kéo cổ phiếu châu Á xuống thấp nhất ba tuần, tác động tới tâm lý nhóm công nghệ toàn cầu và dòng vốn vào thị trường mới nổi.",
+   "detail": "Chứng khoán châu Á chạm đáy ba tuần khi Nvidia và Oracle làm dấy lên thêm lo ngại về AI, sau khi Wall Street giảm 1% trong phiên trước. Cổ phiếu Nvidia giảm 3,1% xuống 123,62 USD, mức đóng cửa thấp nhất từ tháng 5/2025, xóa sạch thành quả kể từ khi công bố Jensen Huang trở lại làm CEO; Reuters còn đưa tin Nvidia tạm dừng giao một số chip AI sang Trung Quốc dù đáp ứng quy định xuất khẩu của Mỹ. Oracle thì cho biết đã đủ vốn cho kế hoạch đầu tư AI tới năm 2030, nhưng lượng hợp đồng tồn đọng giảm dù có 42 tỷ USD hợp đồng mới. Với Việt Nam, khối công nghệ năm nay đã giảm 42,8% theo MBS, nên tâm lý AI toàn cầu là yếu tố cần theo dõi."
   }
  ],
  "next": [
-  "Ngày ký chính thức và mức thuế cụ thể trong Hiệp định thương mại đối ứng Việt - Mỹ.",
-  "Danh sách Prime Board chính thức và liệu khối ngoại có dừng chuỗi bán ròng, nhất là ở HDB.",
-  "Diễn biến lãi suất cuối năm sau khi hơn 150.000 tỷ đồng được bổ sung vào hệ thống ngân hàng.",
-  "Tình hình eo biển Hormuz và tác động lên giá dầu."
+  "Diễn biến VN-Index quanh vùng 1.650-1.660 điểm và việc khối ngoại có duy trì mua ròng ở FPT, HPG hay không.",
+  "Danh sách Prime Board chính thức của HOSE trước ngày hiệu lực 28/12 và phản ứng của các mã bị xếp vào Standard Board.",
+  "Thời điểm ký chính thức Hiệp định thương mại đối ứng Việt - Mỹ và mức thuế cụ thể; cùng với đó là hạn đình chiến thương mại Mỹ - Trung 10/1.",
+  "Số liệu lạm phát giá sản xuất tháng 11 của Mỹ và kỳ vọng lãi suất của Fed, tác động tới giá vàng và tỷ giá."
  ],
  "keywords": [
   {
-   "k": "Trump",
-   "n": 9
-  },
-  {
-   "k": "Apple",
-   "n": 7
-  },
-  {
    "k": "G20",
-   "n": 5
+   "n": 10
   },
   {
-   "k": "VN-Index",
-   "n": 5
+   "k": "Trump",
+   "n": 8
   },
   {
-   "k": "PNJ",
+   "k": "Ukraine",
+   "n": 6
+  },
+  {
+   "k": "Nvidia",
+   "n": 4
+  },
+  {
+   "k": "ngân hàng",
    "n": 4
   },
   {
    "k": "Putin",
-   "n": 4
+   "n": 3
   },
   {
-   "k": "Israel",
-   "n": 4
-  },
-  {
-   "k": "Tô Lâm",
+   "k": "VN-Index",
    "n": 3
   },
   {
@@ -133,24 +129,28 @@
    "n": 3
   },
   {
-   "k": "Nvidia",
+   "k": "Warren Buffett",
    "n": 3
   },
   {
-   "k": "Ukraine",
+   "k": "giá vàng",
    "n": 3
   },
   {
-   "k": "NATO",
+   "k": "Apple",
    "n": 3
   },
   {
-   "k": "Cloudflare",
+   "k": "Kaliningrad",
    "n": 2
   },
   {
-   "k": "Skydive",
+   "k": "AI agent",
    "n": 2
+  },
+  {
+   "k": "Prime Board",
+   "n": 1
   }
  ]
 }
