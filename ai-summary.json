@@ -1,155 +1,155 @@
 {
- "generated": "2026-12-16T11:42:07+07:00",
- "based_on": "2026-12-16T10:45:44+07:00",
- "headline": "G20 khép lại với chia rẽ về Ukraine và AI, khả năng Fed tăng lãi suất tháng 1 lên 85%, VN-Index lùi về 1.659,18 điểm dù khối ngoại mua ròng FPT.",
+ "generated": "2026-12-16T17:43:04+07:00",
+ "based_on": "2026-12-16T16:56:03+07:00",
+ "headline": "VN-Index tiếp tục giằng co quanh 1.657 điểm khi khối ngoại bán ròng gần 600 tỷ đồng trước kỳ cơ cấu ETF, còn G20 khép lại với tín hiệu Mỹ nới xuất khẩu chip sang Trung Quốc.",
  "sections": [
   {
    "c": "pol",
-   "headline": "G20 ở Miami kết thúc với tuyên bố chung thiếu đồng thuận, ông Trump đổ lỗi cho Ukraine cản trở hòa bình.",
-   "text": "Hội nghị G20 kéo dài hai ngày tại khu nghỉ dưỡng của ông Trump ở Miami khép lại với chiến sự Ukraine chiếm trọn chương trình nghị sự nhưng gần như không có tiến triển về quy tắc AI. G20 phá truyền thống đồng thuận khi vẫn ra tuyên bố chung dù Brazil không tán thành, còn BBC ghi nhận nhiều rạn nứt giữa Mỹ và các đồng minh thân cận về Nga. Ông Trump nói ông Putin muốn thỏa thuận nhưng ông Zelensky thì không, trong khi ông Zelensky tuyên bố sẵn sàng rời ghế và không tái tranh cử nếu điều đó giúp chấm dứt xung đột. Cùng lúc, các đợt không kích của Nga vào Kyiv làm ít nhất 12 người thiệt mạng giữa lúc hai bên trao đổi tù nhân. Ở Trung Đông, Iran tuyên bố ra lệnh phá phong tỏa hải quân của Mỹ và cảnh báo sẽ nổ súng nếu chiến hạm Mỹ tiếp cận, sau khi tàu Tara Gas trúng 4 tên lửa ở eo biển Hormuz."
+   "headline": "G20 khép lại với nhiều bàn luận về Ukraine nhưng ít tiến triển, trong khi Nga và Ukraine vừa đánh vừa trao đổi tù binh quy mô kỷ lục.",
+   "text": "Hội nghị G20 tại Florida kết thúc với chủ đề Ukraine chiếm phần lớn thảo luận, ông Trump nhận định ông Putin muốn thỏa thuận nhưng ông Zelensky thì không, đồng thời thừa nhận đó chỉ là cảm nhận. Bên lề hội nghị, ông Trump và ông Tập Cận Bình có bữa tối riêng hơn hai tiếng, còn Ngoại trưởng Mỹ ngồi riêng với người đồng cấp Nga tại Mar-a-Lago. Trên thực địa, Nga phóng tên lửa đạn đạo vào Kiev khiến ít nhất 7 người thiệt mạng, trong khi hai bên bắt đầu đợt trao đổi tù binh lớn nhất, với hơn 3.000 người trong hai ngày và 1.000 người được trả về ở đợt đầu. Báo Mỹ dẫn nguồn tin cho rằng ông Putin có thể đã ấn định tháng 6/2027 là thời điểm bắt đầu đàm phán sau khi kiểm soát toàn bộ Donbass. Rủi ro an ninh mạng cũng nóng lên khi Anh cáo buộc Nga tấn công hạ tầng năng lượng và Australia điều tra một làn sóng tấn công mạng."
   },
   {
    "c": "ai",
-   "headline": "Nvidia được cho là dừng giao một số chip AI sang Trung Quốc, trong khi ông Trump trao đổi với ông Tập về bê bối của Jensen Huang.",
-   "text": "Theo Reuters, Nvidia đã tạm dừng giao một số chip AI sang Trung Quốc dù các chip này vẫn đáp ứng quy định xuất khẩu của Mỹ, đồng thời ra mắt mô hình ra quyết định trọng số mở đầu tiên. Ông Trump cho biết đã bàn với ông Tập Cận Bình về các cáo buộc nhắm vào CEO Jensen Huang và nói ông hậu thuẫn ông Huang phục chức để bảo vệ thị trường chứng khoán. Tại G20, Mỹ, Trung Quốc và châu Âu tiếp tục bất đồng về quy tắc AI toàn cầu. Rủi ro an ninh nổi lên rõ: hãng bảo hiểm Allstate thừa nhận sự cố công nghệ lớn do tấn công mạng dùng AI gây ra, và một loại tấn công mới nhắm vào AI agent lập trình bằng cách sửa file cấu hình. Về vốn, Goodfire, đơn vị kiểm định an toàn cho OpenAI, gọi được 200 triệu USD với định giá 2,1 tỷ USD, còn Ngân hàng Trung ương Canada cảnh báo các điểm yếu trong tài chính cho AI có thể khuếch đại một đợt điều chỉnh thị trường."
+   "headline": "Cuộc đua chip AI Mỹ - Trung đổi chiều liên tục: Trump nói sẵn sàng bán thêm chip cho Trung Quốc, còn Nvidia được cho là tạm dừng giao một số dòng chip.",
+   "text": "Theo Tân Hoa xã, ông Trump nói với ông Tập rằng Mỹ sẵn sàng xuất khẩu thêm chip sang Trung Quốc, nhưng không nêu sản phẩm cụ thể hay việc có đổi quy định xuất khẩu hay không. Cùng lúc, Reuters đưa tin độc quyền rằng Nvidia đã tạm dừng giao sang Trung Quốc một số chip AI vốn đáp ứng quy định của Mỹ, và Bộ trưởng Thương mại Lutnick sắp điều trần trước Thượng viện về chuyện chip của Nvidia. G20 không đạt nhiều tiến triển về quy tắc AI toàn cầu khi Mỹ, Trung Quốc và châu Âu bất đồng. Ở mảng doanh nghiệp, STMicroelectronics ký hợp đồng trị giá hàng tỷ USD cung cấp chip laser cho trung tâm dữ liệu AI của Amazon, còn Goodfire gọi được 200 triệu USD ở mức định giá 2,1 tỷ USD. Trong nước, Viettel ra mắt mô hình VAI-1.3 huấn luyện trên hơn 80 tỷ token tiếng Việt và nền tảng FleziPT của FPT nhận giải tại Hàn Quốc."
   },
   {
    "c": "stk",
-   "headline": "VN-Index giảm 2,84 điểm về 1.659,18 điểm nhưng thanh khoản tăng và khối ngoại mua ròng hơn 126 tỷ đồng.",
-   "text": "Phiên 15/12, VN-Index giảm 2,84 điểm (-0,17%) xuống 1.659,18 điểm, chủ yếu do VIC giảm 1,6% lấy đi hơn 6 điểm, dù nhiều cổ phiếu vừa và nhỏ như PNJ, KLB, HQC tăng trần; HNX-Index giảm 0,86% về 226,35 điểm. Thanh khoản khớp lệnh trên HoSE cải thiện lên khoảng 16.302 tỷ đồng, tăng khoảng 28% so với phiên trước. Khối ngoại đảo chiều mua ròng hơn 126 tỷ đồng, tập trung vào FPT (135 tỷ) và HPG (73 tỷ); FPT đã được mua ròng 10 phiên liên tiếp và lên mức cao nhất 1 tháng. Vietstock nhận định đà hồi phục còn nhiều trở ngại khi chỉ số giằng co dưới đường Middle của Bollinger Bands và khối lượng dưới trung bình 20 ngày. Ở chiều ngược lại, DCL giảm sàn 19 phiên liên tiếp, mất 74% thị giá, còn TMB chốt quyền cổ tức tiền mặt hơn 24.000 đồng/cổ phiếu kèm thưởng cổ phiếu tỷ lệ 183%."
+   "headline": "VN-Index lùi nhẹ về 1.657,6 điểm, khối ngoại và tự doanh cùng bán ròng trong tuần cơ cấu ETF.",
+   "text": "Phiên 16/12, VN-Index giảm 1,58 điểm (-0,10%) xuống 1.657,6 điểm, thanh khoản HoSE hơn 12.314 tỷ đồng, thấp hơn phiên trước, cho thấy tâm lý thận trọng khi chỉ số giằng co tại vùng đáy cũ. Khối ngoại bán ròng 569 tỷ đồng toàn thị trường, tập trung vào VCB (74,2 tỷ đồng), FPT (62,4 tỷ đồng) và ACB, chiều mua chú ý CTG, SSI, GMD; tự doanh công ty chứng khoán cũng bán ròng khoảng 162 tỷ đồng, riêng SAM bị bán thỏa thuận gần 9,7 triệu cổ phiếu. Áp lực đến từ kỳ cơ cấu quý IV của VanEck và Xtrackers (14 đến 18/12): NVL dự kiến được mua khoảng 14,4 triệu cổ phiếu, trong khi SHB, VCI, BID, HSG, DIG chịu áp lực bán và DIG, FTS, HSG bị loại khỏi MarketVector Vietnam Local Index. FTSE Russell cũng hiệu chỉnh số liệu rổ All-Share FOL-adjusted với tỷ lệ luân chuyển tăng từ 1,94% lên 8,07%, loại HT1, MBB, TCB. Về chính sách, Bộ Tài chính dự thảo giới hạn công ty chứng khoán đầu tư trái phiếu của một tổ chức phát hành không quá 15% vốn chủ sở hữu."
   },
   {
    "c": "fin",
-   "headline": "Áp lực lạm phát Mỹ đẩy xác suất Fed tăng lãi suất tháng 1 lên 85%, trong nước siết lại khâu trung gian xăng dầu.",
-   "text": "Chỉ số giá sản xuất (PPI) tháng 11 của Mỹ giảm 0,1%, lần giảm đầu tiên kể từ tháng 6 nhờ giá xăng hạ, nhưng PPI lõi tăng 0,4%, gấp đôi dự báo. Sau khi Fed vừa nâng lãi suất lên 4 đến 4,25%, thị trường đánh giá khoảng 85% khả năng Fed tăng tiếp vào tháng 1. Tại châu Á, xuất khẩu tháng 11 của Nhật Bản chỉ tăng 11,5%, chậm nhất kể từ tháng 2 và thấp hơn dự báo. Trong nước, Phó thủ tướng Phạm Gia Túc yêu cầu cắt giảm tối đa khâu trung gian và tình trạng mua bán lòng vòng trong kinh doanh xăng dầu nhưng không để đứt gãy nguồn cung. Dự án đường sắt cao tốc dài hơn 600 km, tổng vốn gần 400.000 tỷ đồng, mua 48 toa tàu Trung Quốc trị giá 5.366 tỷ đồng, còn nhiều chặng bay Tết đã hết vé sớm dù còn gần hai tháng."
+   "headline": "Giá vàng trong nước nhích lên quanh 135,5 triệu đồng/lượng trong khi ngân hàng trung ương Hàn Quốc quay lại mua vàng sau 13 năm.",
+   "text": "Sáng 16/12, vàng miếng SJC lên 135,5 triệu đồng/lượng, DOJI và SJC niêm yết 13,15 đến 13,55 triệu đồng/chỉ, vàng nhẫn thấp hơn vàng miếng từ 200.000 đến 500.000 đồng/lượng, còn vàng nhẫn PNJ thấp hơn các thương hiệu lớn khoảng 5 triệu đồng/lượng. Ngân hàng Trung ương Hàn Quốc lần đầu sau 13 năm mua khoảng 3,5 tạ vàng dự trữ khi giá kim loại quý đang giảm. Trên thế giới, lợi suất trái phiếu Mỹ đi ngang trước số liệu bán lẻ khi đợt bán tháo cổ phiếu đẩy nhu cầu trú ẩn vào trái phiếu, lạm phát Anh giữ ở 3,6%, và Brazil, Canada, Mexico lập khuôn khổ hợp tác thương mại trước sức ép thuế quan của Mỹ. Trong nước, sân bay Phú Quốc phục vụ hơn 7,6 triệu lượt khách, tăng 38% sau gần một năm Sun Group vận hành, và Techcombank đứng đầu bảng xếp hạng ngân hàng mạnh nhất Việt Nam của TABInsights với 6,74 điểm."
   }
  ],
  "watch": [
   {
-   "u": "https://cafef.vn/chung-khoan-ngay-15-12-vn-index-xuong-duoi-nguong-1660-diem-188261215164017775.chn",
-   "t": "Chứng khoán ngày 15/12: VN-Index xuống dưới ngưỡng 1.660 điểm",
+   "u": "https://cafef.vn/phien-16-12-khoi-ngoai-ban-rong-gan-600-ty-dong-tren-hose-xa-manh-hai-ma-bluechips-188261216154613799.chn",
+   "t": "Phiên 16/12: Khối ngoại bán ròng gần 600 tỷ đồng trên HOSE, \"xả\" mạnh hai mã bluechips",
    "src": "CafeF",
-   "d": "2026-12-15T17:39:00+07:00",
+   "d": "2026-12-16T15:46:00+07:00",
    "c": "stk",
-   "why": "Cho thấy thị trường vẫn bị cổ phiếu trụ như VIC kéo xuống dù dòng tiền và khối ngoại đã quay lại, ảnh hưởng trực tiếp tới nhà đầu tư cổ phiếu Việt Nam.",
-   "detail": "VN-Index phiên 15/12 đóng cửa ở 1.659,18 điểm, giảm 2,84 điểm, chủ yếu vì VIC giảm 1,6% xuống 241.000 đồng và lấy đi hơn 6 điểm của chỉ số. Thanh khoản khớp lệnh trên HoSE đạt khoảng 16.302 tỷ đồng, tăng khoảng 28%, độ rộng nghiêng về bên tăng với 169 mã tăng và 143 mã giảm; PNJ, KLB, HQC, LDG tăng trần. Khối ngoại mua ròng hơn 126 tỷ đồng sau nhiều phiên bán mạnh. Vietstock nhận định trạng thái rung lắc nhiều khả năng còn tiếp diễn khi chỉ số nằm dưới đường Middle của Bollinger Bands."
+   "why": "Khối ngoại tiếp tục rút vốn khỏi nhóm bluechip như VCB, FPT, ACB, gây sức ép lên VN-Index đang giằng co tại vùng đáy cũ.",
+   "detail": "VN-Index phiên 16/12 giảm 1,58 điểm (-0,10%) xuống 1.657,6 điểm, thanh khoản HoSE hơn 12.314 tỷ đồng. Khối ngoại bán ròng 569 tỷ đồng toàn thị trường, mạnh nhất ở VCB (74,2 tỷ đồng), FPT (62,4 tỷ đồng), ACB (47,2 tỷ đồng), MSN và VHM; chiều mua có CTG (30,2 tỷ đồng), SSI và GMD. Diễn biến này đảo chiều so với phiên 15/12 khi khối ngoại mua ròng, và trùng với tuần các quỹ ETF ngoại cơ cấu danh mục. Phân tích kỹ thuật của Vietstock cho thấy khối lượng thường xuyên dưới trung bình 20 phiên, phản ánh tâm lý thận trọng."
   },
   {
-   "u": "https://cafef.vn/chuyen-gi-day-khoi-ngoai-tung-nghin-ty-mua-rong-fpt-10-phien-lien-tiep-188261215224601626.chn",
-   "t": "Chuyện gì đây: Khối ngoại tung nghìn tỷ mua ròng FPT 10 phiên liên tiếp",
+   "u": "https://cafef.vn/vaneck-va-xtrackers-sap-co-cau-danh-muc-nvl-duoc-mua-manh-shb-va-vci-doi-mat-ap-luc-ban-trieu-co-phieu-188261216152809385.chn",
+   "t": "VanEck và Xtrackers sắp cơ cấu danh mục: NVL được mua mạnh, SHB và VCI đối mặt áp lực bán triệu cổ phiếu",
    "src": "CafeF",
-   "d": "2026-12-16T00:05:00+07:00",
+   "d": "2026-12-16T15:29:00+07:00",
    "c": "stk",
-   "why": "Dòng vốn ngoại kiên trì gom một mã công nghệ đầu ngành là tín hiệu đáng theo dõi khi thị trường chung thiếu động lực.",
-   "detail": "Khối ngoại đã mua ròng FPT 10 phiên liên tiếp với tổng giá trị hàng nghìn tỷ đồng, giúp cổ phiếu hồi phục lên mức cao nhất khoảng 1 tháng. Riêng phiên 15/12, FPT dẫn đầu danh sách mua ròng với khoảng 135 tỷ đồng và tăng hơn 2%, trong khi tự doanh công ty chứng khoán bán ròng. Diễn biến này diễn ra khi bức tranh chung còn yếu, VN-Index vẫn mất điểm. Với nhà đầu tư, đây là dấu hiệu dòng vốn ngoại đang chọn lọc thay vì mua dàn trải."
+   "why": "Kỳ cơ cấu ETF tạo lệnh mua bán hàng triệu cổ phiếu ở NVL, SHB, VCI, BID, có thể làm biến động giá các mã này đến hết phiên 18/12.",
+   "detail": "Hai quỹ VanEck Vietnam ETF và Xtrackers Vietnam Swap UCITS ETF tái cơ cấu trong 14 đến 18/12, hiệu lực từ 21/12. NVL dự kiến được mua ròng khoảng 14,44 triệu cổ phiếu, tiếp theo là VIX (6,14 triệu) và VHM (4,67 triệu). Chiều bán gồm SHB (khoảng 7,24 triệu), VCI (7,05 triệu), BID (6,56 triệu), HSG và DIG. MarketVector Vietnam Local Index loại DIG, FTS, HSG, giảm từ 55 xuống 52 mã, nên VanEck dự kiến bán hết số cổ phiếu này. Đây là yếu tố giải thích một phần lực bán của khối ngoại trong tuần."
   },
   {
-   "u": "https://cafef.vn/my-don-them-tin-khong-vui-ve-lam-phat-kha-nang-fed-tang-lai-suat-trong-thang-1-vot-len-85-188261216005020218.chn",
-   "t": "Mỹ đón thêm tin không vui về lạm phát, khả năng Fed tăng lãi suất trong tháng 1 vọt lên 85%",
+   "u": "https://cafef.vn/ftse-russell-vua-bat-ngo-sua-so-lieu-chung-khoan-viet-nam-mot-chi-tieu-gap-hon-4-lan-188261216140950968.chn",
+   "t": "FTSE Russell vừa bất ngờ \"sửa\" số liệu chứng khoán Việt Nam, một chỉ tiêu gấp hơn 4 lần",
    "src": "CafeF",
-   "d": "2026-12-16T06:10:00+07:00",
-   "c": "fin",
-   "why": "Lãi suất Mỹ đi lên gây sức ép lên tỷ giá và dòng vốn vào các thị trường mới nổi như Việt Nam.",
-   "detail": "PPI tháng 11 của Mỹ giảm 0,1% so với tháng trước nhờ giá xăng giảm 15,6%, nhưng so với cùng kỳ vẫn tăng 5,7% và PPI lõi tăng 0,4%, gấp đôi dự báo. Giá dịch vụ còn cao và làn sóng đầu tư AI đẩy giá máy tính, linh kiện điện tử lên. Fed tuần trước đã tăng thêm 0,25 điểm phần trăm, đưa lãi suất tham chiếu lên 4 đến 4,25%, và thị trường đánh giá khoảng 85% khả năng tăng tiếp trong tháng 1. Lãi suất USD cao hơn thường gây áp lực lên tỷ giá VND và tâm lý khối ngoại."
-  },
-  {
-   "u": "https://cafef.vn/pha-lenh-phong-toa-iran-canh-cao-no-sung-vao-chien-ham-my-18826121607092237.chn",
-   "t": "Phá lệnh phong tỏa, Iran cảnh cáo nổ súng vào chiến hạm Mỹ",
-   "src": "CafeF",
-   "d": "2026-12-16T07:22:00+07:00",
-   "c": "fin",
-   "why": "Căng thẳng Mỹ - Iran quanh eo biển Hormuz có thể đẩy giá dầu và chi phí vận tải biển, tác động tới lạm phát và cổ phiếu dầu khí.",
-   "detail": "Iran tuyên bố đã chỉ thị quân đội phá phong tỏa hải quân của Mỹ và sẽ tấn công chiến hạm Mỹ nếu chúng tiếp cận tàu chiến Iran. Al Jazeera dẫn lời Thư ký an ninh Iran Mohsen Rezaei rằng các bước phá phong tỏa đang được triển khai. VnExpress mô tả tàu Tara Gas trúng liên tiếp 4 tên lửa khi vượt eo biển Hormuz, cho thấy rủi ro với tàu thương mại rất cao. Trên Phố Wall, cổ phiếu năng lượng cũng là nhóm kéo chỉ số Mỹ giảm trong phiên gần nhất."
-  },
-  {
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
-   "t": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-   "src": "Reuters",
-   "d": "2026-12-16T03:13:54+00:00",
-   "c": "ai",
-   "why": "Ảnh hưởng tới chuỗi cung ứng chip AI và quan hệ thương mại Mỹ - Trung, nhóm yếu tố đang dẫn dắt cổ phiếu công nghệ toàn cầu.",
-   "detail": "Theo nguồn tin của Reuters, Nvidia đã tạm dừng giao một số chip AI sang Trung Quốc dù các chip này vẫn đáp ứng quy định xuất khẩu của Mỹ. Tin này đến khi Nvidia đang chịu bê bối liên quan CEO Jensen Huang; ông Trump cho biết đã nói chuyện với ông Tập Cận Bình về các cáo buộc và hậu thuẫn ông Huang phục chức để tránh khủng hoảng thị trường. Tại G20, Mỹ, Trung Quốc và châu Âu vẫn bất đồng về quy tắc AI toàn cầu. Biến động quanh Nvidia có thể lan sang tâm lý với nhóm cổ phiếu công nghệ, trong đó có các mã công nghệ Việt Nam."
-  },
-  {
-   "u": "https://cafef.vn/mot-doanh-nghiep-chot-ngay-chia-co-tuc-tien-mat-khung-hon-24000-dong-cp-thuong-them-co-phieu-ty-le-183-188261216104037055.chn",
-   "t": "Một doanh nghiệp chốt ngày chia cổ tức tiền mặt \"khủng\" hơn 24.000 đồng/cp, thưởng thêm cổ phiếu tỷ lệ 183%",
-   "src": "CafeF",
-   "d": "2026-12-16T10:41:00+07:00",
+   "d": "2026-12-16T14:09:00+07:00",
    "c": "stk",
-   "why": "Một đợt chia cổ tức tiền mặt và thưởng cổ phiếu hiếm thấy, liên quan trực tiếp tới cổ đông trước ngày chốt quyền.",
-   "detail": "CTCP Kinh doanh Than Miền Bắc - Vinacomin (TMB, sàn HNX) chốt danh sách cổ đông ngày 23/12/2026 để trả cổ tức tiền mặt tỷ lệ 241,4188%, tức 24.141,88 đồng mỗi cổ phiếu, tổng chi khoảng 362 tỷ đồng vào ngày 31/12. Doanh nghiệp đồng thời thưởng cổ phiếu tỷ lệ 100:183. Sau đợt phát hành, vốn điều lệ tăng từ 150 tỷ lên 424,5 tỷ đồng, gần gấp 3 lần. Giá cổ phiếu sẽ được điều chỉnh kỹ thuật vào ngày giao dịch không hưởng quyền 22/12."
+   "why": "Số liệu hiệu chỉnh của FTSE Russell liên quan đến MBB, TCB, HT1 trước kỳ cơ cấu cuối năm, đáng chú ý với nhà đầu tư theo dõi dòng vốn ngoại.",
+   "detail": "Trong báo cáo ngày 16/12, FTSE Russell sửa số liệu rổ FTSE Vietnam All-Share FOL-adjusted: tỷ lệ luân chuyển danh mục tăng từ 1,94% lên 8,07%, số mã bị loại tăng từ 1 lên 3 (HT1, MBB, TCB) và thêm LPS. Số liệu mới khớp với kết quả rà soát quý IV công bố đầu tháng 12, nên nhiều khả năng chỉ là hiệu chỉnh dữ liệu. Theo BSC Research, hiện không có ETF nào dùng rổ này làm tham chiếu nên không trực tiếp tạo lệnh mua bán. FTSE Vietnam 30, chỉ số tham chiếu của quỹ Fubon, giữ tỷ lệ luân chuyển 11,91%; thay đổi có hiệu lực từ 21/12."
   },
   {
-   "u": "https://vnexpress.net/pho-thu-tuong-yeu-cau-giam-toi-da-khau-trung-gian-kinh-doanh-xang-dau-5156556.html",
-   "t": "Phó thủ tướng yêu cầu giảm tối đa khâu trung gian kinh doanh xăng dầu",
-   "src": "VnExpress",
-   "d": "2026-12-16T06:30:27+07:00",
+   "u": "https://cafef.vn/nha-quan-ly-de-xuat-siet-tran-nam-giu-cong-ty-chung-khoan-nao-dang-nam-nhieu-trai-phieu-nhat-188261216103643662.chn",
+   "t": "Công ty chứng khoán nào đang nắm giữ nhiều trái phiếu nhất?",
+   "src": "CafeF",
+   "d": "2026-12-16T11:33:00+07:00",
+   "c": "stk",
+   "why": "Trần 15% vốn chủ sở hữu cho trái phiếu doanh nghiệp của mỗi tổ chức phát hành có thể buộc các công ty chứng khoán lớn điều chỉnh danh mục.",
+   "detail": "Bộ Tài chính dự thảo sửa Thông tư 121/2020: tổng đầu tư trái phiếu vẫn tối đa 70% vốn chủ sở hữu, nhưng thêm trần 15% cho trái phiếu doanh nghiệp của từng tổ chức phát hành, dự kiến hiệu lực từ 1/3/2027 và khoản đã đầu tư được giữ đến đáo hạn. Cuối quý III/2026, TCBS nắm khoảng 25.185 tỷ đồng trái phiếu (53,1% vốn chủ sở hữu), SSI 19.785 tỷ đồng, VPBankS 18.573 tỷ đồng và VNDirect 14.529 tỷ đồng (66,8%). Bốn công ty này chiếm khoảng 55% tổng danh mục 141.900 tỷ đồng của 29 công ty được thống kê, tuy con số gồm cả trái phiếu Chính phủ và ngân hàng."
+  },
+  {
+   "u": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+   "t": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+   "src": "CNBC",
+   "d": "2026-12-16T07:58:06+00:00",
    "c": "fin",
-   "why": "Tái tổ chức thị trường xăng dầu ảnh hưởng tới biên lợi nhuận các doanh nghiệp đầu mối, phân phối và giá nhiên liệu trong nước.",
-   "detail": "Phó thủ tướng Phạm Gia Túc yêu cầu cắt giảm các khâu trung gian không cần thiết trong kinh doanh xăng dầu và khắc phục tình trạng mua bán lòng vòng. Đồng thời, quá trình tổ chức lại thị trường không được gây đứt gãy nguồn cung. Chỉ đạo này đến khi giá dầu thế giới chịu tác động từ căng thẳng ở eo biển Hormuz. Với nhà đầu tư, đây là yếu tố cần theo dõi với nhóm cổ phiếu phân phối xăng dầu."
+   "why": "Tín hiệu nới xuất khẩu chip Mỹ sang Trung Quốc tác động tới nhóm cổ phiếu bán dẫn toàn cầu và chuỗi cung ứng công nghệ trong khu vực, gồm cả Việt Nam.",
+   "detail": "Theo Tân Hoa xã, ông Trump nói với ông Tập Cận Bình rằng Mỹ sẵn sàng xuất khẩu thêm chip sang Trung Quốc và hai bên đồng ý hợp tác về chip, nhưng không nói rõ sản phẩm nào hay quy định xuất khẩu có thay đổi không. Trái chiều, Reuters đưa tin Nvidia đã tạm dừng giao một số chip AI đạt chuẩn xuất khẩu của Mỹ sang Trung Quốc. Bộ trưởng Thương mại Lutnick sắp điều trần trước Ủy ban Ngân hàng Thượng viện về chip của Nvidia và Trung Quốc. Bức tranh chính sách vì vậy còn nhiều bất định cho nhóm công nghệ."
+  },
+  {
+   "u": "https://cafef.vn/lan-dau-tien-sau-13-nam-mot-quoc-gia-chau-a-xuong-tien-gom-35-ta-vang-188261216150735307.chn",
+   "t": "Lần đầu tiên sau 13 năm, một quốc gia châu Á xuống tiền gom 3,5 tạ vàng",
+   "src": "CafeF",
+   "d": "2026-12-16T15:48:00+07:00",
+   "c": "fin",
+   "why": "Ngân hàng trung ương châu Á quay lại gom vàng là tín hiệu cần theo dõi với người đang nắm giữ vàng miếng ở mức quanh 135,5 triệu đồng/lượng.",
+   "detail": "Ngân hàng Trung ương Hàn Quốc nối lại mua vàng dự trữ lần đầu sau 13 năm, khoảng 3,5 tạ, trong bối cảnh giá kim loại quý đang giảm. Trong nước, sáng 16/12 giá vàng đồng loạt tăng trở lại, vàng miếng SJC lên 135,5 triệu đồng/lượng; SJC và DOJI niêm yết 13,15 đến 13,55 triệu đồng/chỉ. Vàng nhẫn thấp hơn vàng miếng từ 200.000 đến 500.000 đồng/lượng, riêng vàng nhẫn PNJ thấp hơn các thương hiệu lớn khoảng 5 triệu đồng/lượng."
+  },
+  {
+   "u": "https://cafef.vn/niem-vui-kep-cua-fpt-188261216125215116.chn",
+   "t": "Niềm vui kép của FPT",
+   "src": "CafeF",
+   "d": "2026-12-16T12:52:00+07:00",
+   "c": "stk",
+   "why": "FPT vừa được khối ngoại mua ròng hơn 1.000 tỷ đồng trong 10 phiên, nhưng phiên 16/12 lại bị bán ròng 62,4 tỷ đồng, cho thấy dòng vốn đang đổi chiều.",
+   "detail": "Ngày 15/12, FPT ký biên bản ghi nhớ với ExperienceFlow (San Francisco) để triển khai giải pháp AI theo ngành và trở thành đối tác Kim cương sáng lập của chương trình Industry Super Intelligence; giá trị chưa công bố. Phiên 15/12, FPT tăng hơn 2% lên 48.700 đồng/cp, cao nhất một tháng và hồi gần 12% từ đáy cuối tháng 11, khi khối ngoại mua ròng khoảng 136 tỷ đồng. Cùng ngày 16/12, nền tảng FleziPT của FPT nhận giải tại Korea Management Grand Awards 2026. Tuy vậy, phiên 16/12 khối ngoại bán ròng FPT 62,4 tỷ đồng, đứng thứ hai sau VCB."
   }
  ],
  "next": [
-  "VN-Index có giữ được vùng 1.660 điểm và vượt đường Middle của Bollinger Bands khi thanh khoản đã cải thiện hay không.",
-  "Khối ngoại có tiếp tục mua ròng FPT, HPG và lan sang nhóm khác sau phiên mua ròng hơn 126 tỷ đồng.",
-  "Số liệu lạm phát Mỹ tiếp theo và khả năng Fed tăng lãi suất tháng 1, cùng tác động tới tỷ giá.",
-  "Diễn biến đối đầu Mỹ - Iran ở eo biển Hormuz và đàm phán Nga - Ukraine sau G20."
+  "Lệnh mua bán của VanEck và Xtrackers ở NVL, SHB, VCI, BID, DIG, HSG, FTS đến phiên 18/12, trước khi danh mục mới có hiệu lực 21/12.",
+  "Liệu khối ngoại có tiếp tục bán ròng bluechip như VCB, FPT và VN-Index có giữ được vùng 1.657 đến 1.660 điểm.",
+  "Phiên điều trần của Bộ trưởng Lutnick và chính sách xuất khẩu chip Mỹ sang Trung Quốc sau G20.",
+  "Diễn biến giá vàng trong nước sau khi ngân hàng trung ương Hàn Quốc quay lại mua vàng."
  ],
  "keywords": [
   {
-   "k": "Trump",
-   "n": 10
-  },
-  {
-   "k": "G20",
+   "k": "Ukraine",
    "n": 8
   },
   {
-   "k": "Ukraine",
-   "n": 7
-  },
-  {
-   "k": "Nvidia",
+   "k": "Nga",
    "n": 6
   },
   {
-   "k": "Zelensky",
+   "k": "Trump",
+   "n": 6
+  },
+  {
+   "k": "chip",
+   "n": 6
+  },
+  {
+   "k": "Nvidia",
    "n": 4
   },
   {
-   "k": "Khối ngoại",
+   "k": "G20",
    "n": 4
   },
   {
-   "k": "AI agent",
+   "k": "khối ngoại",
    "n": 4
   },
   {
-   "k": "Jensen Huang",
+   "k": "giá vàng",
+   "n": 4
+  },
+  {
+   "k": "Israel",
+   "n": 4
+  },
+  {
+   "k": "Putin",
    "n": 3
   },
   {
-   "k": "VN-Index",
+   "k": "Meta",
    "n": 3
   },
   {
-   "k": "Google",
+   "k": "OpenAI",
    "n": 3
-  },
-  {
-   "k": "cyberattack",
-   "n": 3
-  },
-  {
-   "k": "Oracle",
-   "n": 2
   },
   {
    "k": "FPT",
    "n": 2
   },
   {
-   "k": "Fed",
+   "k": "ETF",
    "n": 2
   }
  ]
