@@ -1,38 +1,47 @@
 {
- "generated": "2026-12-17T11:43:23+07:00",
- "based_on": "2026-12-17T10:45:04+07:00",
- "headline": "VN-Index đứng ở 1.657,6 điểm khi thanh khoản HoSE giảm 24,5%, trong khi IPO HD Securities hút hơn 16.000 tỷ đồng và Mỹ siết cả ôtô Trung Quốc lẫn các hãng AI.",
+ "generated": "2026-12-17T17:43:00+07:00",
+ "based_on": "2026-12-17T16:52:14+07:00",
+ "headline": "VN-Index lùi về 1.648,63 điểm khi khối ngoại bán ròng hơn 700 tỷ đồng, tỷ giá trung tâm lập đỉnh 25.717 đồng, còn giá xăng E10 giảm về 18.040 đồng.",
  "sections": [
   {
    "c": "pol",
-   "headline": "Israel pháo kích làm 4 binh sĩ gìn giữ hòa bình LHQ thiệt mạng ở Syria, còn rủi ro hàng hải tăng sau vụ tàu dầu bị đánh chìm gần Djibouti.",
-   "text": "Pháo binh Israel bắn trúng một vị trí của Liên Hợp Quốc ở Cao nguyên Golan, phía nam Syria, làm 4 binh sĩ gìn giữ hòa bình người Nepal thiệt mạng; Israel gọi đây là sự cố \"vô tình\", còn Al Jazeera cho biết vụ việc làm dấy lên câu hỏi về tương lai phái bộ LHQ tại đây. Ở tuyến hàng hải, một tàu chở dầu bị tấn công và chìm ngoài khơi Djibouti với 4 thủy thủ mất tích, còn lực lượng Houthi tấn công một nhà máy điện ở miền nam Saudi Arabia gây mất điện cục bộ, đều là những điểm nóng có thể tác động tới giá dầu và cước vận tải. Hội đồng Bảo an vẫn chưa đạt đồng thuận chọn người kế nhiệm Tổng thư ký Antonio Guterres. Tại châu Á, Thượng viện Philippines chuẩn bị bỏ phiếu trong phiên tòa luận tội Phó tổng thống Sara Duterte vì cáo buộc tích lũy tài sản không giải thích được. Ở các nơi khác, Argentina đình chỉ bầu cử sơ bộ năm 2027 có lợi cho khả năng tái đắc cử của ông Milei, tòa án tối cao Pháp bác kháng cáo của bà Marine Le Pen, và phi đội Mirage 2000-5F của Ukraine phải dè sẻn vì thiếu tên lửa."
+   "headline": "Philippines phế truất Phó tổng thống Sara Duterte, còn ông Trump phủ quyết dự luật công bố thêm hồ sơ Epstein.",
+   "text": "Thượng viện Philippines bỏ phiếu đạt ngưỡng 2/3 để luận tội và phế truất Phó tổng thống Sara Duterte vì cáo buộc sở hữu tài sản không giải trình được, khép lại phiên tòa kéo dài 23 tuần; bà bị cấm giữ chức vụ công và không thể tranh cử tổng thống năm 2028. Tại Mỹ, Tổng thống Trump phủ quyết dự luật buộc công bố thêm hồ sơ Epstein chỉ khoảng 20 phút trước hạn chót, và Hạ viện dự kiến bỏ phiếu vượt phủ quyết vào sáng thứ Năm. Hạ viện Mỹ cũng bác dự luật quốc phòng 1.150 tỷ USD lần thứ ba vì tranh cãi về kinh phí cho cuộc chiến với Iran. Ở Trung Đông, pháo binh Israel làm 4 binh sĩ gìn giữ hòa bình người Nepal thiệt mạng tại Cao nguyên Golan và Nepal đòi điều tra, trong khi nội các mới của Israel bị soi lại các phát ngôn về Palestine. Ở châu Âu, Nga mở đợt tập kích được gọi là \"lớn chưa từng thấy\" vào Zaporizhzhia, làm hỏng hai cây cầu, còn ông Zelensky gọi nhận xét của ông Trump rằng Ukraine không muốn hòa bình là \"vô lý\"."
   },
   {
    "c": "ai",
-   "headline": "Microsoft và Amazon gia nhập thỏa thuận an toàn AI tự nguyện của Nhà Trắng, giữa lúc bốn bang Mỹ kiện OpenAI, Anthropic và Google.",
-   "text": "Amazon và Microsoft cùng sáu công ty công nghệ khác tham gia thỏa thuận an toàn AI tự nguyện của Nhà Trắng, yêu cầu có đội an toàn nội bộ, kiểm toán độc lập và sự giám sát của hội đồng quản trị; Chủ tịch Microsoft Brad Smith cảnh báo ngành công nghệ đang \"vật lộn với các cuộc tấn công mạng\". Song song, bốn tổng chưởng lý bang kiện OpenAI, Anthropic và Google, viện dẫn các luật sẵn có về sơ suất và gây phiền nhiễu công cộng, còn Google đồng ý trả 1 tỷ USD và cho trường học tắt chế độ AI trong thỏa thuận với FTC. Cuộc đua chip tiếp tục nóng: SpaceX được cho là phát triển chip AI riêng cùng Broadcom, Apple chi 8,5 tỷ USD mua chip nhớ sản xuất tại Mỹ của Micron, và DeepSeek huấn luyện bản V4.1 bằng cả chip Nvidia lẫn GPU Ascend 950DT của Huawei. Bộ trưởng Thương mại Lutnick dự kiến bị Thượng viện chất vấn về việc chip Nvidia lọt sang Trung Quốc. Về an ninh mạng, Bộ Tư pháp Mỹ bị xâm nhập trong làn sóng tấn công dùng AI, Google ra mắt mô hình Titanium, còn startup Cyera gọi vốn 1 tỷ USD với định giá 20 tỷ USD."
+   "headline": "Cuộc đua chip AI Mỹ - Trung nóng lên khi ông Trump nói sẵn sàng bàn hàng rào an toàn AI nếu Trung Quốc đồng ý.",
+   "text": "Ông Trump cho biết chip AI tiên tiến và xung đột Iran chiếm phần lớn bữa tối kéo dài ba giờ với Chủ tịch Tập Cận Bình, và ông để ngỏ khả năng áp dụng các biện pháp an toàn AI nếu Bắc Kinh đồng ý, dù thỏa thuận đình chiến thương mại vẫn chưa chắc chắn. Cùng lúc, Reuters cho biết các công ty Trung Quốc vẫn tìm mọi cách tiếp cận chip AI, còn DeepSeek công khai huấn luyện bản V4.1 bằng cả chip Nvidia lẫn GPU Ascend 950DT của Huawei. Dòng tiền vẫn đổ mạnh vào AI: Databricks được định giá 236 tỷ USD, cổ phiếu châu Á và Mỹ tăng nhờ nhóm công nghệ, nhưng OpenAI được cho là gặp sự phản đối của các ngân hàng khi xin thêm hạn mức tín dụng và Phố Wall ngày càng dè dặt với nợ AI. Về an toàn, Anthropic ngừng hợp tác với startup dữ liệu Mercor sau một vụ tấn công mạng, các cựu nhà nghiên cứu cáo buộc OpenAI và Anthropic nới chuẩn an toàn để cạnh tranh, và ông Jeffries, người sắp làm Chủ tịch Hạ viện, ủng hộ bắt buộc kiểm tra an toàn AI. Ở chuỗi cung ứng, SpaceX được cho là phát triển chip AI riêng cùng Broadcom và Apple chi 8,5 tỷ USD mua chip nhớ sản xuất tại Mỹ của Micron."
   },
   {
    "c": "stk",
-   "headline": "VN-Index giằng co ở 1.657,6 điểm với thanh khoản HoSE chỉ 12.300 tỷ đồng, trong khi dòng tiền dồn vào IPO HDS và cổ phiếu NVB tăng trần.",
-   "text": "Phiên 16/12, VN-Index giảm 1,58 điểm (−0,1%) về 1.657,6 điểm, trong khi HNX-Index tăng 4,48 điểm (+1,98%) lên 230,83 điểm; thanh khoản HoSE chỉ khoảng 12.300 tỷ đồng, giảm 24,5% so với phiên trước, tự doanh bán ròng phiên thứ hai liên tiếp và khối ngoại đảo chiều bán ròng. Vietstock nhận định chỉ số vẫn giằng co dưới đường giữa Bollinger Bands, rủi ro rung lắc còn hiện hữu. Tính từ đầu năm VN-Index mất 127 điểm dù riêng VIC đóng góp 166 điểm, cho thấy phần còn lại của thị trường giảm sâu hơn nhiều so với chỉ số. Trái với sàn niêm yết trầm lắng, đợt IPO của HD Securities (HDS) thu hút hơn 16.078 tỷ đồng đăng ký mua, gấp 3,39 lần lượng chào bán, còn NVB tăng trần 9,68% lên 17.000 đồng trước kế hoạch chào bán riêng lẻ 33.000 tỷ đồng. Về rủi ro, DCL giảm sàn 20 phiên liên tiếp và mất hơn 76% thị giá, trong khi FPT báo lợi nhuận trước thuế 11 tháng đạt 11.019 tỷ đồng, tăng 16,1%."
+   "headline": "VN-Index giảm 9 điểm về 1.648,63 khi khối ngoại xả cổ phiếu ngân hàng, nhưng FPT vẫn được mua ròng hơn 100 tỷ đồng.",
+   "text": "Phiên 17/12, VN-Index giảm 9 điểm (0,54%) về 1.648,63 điểm, sau khi phiên 16/12 đã lùi 1,58 điểm về 1.657,6 điểm; thanh khoản khớp lệnh HoSE chỉ khoảng 7.269 tỷ đồng và Vietstock nhận định chỉ số giằng co với khối lượng thường dưới mức trung bình 20 phiên. Khối ngoại bán ròng khoảng 720 tỷ đồng toàn thị trường, tập trung ở TCB, ACB, VCB cùng VIC, VHM, trong khi FPT dẫn đầu chiều mua với khoảng 103 tỷ đồng. FPT cũng công bố doanh thu 11 tháng 49.911 tỷ đồng (+12%) và lợi nhuận trước thuế 11.019 tỷ đồng (+16,1%), hoàn thành 94,4% kế hoạch lợi nhuận năm. Trên thị trường sơ cấp, IPO HD Securities (HDS) hút hơn 16.000 tỷ đồng đăng ký, gấp 3,39 lần lượng chào bán ở giá 38.900 đồng, mức cao nhất ít nhất 5 năm; còn NVB của NCB tăng hơn 60% trong 7 tháng trước kế hoạch chào bán riêng lẻ 3,3 tỷ cổ phiếu để tăng vốn thêm 33.000 tỷ đồng. Giá vàng miếng SJC đứng ở 131,5 - 135,5 triệu đồng/lượng lần thứ 7, và PV Power ghi nhận doanh thu hơn 63.000 tỷ đồng sau 11 tháng."
   },
   {
    "c": "fin",
-   "headline": "Thượng viện Mỹ thông qua lệnh cấm ôtô Trung Quốc đến năm 2042, còn xuất khẩu Singapore tháng 11 hụt kỳ vọng mạnh.",
-   "text": "Thượng viện Mỹ nhất trí thông qua dự luật cấm xe hơi Trung Quốc được nhập khẩu, bán hoặc sản xuất tại Mỹ ít nhất đến năm 2042, và Hạ viện có thể bỏ phiếu ngay trước khi trình Tổng thống Trump ký. Tại châu Á, tăng trưởng xuất khẩu phi dầu mỏ của Singapore tháng 11 giảm mạnh, thấp hơn nhiều mức dự báo 51,1% và kỷ lục 79,8% của tháng 10, một tín hiệu cần theo dõi với chu kỳ thương mại khu vực. Thị trường Mỹ phục hồi nhờ cổ phiếu công nghệ, trong khi trên Kalshi, giới giao dịch đặt xác suất gần 50% bitcoin rơi về 25.000 USD trước khi chạm 100.000 USD. Với vàng, quỹ SPDR Gold Trust giữ nguyên lượng nắm giữ hai phiên liền sau khi bán hơn 5 tấn, còn HSBC Private Bank cho rằng Fed sẽ tăng lãi suất ít hơn dự báo của thị trường, mở dư địa cho vàng và trái phiếu nửa đầu 2027. Trong nước, Bảo hiểm PVI đạt doanh thu kỷ lục 30.000 tỷ đồng, và một doanh nghiệp Thụy Điển đang tìm nhà cung cấp hạt điều Việt Nam."
+   "headline": "Tỷ giá trung tâm lên mức cao kỷ lục 25.717 đồng, còn giá xăng dầu đồng loạt giảm từ 15h chiều nay.",
+   "text": "Ngân hàng Nhà nước nâng tỷ giá trung tâm thêm 10 đồng lên 25.717 đồng, cao nhất từ trước tới nay và tăng gần 600 đồng (khoảng 2,4%) từ đầu năm; Vietcombank bán USD ở 26.300 đồng, còn giá tự do quanh 26.200 - 26.300 đồng. Áp lực đến từ chỉ số USD trên 106 điểm và nhu cầu ngoại tệ cuối năm, trong khi HSBC Private Bank kỳ vọng Fed tăng lãi suất ít hơn thị trường dự báo. Giá xăng E10 RON95 giảm 690 đồng còn 18.040 đồng/lít, E5 RON92 còn 17.400 đồng và dầu diesel giảm mạnh 1.620 đồng còn 22.180 đồng/lít. Ở trong nước, nhà máy pin xe điện 130 triệu USD công suất 3 GWh/năm đi vào vận hành tại Huế, Phúc Sinh chi 1.200 tỷ đồng xây nhà máy cà phê tinh chất, và Bộ Tài chính được giao nghiên cứu tạm dừng biện pháp hoãn xuất cảnh do nợ thuế đến hết tháng 6/2028. Quốc tế, Ấn Độ và EU ký hiệp định thương mại lớn, còn ExxonMobil đầu tư 14,5 tỷ USD vào dự án LNG ở Papua New Guinea hướng tới thị trường châu Á."
   }
  ],
  "watch": [
   {
-   "u": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1612-tu-doanh-khoi-ngoai-cung-ban-rong-trong-ngay-dong-tien-heo-hut-830-1524534.htm",
-   "t": "Theo dấu dòng tiền cá mập 16/12: Tự doanh, khối ngoại cùng bán ròng trong ngày dòng tiền heo hút",
-   "src": "Vietstock",
-   "d": "2026-12-16T19:26:21+07:00",
+   "u": "https://cafef.vn/khoi-ngoai-thang-tay-ban-rong-hon-700-ty-dong-xa-manh-loat-co-phieu-ngan-hang-188261217154308953.chn",
+   "t": "Khối ngoại thẳng tay bán ròng hơn 700 tỷ đồng, \"xả\" mạnh loạt cổ phiếu ngân hàng",
+   "src": "CafeF",
+   "d": "2026-12-17T16:34:00+07:00",
    "c": "stk",
-   "why": "Thanh khoản HoSE giảm 24,5% cùng lúc tự doanh và khối ngoại bán ròng cho thấy dòng tiền đang rất mỏng, ảnh hưởng trực tiếp tới khả năng hồi phục ngắn hạn của VN-Index.",
-   "detail": "Phiên 16/12, VN-Index giảm 1,58 điểm về 1.657,6 điểm, giá trị giao dịch trên HoSE chỉ khoảng 12.300 tỷ đồng, thấp hơn 24,5% so với phiên trước. Khối tự doanh bán ròng phiên thứ hai liên tiếp với lực mua gần như vắng bóng, còn khối ngoại đảo chiều sang bán ròng. Trong khi đó HNX-Index lại tăng 1,98%, cho thấy thị trường phân hóa mạnh. Báo cáo Vietstock Daily nhận định VN-Index vẫn giằng co dưới đường giữa Bollinger Bands và chỉ báo Stochastic có dấu hiệu suy yếu, nên rủi ro rung lắc còn hiện hữu."
+   "why": "Khối ngoại bán ròng mạnh nhóm ngân hàng và cổ phiếu Vingroup trong lúc thanh khoản thấp gây sức ép trực tiếp lên VN-Index.",
+   "detail": "Phiên 17/12, khối ngoại bán ròng khoảng 720 tỷ đồng trên toàn thị trường, riêng HoSE khoảng 747 tỷ đồng. Lực bán tập trung ở TCB (khoảng 94 tỷ đồng), ACB (75 tỷ), VCB (69 tỷ) cùng VIC (79 tỷ) và VHM (59 tỷ), trong khi FPT được mua ròng khoảng 103 tỷ đồng, bỏ xa các mã khác như GMD. VN-Index đóng cửa giảm 9 điểm (0,54%) về 1.648,63 điểm với chỉ khoảng 7.269 tỷ đồng khớp lệnh trên HoSE. Diễn biến này khớp với nhận định của Vietstock rằng thị trường đang giằng co và dòng tiền thiếu hụt."
+  },
+  {
+   "u": "https://vnexpress.net/ty-gia-trung-tam-len-cao-ky-luc-5157157.html",
+   "t": "Tỷ giá trung tâm lên cao kỷ lục",
+   "src": "VnExpress",
+   "d": "2026-12-17T12:17:43+07:00",
+   "c": "fin",
+   "why": "Tỷ giá lập đỉnh mới tác động tới doanh nghiệp nhập khẩu, nợ vay ngoại tệ và tâm lý dòng vốn ngoại trên sàn chứng khoán.",
+   "detail": "Ngân hàng Nhà nước nâng tỷ giá trung tâm thêm 10 đồng lên 25.717 đồng, phiên tăng thứ hai liên tiếp và là mức cao nhất từ trước tới nay, tăng gần 600 đồng từ đầu năm. Vietcombank niêm yết bán USD 26.300 đồng, các ngân hàng lớn khác tăng 50 - 80 đồng, còn giá tự do ở TP HCM khoảng 26.200 - 26.300 đồng. Nguyên nhân được nêu là chỉ số USD vượt 106 điểm và nhu cầu thanh toán ngoại tệ cuối năm. Áp lực tỷ giá diễn ra cùng lúc khối ngoại bán ròng hơn 700 tỷ đồng trên sàn chứng khoán."
   },
   {
    "u": "https://cafef.vn/hd-securities-lap-ky-luc-ipo-5-nam-hut-hon-16000-ty-dong-dang-ky-mua-188261217074246081.chn",
@@ -40,26 +49,8 @@
    "src": "CafeF",
    "d": "2026-12-17T08:02:00+07:00",
    "c": "stk",
-   "why": "Đợt IPO có lượng đăng ký cao nhất ít nhất 5 năm cho thấy dòng tiền vẫn mạnh ở thị trường sơ cấp dù sàn niêm yết đang trầm lắng, và HDS sắp lên HOSE.",
-   "detail": "HD Securities (HDS), công ty chứng khoán do HDBank nắm 75,02% vốn, chào bán gần 121,8 triệu cổ phiếu giá 38.900 đồng và phân phối hết, thu hơn 4.737 tỷ đồng, nâng vốn điều lệ lên 12.178,5 tỷ đồng. Tổng đăng ký mua hợp lệ hơn 16.078 tỷ đồng, gấp 3,39 lần lượng chào bán, nên tỷ lệ phân bổ chỉ 29,46%. Hơn 20.000 nhà đầu tư mua thành công, trong đó có các quỹ Samsung và quỹ do Dragon Capital quản lý; nhà đầu tư nước ngoài chiếm 8,37%. Công ty đang làm thủ tục niêm yết trên HOSE, ngày giao dịch chưa được công bố."
-  },
-  {
-   "u": "https://cafef.vn/mot-co-phieu-ngan-hang-bat-ngo-tang-dung-dung-sap-don-thuong-vu-tang-von-ky-luc-188261217003021197.chn",
-   "t": "Một cổ phiếu ngân hàng bất ngờ tăng dựng đứng, sắp đón thương vụ tăng vốn kỷ lục",
-   "src": "CafeF",
-   "d": "2026-12-17T01:01:00+07:00",
-   "c": "stk",
-   "why": "NVB tăng hơn 60% trong 7 tháng và sắp chào bán riêng lẻ 3,3 tỷ cổ phiếu, quy mô tăng vốn lớn có thể tác động mạnh tới cổ đông hiện hữu.",
-   "detail": "Cổ phiếu NVB của Ngân hàng Quốc Dân (NCB) tăng trần 9,68% lên 17.000 đồng ngày 16/12, từ mức 10.600 đồng giữa tháng 5, đưa vốn hóa tiến sát 50.000 tỷ đồng. Ngân hàng dự kiến chào bán riêng lẻ 3,3 tỷ cổ phiếu cho 32 nhà đầu tư chuyên nghiệp với giá 10.000 đồng, tức thấp hơn nhiều so với thị giá, để huy động 33.000 tỷ đồng. Vốn điều lệ sẽ tăng từ khoảng 29.280 tỷ lên 62.280 tỷ đồng, trong đó 20.000 tỷ đồng dự kiến dành cho tín dụng các dự án hạ tầng trọng điểm. Đợt phát hành dự kiến diễn ra từ tháng 12/2026 đến quý I/2027, sau khi Ủy ban Chứng khoán Nhà nước chấp thuận."
-  },
-  {
-   "u": "https://cafef.vn/co-phieu-vingroup-ganh-cong-lung-vn-index-van-mat-127-diem-mot-chi-so-khien-co-the-khien-ndt-giat-minh-188261217004617255.chn",
-   "t": "Cổ phiếu Vingroup “gánh còng lưng”, VN-Index vẫn mất 127 điểm, một chỉ số khiến có thể khiến NĐT giật mình",
-   "src": "CafeF",
-   "d": "2026-12-17T01:02:00+07:00",
-   "c": "stk",
-   "why": "Chênh lệch giữa VN-Index và phần còn lại của thị trường cho thấy chỉ số đang che giấu mức giảm thực tế của phần lớn cổ phiếu.",
-   "detail": "Theo CafeF, từ đầu năm 2026 đến 16/12, VN-Index đã mất 127 điểm (khoảng 7%), dù riêng cổ phiếu VIC đóng góp tới 166 điểm cho chỉ số. Điều đó có nghĩa phần còn lại của thị trường kéo chỉ số xuống gần 300 điểm. VIC chiếm khoảng 23% vốn hóa HoSE nhưng chỉ khoảng 4% giá trị khớp lệnh bình quân, và ngay cả lúc sôi động nhất hồi tháng 8 và 9 cũng chưa tới 10%. Với nhà đầu tư, diễn biến của chỉ số chung có thể khác xa danh mục thực tế của mình."
+   "why": "Mức đăng ký mua kỷ lục cho thấy nhu cầu lớn với cổ phiếu chứng khoán mới, và HDS sắp niêm yết trên HoSE.",
+   "detail": "HD Securities, công ty chứng khoán do HDBank nắm 75,02%, chào bán khoảng 121,8 triệu cổ phiếu giá 38.900 đồng và nhận hơn 413 triệu cổ phiếu đăng ký, tương đương hơn 16.000 tỷ đồng, gấp 3,39 lần lượng chào bán. Hơn 20.000 nhà đầu tư mua thành công, trong đó có các quỹ của Samsung và Dragon Capital, và công ty thu về hơn 4.737 tỷ đồng. Sau IPO, vốn điều lệ HDS lên khoảng 12.178,5 tỷ đồng, tương ứng vốn hóa khoảng 47.400 tỷ đồng theo giá chào bán. Đây là đợt IPO có tỷ lệ đăng ký cao nhất Việt Nam trong ít nhất 5 năm, đối lập với thanh khoản thấp trên thị trường niêm yết."
   },
   {
    "u": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
@@ -67,89 +58,94 @@
    "src": "CafeF",
    "d": "2026-12-17T09:04:00+07:00",
    "c": "stk",
-   "why": "FPT gần hoàn thành kế hoạch lợi nhuận năm sau 11 tháng, với mảng AI và thị trường Nhật Bản tăng trưởng mạnh, là mã được Vietstock đưa vào danh sách cổ phiếu nóng hôm nay.",
-   "detail": "FPT đạt doanh thu 11 tháng 49.911 tỷ đồng, tăng 12%, lợi nhuận trước thuế 11.019 tỷ đồng, tăng 16,1%, hoàn thành 94,4% kế hoạch lợi nhuận năm; EPS đạt 5.201 đồng. Dịch vụ CNTT nước ngoài mang về 35.659 tỷ đồng, riêng Nhật Bản 16.565 tỷ đồng, tăng 19,4%, và giá trị hợp đồng ký mới đạt 42.127 tỷ đồng, tăng 19,9%. Doanh thu dịch vụ AI và phân tích dữ liệu đạt 3.686 tỷ đồng, tăng 61,7%. Cùng ngày, CafeF cho biết nền tảng FleziPT của FPT đã giúp rút ngắn tới 60% chu kỳ phát triển phần mềm tại Nhật Bản."
+   "why": "FPT là mã được khối ngoại mua ròng mạnh nhất phiên 17/12 và kết quả 11 tháng cho thấy gần hoàn thành kế hoạch năm.",
+   "detail": "FPT công bố doanh thu 11 tháng năm 2026 đạt 49.911 tỷ đồng, tăng 12% so với cùng kỳ, lợi nhuận trước thuế 11.019 tỷ đồng, tăng 16,1%, hoàn thành 94,4% kế hoạch lợi nhuận năm. Cùng ngày, CafeF đưa tin nền tảng FleziPT của FPT đã giúp rút ngắn tới 60% chu kỳ phát triển phần mềm tại một thị trường lớn ở châu Á. Trong phiên 17/12, khối ngoại mua ròng FPT khoảng 103 tỷ đồng, ngược hẳn xu hướng bán ròng chung. FPT cũng nằm trong danh sách 10 cổ phiếu nóng được Vietstock phân tích kỹ thuật hôm nay."
   },
   {
-   "u": "https://cafef.vn/thuong-vien-my-thong-qua-du-luat-cam-xe-trung-quoc-den-nam-2042-188261217081224345.chn",
-   "t": "Thượng viện Mỹ thông qua dự luật cấm xe Trung Quốc đến năm 2042",
+   "u": "https://cafef.vn/mot-co-phieu-ngan-hang-bat-ngo-tang-dung-dung-sap-don-thuong-vu-tang-von-ky-luc-188261217003021197.chn",
+   "t": "Một cổ phiếu ngân hàng bất ngờ tăng dựng đứng, sắp đón thương vụ tăng vốn kỷ lục",
    "src": "CafeF",
-   "d": "2026-12-17T09:26:00+07:00",
-   "c": "fin",
-   "why": "Lệnh cấm ôtô Trung Quốc đến 2042 làm căng thêm quan hệ thương mại Mỹ - Trung, có thể làm dịch chuyển chuỗi cung ứng ôtô và linh kiện trong khu vực.",
-   "detail": "Ngày 16/12, Thượng viện Mỹ nhất trí thông qua dự luật cấm các hãng xe Trung Quốc nhập khẩu, bán hoặc sản xuất ôtô tại Mỹ ít nhất đến năm 2042. Hạ viện có thể bỏ phiếu ngay trong ngày trước khi văn bản được chuyển tới Tổng thống Trump ký. Động thái diễn ra khi ông Trump nói với Reuters rằng thỏa thuận đình chiến thương mại với Trung Quốc vẫn chưa chắc chắn, và Mỹ cũng đang siết việc chip AI lọt sang Trung Quốc. Với Việt Nam, đây là diễn biến cần theo dõi vì căng thẳng Mỹ - Trung thường kéo theo sự dịch chuyển đơn hàng và đầu tư sản xuất trong khu vực."
+   "d": "2026-12-17T01:01:00+07:00",
+   "c": "stk",
+   "why": "Kế hoạch tăng vốn 33.000 tỷ đồng của NCB là thương vụ lớn có thể pha loãng mạnh cổ phiếu NVB.",
+   "detail": "Cổ phiếu NVB của Ngân hàng Quốc Dân (NCB) tăng hơn 60% trong 7 tháng, từ 10.600 lên 17.000 đồng và tăng trần 9,68% phiên 16/12, đưa vốn hóa tiến sát 50.000 tỷ đồng. Ngân hàng dự kiến chào bán riêng lẻ 3,3 tỷ cổ phiếu giá 10.000 đồng cho 32 nhà đầu tư chuyên nghiệp, nâng vốn điều lệ từ khoảng 29.280 tỷ lên 62.280 tỷ đồng, trong giai đoạn tháng 12/2026 đến quý I/2027. Giá chào bán thấp hơn nhiều so với thị giá và số cổ phiếu phát hành mới lớn hơn số đang lưu hành. Trong phiên 17/12, NVB cũng là mã được khối ngoại mua ròng nhiều nhất trên HNX với khoảng 13 tỷ đồng."
   },
   {
-   "u": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-   "t": "Oil tanker sunk, four crew missing after attack off Djibouti",
-   "src": "Al Jazeera",
-   "d": "2026-12-16T23:57:32+00:00",
-   "c": "pol",
-   "why": "Tàu dầu bị đánh chìm ở tuyến hàng hải then chốt gần Djibouti làm tăng rủi ro với giá dầu, cước vận tải và chi phí bảo hiểm hàng hải.",
-   "detail": "Một tàu chở dầu bị tấn công và chìm ngoài khơi Djibouti, 4 thủy thủ mất tích; cơ quan hàng hải Anh báo cáo có \"nhiều thương vong\" nhưng không nêu bên đứng sau. Cùng thời điểm, lực lượng Houthi tấn công một nhà máy điện ở miền nam Saudi Arabia, gây mất điện cục bộ, theo trang tin trực tiếp về chiến sự Iran của Al Jazeera. Khu vực này nằm trên tuyến vận tải nối Biển Đỏ với châu Á và châu Âu. Rủi ro an ninh tại đây có thể đẩy chi phí logistics và giá năng lượng, tác động tới doanh nghiệp xuất nhập khẩu và nhóm cổ phiếu dầu khí, vận tải biển ở Việt Nam."
+   "u": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-17-12-5157238.html",
+   "t": "Giá xăng E10 về sát 18.000 đồng một lít",
+   "src": "VnExpress",
+   "d": "2026-12-17T14:40:45+07:00",
+   "c": "fin",
+   "why": "Giá xăng dầu giảm giúp hạ chi phí vận tải và hỗ trợ kiểm soát lạm phát cuối năm.",
+   "detail": "Từ 15h ngày 17/12, xăng E10 RON95 giảm 690 đồng còn 18.040 đồng/lít, xăng E5 RON92 giảm 580 đồng còn 17.400 đồng/lít, dầu diesel giảm mạnh nhất 1.620 đồng còn 22.180 đồng/lít và mazut còn 17.400 đồng/kg. Liên Bộ trích lập lại quỹ bình ổn với dầu diesel 200 đồng/lít và ngừng chi quỹ với mọi mặt hàng. Mức giảm theo diễn biến giá năng lượng thế giới, trong khi ExxonMobil vừa cam kết 14,5 tỷ USD cho dự án LNG ở Papua New Guinea hướng tới châu Á. Giá nhiên liệu giảm phần nào bù lại áp lực chi phí nhập khẩu do tỷ giá lên đỉnh."
+  },
+  {
+   "u": "https://cafef.vn/tong-thong-my-trump-he-lo-noi-dung-cuoc-gap-dai-ba-gio-dong-ho-voi-chu-tich-trung-quoc-18826121713410928.chn",
+   "t": "Tổng thống Mỹ Trump hé lộ nội dung cuộc gặp dài ba giờ đồng hồ với Chủ tịch Trung Quốc",
+   "src": "CafeF",
+   "d": "2026-12-17T15:04:00+07:00",
+   "c": "fin",
+   "why": "Kết quả đàm phán Mỹ - Trung về chip AI và Iran ảnh hưởng tới chuỗi cung ứng bán dẫn và giá năng lượng mà Việt Nam phụ thuộc.",
+   "detail": "Ông Trump nói với Reuters rằng chip trí tuệ nhân tạo tiên tiến và xung đột Iran là hai chủ đề chiếm phần lớn bữa tối kéo dài ba giờ với Chủ tịch Tập Cận Bình. Reuters cũng đưa tin ông sẵn sàng áp dụng các biện pháp an toàn AI nếu Trung Quốc đồng ý, dù thỏa thuận đình chiến thương mại còn bất định, và CafeF đặt câu hỏi liệu \"cuộc chiến\" chất bán dẫn có sắp kết thúc. Trong khi đó, các công ty Trung Quốc vẫn tìm cách tiếp cận chip AI và DeepSeek dùng cả chip Nvidia lẫn Huawei để huấn luyện mô hình. Ở Mỹ, xung đột Iran còn khiến Hạ viện ba lần bác dự luật quốc phòng 1.150 tỷ USD."
   }
  ],
  "next": [
-  "Hạ viện Mỹ bỏ phiếu dự luật cấm ôtô Trung Quốc đến năm 2042 và việc Tổng thống Trump có ký ban hành hay không.",
-  "Thanh khoản HoSE có cải thiện trở lại hay không, cùng hướng giao dịch của khối ngoại và tự doanh sau hai phiên bán ròng.",
-  "Lịch niêm yết của HD Securities (HDS) trên HOSE và việc Ủy ban Chứng khoán Nhà nước chấp thuận đợt chào bán 3,3 tỷ cổ phiếu của NVB.",
-  "Phiên chất vấn Bộ trưởng Lutnick về chip Nvidia lọt sang Trung Quốc và diễn biến thỏa thuận thương mại Mỹ - Trung."
+  "Hạ viện Mỹ bỏ phiếu vượt phủ quyết dự luật hồ sơ Epstein vào sáng thứ Năm theo giờ Mỹ.",
+  "Diễn biến tỷ giá USD/VND cuối năm, khi giới phân tích dự báo vùng 26.400 - 26.600 đồng, và liệu khối ngoại có tiếp tục bán ròng nhóm ngân hàng.",
+  "Thời điểm HD Securities (HDS) niêm yết trên HoSE và tiến độ chào bán riêng lẻ 3,3 tỷ cổ phiếu của NCB.",
+  "Các cuộc họp ngân hàng trung ương sắp tới mà Reuters nhắc đến, cùng tín hiệu về lãi suất Fed năm 2027."
  ],
  "keywords": [
   {
    "k": "Trump",
-   "n": 10
+   "n": 12
   },
   {
-   "k": "Trung Quốc",
-   "n": 7
+   "k": "Epstein",
+   "n": 6
+  },
+  {
+   "k": "chip",
+   "n": 6
+  },
+  {
+   "k": "Israel",
+   "n": 5
+  },
+  {
+   "k": "FPT",
+   "n": 4
   },
   {
    "k": "OpenAI",
    "n": 4
   },
   {
-   "k": "FPT",
-   "n": 3
+   "k": "Ukraine",
+   "n": 4
   },
   {
-   "k": "VN-Index",
-   "n": 3
-  },
-  {
-   "k": "Nvidia",
-   "n": 3
-  },
-  {
-   "k": "Samsung",
-   "n": 3
-  },
-  {
-   "k": "Google",
-   "n": 3
-  },
-  {
-   "k": "Meta",
-   "n": 3
-  },
-  {
-   "k": "AI safety",
-   "n": 3
-  },
-  {
-   "k": "Israel",
-   "n": 3
-  },
-  {
-   "k": "peacekeepers",
+   "k": "Duterte",
    "n": 3
   },
   {
    "k": "Anthropic",
+   "n": 3
+  },
+  {
+   "k": "giá vàng",
+   "n": 3
+  },
+  {
+   "k": "Nvidia",
    "n": 2
   },
   {
-   "k": "Thượng viện Mỹ",
+   "k": "Iran",
+   "n": 2
+  },
+  {
+   "k": "peacekeepers",
    "n": 2
   }
  ]
