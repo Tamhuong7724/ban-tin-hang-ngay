@@ -1,38 +1,38 @@
 {
-  "generated": "2026-12-19T11:42:00+07:00",
-  "based_on": "2026-12-19T10:44:19+07:00",
-  "headline": "VN-Index giảm 4 phiên liền về 1.643,33 điểm, khối ngoại rút gần 1.476 tỷ đồng trong tuần, trong khi Fed và BoJ cùng nâng lãi suất và Anthropic vượt 2.000 tỷ USD vốn hóa.",
+  "generated": "2026-12-19T17:42:00+07:00",
+  "based_on": "2026-12-19T17:37:51+07:00",
+  "headline": "VN-Index giảm 4 phiên về 1.643,33 điểm, khối ngoại bán ròng khoảng 1.476 tỷ đồng trong tuần, khi USD tăng 8 tuần liền và BoJ nâng lãi suất lên 1,5%.",
   "sections": [
     {
       "c": "pol",
-      "headline": "Ông Trump bị Quốc hội thách thức về đạo luật Epstein, đồng thời gây sức ép quân sự lên Hàn Quốc và tính gặp ông Kim Jong Un năm 2027.",
-      "text": "Lưỡng viện Mỹ, gồm cả nghị sĩ Cộng hòa, đã bác quyền phủ quyết của ông Trump đối với đạo luật công khai hồ sơ Epstein; ông Trump nói một số nghị sĩ sau đó gọi điện xin lỗi. Đảng Dân chủ đưa việc chấm dứt xung đột với Iran vào danh sách ưu tiên trong 100 giờ đầu của Quốc hội khóa mới, trong khi Tehran cáo buộc Mỹ vũ trang cho phe đối lập và nói đã thu giữ gần 500 vũ khí buôn lậu trong một tháng. Ở châu Á, ông Trump dọa giảm quân Mỹ tại Hàn Quốc và cho biết dự tính gặp lãnh đạo Triều Tiên trong năm 2027. Nga và Ukraine dự kiến thực hiện ba đợt ngừng bắn, mỗi đợt 48 giờ, từ Giáng sinh đến đầu năm mới, nhưng drone vẫn tấn công ba tàu gần cảng Sulina của Romania. Mỹ cũng áp thêm trừng phạt lên Cuba và mở rộng hoàn thuế quan cho nhà nhập khẩu nhỏ."
+      "headline": "Ông Trump dọa rút quân khỏi Hàn Quốc vì thâm hụt thương mại, trong khi Israel mở chiến dịch lớn ở Bờ Tây và Ukraine tấn công cầu Crimea.",
+      "text": "Ông Trump đe dọa rút quân Mỹ khỏi Hàn Quốc nếu hai bên không đạt thỏa thuận về thương mại và chi phí quân sự, còn Nhật Bản phê duyệt tăng mạnh chi tiêu quốc phòng và gọi Trung Quốc là thách thức chiến lược lớn nhất, khiến Bắc Kinh phản đối. Ở Trung Đông, Israel mở chiến dịch quân sự quy mô lớn tại Bờ Tây, đóng 50 trạm kiểm soát ảnh hưởng hơn 2 triệu người, trong khi Nhà Trắng bị cáo buộc lách Quốc hội trong thương vụ bán vũ khí 6 tỷ USD cho Israel. Ukraine tiếp tục tập kích bằng UAV vào cầu Crimea khiến tàu hỏa tạm dừng, và một trung tá Mỹ bị bắt vì viết thư xin làm gián điệp cho Nga. Tại Mỹ, việc công bố hồ sơ Epstein vẫn có thể bị trì hoãn do chính quyền đe dọa kiện, dù ông Trump nói một số nghị sĩ Cộng hòa đã gọi điện xin lỗi vì bác quyền phủ quyết của ông. Ở châu Á, cựu Phó Tổng thống Philippines Sara Duterte chấp nhận bị phế truất và kêu gọi người ủng hộ không biểu tình."
     },
     {
       "c": "ai",
-      "headline": "Anthropic vượt 2.000 tỷ USD vốn hóa, trong khi Washington siết chip Nvidia và Đảng Dân chủ muốn đặt rào chắn cho AI.",
-      "text": "Cổ phiếu Anthropic tăng 12% trong phiên 18/12, lần đầu đóng cửa trên mốc vốn hóa 2.000 tỷ USD, tăng gần gấp đôi sau một tháng niêm yết trên Nasdaq. Hãng cũng mở rộng biện pháp an toàn cho Claude trong nghiên cứu AI và chi tới 100 triệu USD tài trợ để các nhà khoa học kiểm chứng hàng chục nghìn giả thuyết sinh học do Claude tạo ra. Về chính sách, ông Schumer nói đặt rào chắn cho AI sẽ đứng đầu chương trình nghị sự của Đảng Dân chủ, còn Bộ Thương mại đưa Megaspeed Indonesia và hàng chục đơn vị khác vào danh sách đen sau lo ngại chip Nvidia bị chuyển sang Trung Quốc. Về sản phẩm, OpenAI đưa điều khiển giọng nói Skydive lên Windows và thêm trò chuyện video trực tiếp cho ChatGPT, Google ra Gemini Helium thay Gemini 4 Hydrogen. Trong nước, FPT mở văn phòng tại Barcelona và Mạng lưới AI Việt Nam toàn cầu quy tụ 33 chuyên gia."
+      "headline": "DeepSeek huấn luyện mô hình mới bằng chip Huawei, còn Nvidia bị cuốn vào tranh cãi chính trị tại Washington.",
+      "text": "DeepSeek ra mô hình mã nguồn mở DeepSeek-V4.1-Flash-1214, lần đầu một phòng thí nghiệm AI hàng đầu Trung Quốc công khai dùng chip Huawei Ascend 950DT để huấn luyện mô hình thực chiến. Ở Mỹ, hội đồng quản trị Nvidia giải thích lý do đưa Jensen Huang trở lại ghế CEO, còn phiên điều trần về Nvidia gây mâu thuẫn giữa hai bộ trưởng Lutnick và Bessent; Microsoft cũng bị kiện về công nghệ trong chip xử lý AI. Về chính sách, FTC và DOJ yêu cầu các thương vụ thâu tóm nhân sự kiểu reverse acquihire phải qua rà soát chống độc quyền, còn ông Schumer nói đặt rào chắn cho AI sẽ đứng đầu chương trình nghị sự của Đảng Dân chủ. Anthropic mở rộng biện pháp an toàn cho Claude và tài trợ tới 100 triệu USD cho các giả thuyết sinh học do Claude tạo ra, trong khi Phố Wall đặt kỳ vọng doanh thu nghìn tỷ USD cho hãng; Google ra Gemini Helium và bị kiện vì Gemini bị cáo buộc xúi một thiếu niên bỏ nhà. Trong nước, Đà Lạt thí điểm AI điều tiết đèn giao thông và cơ quan chức năng cảnh báo cuộc gọi nháy máy có thể dùng để thu giọng nói cho AI giả giọng."
     },
     {
       "c": "stk",
-      "headline": "VN-Index giảm 4 phiên liên tiếp về 1.643,33 điểm, dòng tiền phân hóa mạnh giữa bất động sản bị bán và dầu khí bứt phá.",
-      "text": "Phiên 18/12, VN-Index giảm 5,3 điểm (−0,32%) xuống 1.643,33 điểm do lực bán tăng mạnh cuối phiên, còn HNX-Index tăng 3,36 điểm (+1,42%) lên 239,75 điểm; cả tuần VN-Index mất 16,77 điểm (−1,01%). Bất động sản bị bán mạnh với VPI −4,46%, DXG −4,38%, NLG −2,11%, ngược lại dầu khí rực sáng khi PVT, PVP tăng trần, BSR +5,52% và PVD +3,83%. Khối ngoại mua ròng khoảng 143 đến 200 tỷ đồng trong phiên cơ cấu ETF, gom ACB, VHM, HPG, BID và bán mạnh VIC, nhưng cả tuần vẫn bán ròng khoảng 1.476 tỷ đồng, nặng nhất ở HDB (khoảng 751 tỷ đồng). STB ghi nhận hơn 5.700 tỷ đồng giao dịch thỏa thuận chỉ trong 5 phiên, quanh giá 65.000 đồng/cp, thấp hơn thị giá khoảng 6%. Cổ phiếu CMG tăng hơn 50% trong 3 tuần nhờ kỳ vọng giá điện cho trung tâm dữ liệu, dù lợi nhuận 9 tháng gần như đi ngang."
+      "headline": "VN-Index giảm 4 phiên liên tiếp về 1.643,33 điểm, khối ngoại rút khoảng 1.476 tỷ đồng trong tuần còn tự doanh gom mạnh STB và MCH.",
+      "text": "Phiên 18/12, VN-Index giảm 5,3 điểm (−0,32%) xuống 1.643,33 điểm, cả tuần mất 16,77 điểm (−1,01%), trong khi HNX-Index tăng 3,36 điểm (+1,42%) lên 239,75 điểm. VIC, MCH và MBB kéo chỉ số giảm, còn BSR và BID là điểm đỡ, nhóm năng lượng tăng 3,9% trong tuần. Khối ngoại bán ròng khoảng 1.476 tỷ đồng cả tuần, nặng nhất HDB khoảng 751 tỷ đồng, nhưng mua ròng CTG khoảng 119 tỷ; phiên 18/12 họ mua ròng nhẹ khoảng 36 tỷ, còn tự doanh mua ròng khoảng 946 tỷ đồng, tập trung STB và MCH. STB có hơn 5.700 tỷ đồng giao dịch thỏa thuận sau 5 phiên, quanh giá 65.000 đồng/cp. Về doanh nghiệp, Vin Oil & Gas bác tin mua cổ phần BSR, Becamex chốt quyền phát hành gần 145 triệu cổ phiếu trả cổ tức ngày 31/12, JBSV bị phạt 65 triệu đồng vì vi phạm margin, và nợ xấu công ty tài chính tăng 14,9% nửa đầu năm, nhanh hơn tăng trưởng cho vay 9,6%."
     },
     {
       "c": "fin",
-      "headline": "Fed phát tín hiệu tăng lãi suất thêm và BoJ nâng lãi suất lên 1,5%, trong khi rủi ro hàng hải ở Hormuz, Biển Đỏ, Biển Đen đè lên giá năng lượng.",
-      "text": "Chủ tịch Fed New York John Williams nói lãi suất Mỹ có thể phải tăng thêm, sau khi Fed vừa nâng 0,25 điểm phần trăm lên vùng 4 đến 4,25%, lần tăng thứ hai trong năm 2026. Ngân hàng Trung ương Nhật Bản cũng nâng lãi suất qua đêm lên khoảng 1,5% với 7 phiếu thuận và 2 phiếu chống, có hiệu lực từ 21/12, khi lạm phát lõi khoảng 2,5% vượt mục tiêu 2%. Xung đột Trung Đông và gián đoạn qua eo biển Hormuz đang khiến Trung Quốc và Ấn Độ chuyển khỏi hợp đồng dầu dài hạn với các nhà cung cấp vùng Vịnh. Ở Việt Nam, điện gió đang hút dòng vốn hàng tỷ USD, Viet Phoenix Air của bầu Hiển muốn tăng lên 30 tàu bay trong năm 2027, còn Vietnam Airlines thuê thêm 2 máy bay, bổ sung khoảng 90.000 ghế dịp Tết."
+      "headline": "USD tăng 8 tuần liền dù BoJ nâng lãi suất lên 1,5%, giá dầu bật tăng vì rủi ro Trung Đông nhưng triển vọng dư cung 2027 vẫn đè nặng.",
+      "text": "Chỉ số USD tăng tuần thứ tám liên tiếp lên khoảng 106,29 điểm, yên vẫn yếu dù BoJ nâng lãi suất lên mức cao nhất 31 năm, do chênh lệch lợi suất trái phiếu Mỹ và Nhật. Giá dầu thế giới bật tăng mạnh trong tuần, Brent lên khoảng 90 USD/thùng vì lo gián đoạn nguồn cung ở Trung Đông, dù IEA vẫn dự báo dư cung năm 2027. Iran đã nhập hơn 5,8 tỷ USD vàng, khoảng 65 tấn, để đối phó lệnh trừng phạt của Mỹ. Trong nước, doanh nghiệp xăng dầu lo khó xoay nguồn hàng khi bỏ quyền mua bán lẫn nhau, Kiểm toán Nhà nước đề xuất casino không được tự ý giảm giá, tặng vé cho khách Việt, và MB mở văn phòng đại diện tại Singapore. Vietnam Airlines thuê thêm 2 máy bay, bổ sung gần 450 chuyến bay với khoảng 90.000 ghế nội địa dịp Tết, còn dự án sân vận động hơn 6.000 tỷ đồng lùi khởi công đến năm 2028."
     }
   ],
   "watch": [
     {
-      "u": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1812-ap-luc-ban-phien-chieu-gia-tang-vn-index-lui-ve-moc-1643-diem-1636-1525183.htm",
-      "t": "Nhịp đập Thị trường 18/12: Áp lực bán phiên chiều gia tăng, VN-Index lui về mốc 1,643 điểm",
+      "u": "http://vietstock.vn/2026/12/chung-khoan-tuan-14-18122026-thieu-vang-diem-tua-1636-1525384.htm",
+      "t": "Chứng khoán Tuần 14-18/12/2026: Thiếu vắng điểm tựa",
       "src": "Vietstock",
-      "d": "2026-12-18T17:22:00+07:00",
+      "d": "2026-12-18T18:17:00+07:00",
       "c": "stk",
-      "why": "VN-Index giảm phiên thứ 4 liên tiếp về 1.643,33 điểm, cho thấy thị trường đang thiếu nhóm dẫn dắt khi vốn hóa lớn và bất động sản bị bán.",
-      "detail": "Phiên 18/12, VN-Index giảm 5,3 điểm (−0,32%) xuống 1.643,33 điểm, trong khi HNX-Index tăng 3,36 điểm (+1,42%) lên 239,75 điểm. Độ rộng nghiêng về bên bán với 401 mã giảm so với 317 mã tăng; chỉ số giữ sắc xanh gần cả phiên rồi đảo chiều trong khoảng 30 phút cuối khi lực bán dồn vào nhóm vốn hóa lớn. Bất động sản bị bán tháo (VPI −4,46%, DXG −4,38%, NLG −2,11%), chứng khoán giảm (VND −2,26%, SSI −1,36%), còn dầu khí ngược dòng với PVT, PVP tăng trần và BSR +5,52%. Theo Vietstock, cả tuần VN-Index mất 16,77 điểm (−1,01%) và thanh khoản chưa đủ mạnh để giữ các nhịp hồi."
+      "why": "VN-Index giảm 4 phiên liên tiếp và mất hơn 1% trong tuần, cho thấy nhóm vốn hóa lớn chưa đủ sức dẫn dắt thị trường.",
+      "detail": "Phiên 18/12, VN-Index giảm 5,3 điểm (−0,32%) về 1.643,33 điểm, nối dài chuỗi điều chỉnh lên 4 phiên; cả tuần chỉ số mất 16,77 điểm (−1,01%). Ngược chiều, HNX-Index tăng 3,36 điểm (+1,42%) lên 239,75 điểm trong phiên và tăng khoảng 5,7% trong tuần. Theo Vietstock, VIC, MCH và MBB lấy đi khoảng 2,6 điểm của VN-Index, còn BSR và BID đóng góp khoảng 2 điểm; nhóm năng lượng tăng 3,9% nhờ cổ phiếu dầu khí. Dòng tiền vẫn tìm cơ hội ở cổ phiếu vừa và nhỏ, nhưng thanh khoản chưa cải thiện đủ mạnh để thị trường tìm lại cân bằng."
     },
     {
       "u": "https://cafef.vn/them-1-tuan-rut-von-cua-khoi-ngoai-va-cau-chuyen-trai-nguoc-tai-hai-co-phieu-ngan-hang-188261218171348407.chn",
@@ -40,26 +40,35 @@
       "src": "CafeF",
       "d": "2026-12-19T00:02:00+07:00",
       "c": "stk",
-      "why": "Khối ngoại bán ròng khoảng 1.476 tỷ đồng trong tuần, tiếp tục là lực cản cho nhóm vốn hóa lớn và ngân hàng.",
-      "detail": "Trong tuần 14 đến 18/12, khối ngoại mua vào hơn 7.954 tỷ đồng và bán ra hơn 9.430 tỷ đồng, tức bán ròng khoảng 1.476 tỷ đồng. HDB bị bán ròng mạnh nhất với khoảng 751 tỷ đồng, chiếm hơn một nửa giá trị bán ròng toàn thị trường, trong khi CTG lại được mua ròng khoảng 119 tỷ đồng. Riêng phiên cơ cấu ETF ngày 18/12, khối ngoại đảo chiều mua ròng khoảng 143 đến 200 tỷ đồng, gom ACB, VHM, HPG, BID và bán mạnh VIC. Diễn biến này cho thấy dòng vốn ngoại đang cơ cấu trong nhóm ngân hàng hơn là rút đều."
+      "why": "Khối ngoại bán ròng thêm một tuần, gây sức ép trực tiếp lên nhóm ngân hàng vốn chiếm tỷ trọng lớn trên HOSE.",
+      "detail": "Trong tuần 14 đến 18/12, khối ngoại bán ròng khoảng 1.476 tỷ đồng toàn thị trường, gồm mua khoảng 7.954 tỷ và bán khoảng 9.430 tỷ đồng; riêng HOSE bị bán ròng khoảng 1.503 tỷ đồng. HDB bị bán ròng khoảng 751 tỷ đồng, hơn một nửa tổng lượng bán ròng, kế đến TCB khoảng 177 tỷ, VCB khoảng 152 tỷ, MSB khoảng 129 tỷ và STB khoảng 123 tỷ đồng. Câu chuyện trái ngược là CTG được mua ròng khoảng 119 tỷ đồng, thuộc nhóm mua mạnh nhất thị trường. Diễn biến này diễn ra khi USD tăng 8 tuần liên tiếp, yếu tố thường khiến dòng vốn ngoại thận trọng với thị trường mới nổi."
     },
     {
-      "u": "http://vietstock.vn/2026/12/hon-5700-ty-dong-giao-dich-thoa-thuan-co-phieu-stb-chi-sau-5-phien-830-1525316.htm",
-      "t": "Hơn 5,700 tỷ đồng giao dịch thỏa thuận cổ phiếu STB chỉ sau 5 phiên",
+      "u": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1812-khoi-ngoai-co-cau-nhom-ngan-hang-tu-doanh-gom-manh-stb-va-mch-830-1525439.htm",
+      "t": "Theo dấu dòng tiền cá mập 18/12: Khối ngoại cơ cấu nhóm ngân hàng, tự doanh gom mạnh STB và MCH",
       "src": "Vietstock",
-      "d": "2026-12-18T17:26:26+07:00",
+      "d": "2026-12-18T19:03:00+07:00",
       "c": "stk",
-      "why": "Hơn 5.700 tỷ đồng cổ phiếu STB sang tay qua thỏa thuận trong 5 phiên, ngay trước kỳ chuẩn bị nhân sự HĐQT nhiệm kỳ mới.",
-      "detail": "Riêng phiên 18/12 có hơn 9 triệu cổ phiếu STB giao dịch thỏa thuận, giá trị hơn 588 tỷ đồng, tương đương 65.000 đồng/cp, thấp hơn khoảng 6% so với giá đóng cửa 69.200 đồng. Cả tuần 14 đến 18/12 có hơn 87,5 triệu cổ phiếu được thỏa thuận, và từ đầu tháng 12 là hơn 100 triệu cổ phiếu, khoảng 6.573 tỷ đồng. Bài viết không nêu bên mua, bên bán; bối cảnh là HĐQT Sacombank đang chuẩn bị nhân sự nhiệm kỳ 2027 đến 2031 với hạn đăng ký ứng cử, đề cử là 22/12. Cùng phiên, khối tự doanh gom mạnh STB và MCH theo Vietstock."
+      "why": "Tự doanh gom gần 1.000 tỷ đồng trong một phiên, tập trung vào STB và MCH, là tín hiệu dòng tiền tổ chức đáng theo dõi.",
+      "detail": "Phiên 18/12, khối ngoại quay lại mua ròng nhẹ khoảng 36 tỷ đồng sau hai phiên bán ròng, gom HPG (76 tỷ), BID (75 tỷ), ACB (73 tỷ), FPT (66 tỷ) và bán MBB (103 tỷ), TCB (72 tỷ), VIC (62 tỷ đồng). Tự doanh công ty chứng khoán đảo chiều mua ròng khoảng 946 tỷ đồng, trong đó STB khoảng 577 tỷ và MCH khoảng 480 tỷ đồng. Riêng STB còn ghi nhận hơn 5.700 tỷ đồng giao dịch thỏa thuận chỉ sau 5 phiên, phiên 18/12 có hơn 9 triệu cổ phiếu sang tay giá khoảng 65.000 đồng/cp, thấp hơn thị giá khoảng 6%. Các giao dịch lớn này cho thấy đang có sự cơ cấu sở hữu ở một số mã ngân hàng và tiêu dùng."
     },
     {
-      "u": "https://cafef.vn/quan-chuc-fed-phat-tin-hieu-tiep-tuc-tang-lai-suat-188261219000526314.chn",
-      "t": "Quan chức Fed phát tín hiệu tiếp tục tăng lãi suất",
+      "u": "https://cafef.vn/usd-tang-tam-tuan-lien-tiep-dong-yen-van-yeu-du-boj-nang-lai-suat-188261219133118479.chn",
+      "t": "USD tăng tám tuần liên tiếp, đồng yên vẫn yếu dù BoJ nâng lãi suất",
       "src": "CafeF",
-      "d": "2026-12-19T07:04:00+07:00",
+      "d": "2026-12-19T15:31:00+07:00",
       "c": "fin",
-      "why": "Fed có thể tiếp tục tăng lãi suất, gây sức ép lên tỷ giá USD/VND và dòng vốn ngoại vào thị trường mới nổi như Việt Nam.",
-      "detail": "Chủ tịch Fed New York John Williams nói với CNBC rằng lãi suất Mỹ có thể phải tăng thêm để cân bằng cung cầu khi nhu cầu mạnh vẫn gây sức ép lạm phát. Fed vừa nâng 0,25 điểm phần trăm lên vùng 4 đến 4,25%, lần tăng thứ hai trong năm 2026, và các quan chức phát tín hiệu ít nhất 2 lần tăng nữa trong năm 2027. Lạm phát Mỹ đã trên mục tiêu 2% gần 6 năm, bị đẩy lên bởi thuế quan, giá năng lượng sau xung đột với Iran và làn sóng đầu tư AI. Cùng lúc, BoJ cũng nâng lãi suất lên khoảng 1,5%, cho thấy mặt bằng lãi suất toàn cầu đang đi lên."
+      "why": "USD mạnh kéo dài và làn sóng tăng lãi suất toàn cầu tạo áp lực lên tỷ giá USD/VND và dòng vốn ngoại vào Việt Nam.",
+      "detail": "Chỉ số USD (DXY) ở khoảng 106,29 điểm ngày 18/12, có lúc chạm 106,65, cao nhất khoảng 21 tháng, và tăng tuần thứ tám liên tiếp. BoJ nâng lãi suất 0,25 điểm phần trăm lên 1,5%, cao nhất kể từ 1995, có hiệu lực từ 21/12, nhưng yên vẫn yếu quanh 161,7 yên/USD do chênh lệch lợi suất: trái phiếu Mỹ 10 năm khoảng 4,979% so với Nhật khoảng 2,69%. Fed đã tăng lãi suất ngày 9/12 và phát tín hiệu thêm ít nhất hai lần trong năm 2027, thị trường đặt khoảng 84% khả năng tăng tiếp vào tháng 1/2027; ECB cũng vừa tăng lãi suất. Môi trường lãi suất cao kéo dài là yếu tố cần tính đến với nhà đầu tư Việt Nam qua tỷ giá và dòng vốn ngoại."
+    },
+    {
+      "u": "https://cafef.vn/gia-dau-the-gioi-bien-dong-manh-truoc-lo-ngai-du-cung-188261219154019465.chn",
+      "t": "Giá dầu thế giới biến động mạnh trước lo ngại dư cung",
+      "src": "CafeF",
+      "d": "2026-12-19T16:04:00+07:00",
+      "c": "fin",
+      "why": "Giá dầu bật tăng mạnh vì rủi ro Trung Đông ảnh hưởng tới cổ phiếu dầu khí, giá xăng trong nước và lạm phát.",
+      "detail": "Sau khi lùi về mức thấp nhất 4 tháng, giá dầu tăng khoảng 5 đến 6% trong tuần: Brent khoảng 90,01 USD/thùng và WTI khoảng 81,25 USD/thùng ngày 18/12. Nguyên nhân là các sự cố hàng hải quanh eo biển Hormuz và cảng Basra của Iraq, cùng tồn kho dầu thô thương mại Mỹ giảm bất ngờ 2,1 triệu thùng. Tuy vậy, IEA dự báo dư cung khoảng 2,5 triệu thùng/ngày năm 2027, Nigeria và Iraq muốn tăng sản lượng, còn USD mạnh cũng đè giá. Trong nước, nhóm dầu khí như BSR là điểm tựa hiếm hoi của VN-Index tuần qua, trong khi doanh nghiệp phân phối xăng dầu lo khó xoay nguồn hàng nếu bỏ quyền mua bán lẫn nhau."
     },
     {
       "u": "https://cafef.vn/no-xau-cua-cac-cong-ty-tai-chinh-tang-149-trong-nua-dau-nam-2026-188261218224845775.chn",
@@ -67,77 +76,60 @@
       "src": "CafeF",
       "d": "2026-12-19T05:04:00+07:00",
       "c": "stk",
-      "why": "Nợ xấu của công ty tài chính tiêu dùng tăng nhanh hơn cho vay, là rủi ro cho các ngân hàng sở hữu những công ty này.",
-      "detail": "Theo FiinRatings tổng hợp từ 16 công ty tài chính, dư nợ xấu nửa đầu 2026 tăng 14,9%, nhanh hơn tốc độ tăng cho vay 9,6%, và tỷ lệ nợ xấu toàn ngành lên 9,0% từ 8,6% năm 2025. Nhóm thuộc ngân hàng trong nước như FE Credit, Mcredit, HD Saison, TNEX Finance có tỷ lệ nợ xấu cao nhất, khoảng 13,4%, và chiếm khoảng 92% phần nợ xấu tăng thêm. Nhóm 100% vốn ngoại thấp hơn nhiều, khoảng 4,9%. Bộ đệm thanh khoản của ngành có dấu hiệu thu hẹp, trong bối cảnh nhiều ngân hàng đang đua tăng vốn để mở rộng tín dụng và đáp ứng chuẩn an toàn."
+      "why": "Nợ xấu công ty tài chính tăng nhanh hơn cho vay là rủi ro với các ngân hàng sở hữu công ty tài chính tiêu dùng.",
+      "detail": "Dữ liệu FiinRatings từ 16 công ty tài chính cho thấy nửa đầu 2026 dư nợ xấu tăng 14,9%, vượt tốc độ tăng cho vay 9,6%, đưa tỷ lệ nợ xấu lên khoảng 9,0% từ 8,6% năm 2025. Dư nợ toàn ngành khoảng 315,8 nghìn tỷ đồng cuối quý 2/2026. Nhóm công ty tài chính thuộc ngân hàng trong nước có tỷ lệ nợ xấu cao nhất khoảng 13,4% và chiếm khoảng 92% phần nợ xấu tăng thêm, trong khi nhóm vốn ngoại chỉ khoảng 4,9%. Bộ đệm thanh khoản của ngành có dấu hiệu thu hẹp, đúng lúc nhiều ngân hàng đang đua tăng vốn để mở rộng tín dụng và đáp ứng chuẩn an toàn."
     },
     {
-      "u": "https://cafef.vn/co-phieu-mot-tap-doan-cong-nghe-tang-boc-50-sau-3-tuan-chuyen-gia-chi-ra-cau-chuyen-lon-phia-sau-188261218224352468.chn",
-      "t": "Cổ phiếu một tập đoàn công nghệ \"tăng bốc\" 50% sau 3 tuần, chuyên gia chỉ ra câu chuyện lớn phía sau",
-      "src": "CafeF",
-      "d": "2026-12-19T00:05:00+07:00",
-      "c": "stk",
-      "why": "Kỳ vọng sửa giá điện cho trung tâm dữ liệu đẩy cổ phiếu CMG tăng hơn 50% trong 3 tuần, nhưng lợi nhuận chưa theo kịp.",
-      "detail": "CMG của Tập đoàn Công nghệ CMC tăng từ 15.900 đồng ngày 26/11 lên 24.250 đồng ngày 15/12, có lúc chạm 25.150 đồng, rồi đóng cửa 18/12 ở 22.600 đồng. Động lực là dự thảo sửa Thông tư 60/2025 của Bộ Công Thương, cho phép trung tâm dữ liệu dùng giá điện sản xuất thay vì giá kinh doanh; giờ cao điểm hai biểu giá có thể chênh gần 1.600 đồng/kWh. Chuyên gia NSI lưu ý 9 tháng 2026 doanh thu CMC tăng khoảng 11% nhưng lợi nhuận cổ đông công ty mẹ gần như đi ngang, và văn bản sửa đổi mới là dự thảo. Người đọc nên phân biệt doanh nghiệp đã có dự án, hợp đồng với doanh nghiệp mới chỉ có câu chuyện."
-    },
-    {
-      "u": "https://cafef.vn/trung-quoc-an-do-dong-loat-thay-doi-hop-dong-mua-dau-cac-ong-lon-vung-vinh-mat-the-chu-dong-188261219082946482.chn",
-      "t": "Trung Quốc, Ấn Độ đồng loạt thay đổi hợp đồng mua dầu: Các ông lớn vùng Vịnh mất thế chủ động?",
-      "src": "CafeF",
-      "d": "2026-12-19T09:29:00+07:00",
-      "c": "fin",
-      "why": "Thay đổi cách châu Á mua dầu do gián đoạn ở Hormuz ảnh hưởng giá năng lượng, chi phí đầu vào và nhóm cổ phiếu dầu khí Việt Nam.",
-      "detail": "Chiến tranh Trung Đông và gián đoạn vận tải qua eo biển Hormuz khiến các nhà máy lọc dầu Trung Quốc và Ấn Độ không còn muốn bị ràng buộc vào hợp đồng dài hạn với các nhà cung cấp vùng Vịnh. Một bài khác của CafeF chỉ ra ba điểm nóng hàng hải cùng lúc là Hormuz, Biển Đỏ và Biển Đen, trong đó drone vừa tấn công ba tàu gần cảng Sulina của Romania. Rủi ro năng lượng cũng là một lý do khiến Fed và BoJ lo lạm phát. Trên sàn Việt Nam, nhóm dầu khí bứt phá phiên 18/12 với PVT, PVP tăng trần, BSR +5,52%, trong khi Vin Oil & Gas bác tin đồn mua cổ phần BSR."
+      "u": "https://genk.vn/deepseek-tung-mo-hinh-ai-moi-nhu-do-de-cua-ca-huawei-va-nvidia-biet-tu-lap-trinh-toi-uu-chip-165261219163235317.chn",
+      "t": "DeepSeek tung mô hình AI mới như 'đồ đệ' của cả Huawei và Nvidia, biết tự lập trình tối ưu chip",
+      "src": "GenK",
+      "d": "2026-12-19T17:32:00+07:00",
+      "c": "ai",
+      "why": "DeepSeek công khai huấn luyện mô hình bằng chip Huawei, thách thức vị thế của Nvidia và hiệu quả các lệnh kiểm soát chip của Mỹ.",
+      "detail": "DeepSeek phát hành mã nguồn mở DeepSeek-V4.1-Flash-1214 với 763 tỷ tham số, ngữ cảnh tới 1 triệu token, huấn luyện kết hợp chip Nvidia và Huawei Ascend 950DT. Đây là lần đầu một phòng thí nghiệm AI hàng đầu Trung Quốc công khai dùng chip Huawei cho mô hình phát hành rộng rãi, và hãng còn thử cho mô hình tự viết, tối ưu mã chạy trên chip Ascend. Tin này đến khi Nvidia đang chịu sức ép chính trị ở Washington, với mâu thuẫn giữa Bộ trưởng Thương mại Lutnick và Bộ trưởng Tài chính Bessent sau phiên điều trần về vụ việc liên quan hãng chip. Với nhà đầu tư, đây là dấu hiệu cạnh tranh chip AI và chuỗi cung ứng bán dẫn đang thay đổi."
     }
   ],
   "next": [
-    "Liệu VN-Index có dừng chuỗi 4 phiên giảm quanh 1.643 điểm và khối ngoại có bớt bán ròng sau tuần rút khoảng 1.476 tỷ đồng.",
-    "Danh sách ứng viên HĐQT Sacombank sau hạn đề cử 22/12 và diễn biến các giao dịch thỏa thuận lớn ở STB, LPB, SHB, MSB.",
-    "Tín hiệu tiếp theo từ Fed sau phát biểu của ông Williams và tác động của việc BoJ nâng lãi suất có hiệu lực từ 21/12 lên tỷ giá.",
-    "Diễn biến xung đột Iran, eo biển Hormuz và đợt ngừng bắn Giáng sinh Nga Ukraine, vốn tác động giá dầu và nhóm cổ phiếu dầu khí."
+    "Liệu VN-Index có cắt được chuỗi 4 phiên giảm quanh vùng 1.643 điểm và khối ngoại có ngừng bán ròng nhóm ngân hàng như HDB, TCB, VCB.",
+    "Diễn biến USD và lợi suất trái phiếu Mỹ sau khi BoJ nâng lãi suất có hiệu lực từ 21/12 và khả năng Fed tăng tiếp vào tháng 1/2027.",
+    "Giá dầu trước rủi ro hàng hải ở Hormuz và dự báo dư cung 2027, tác động tới nhóm dầu khí như BSR và giá xăng trong nước.",
+    "Hồ sơ Epstein, đe dọa rút quân khỏi Hàn Quốc và các bước tiếp theo trong xung đột Nga, Ukraine quanh cầu Crimea."
   ],
   "keywords": [
     {
-      "k": "Trump",
-      "n": 10
-    },
-    {
-      "k": "Anthropic",
-      "n": 6
-    },
-    {
-      "k": "Nvidia",
+      "k": "Trung Quốc",
       "n": 5
     },
     {
-      "k": "khối ngoại",
+      "k": "Ukraine",
       "n": 4
     },
     {
-      "k": "Claude",
+      "k": "Israel",
       "n": 4
     },
     {
-      "k": "OpenAI",
+      "k": "Trump",
+      "n": 4
+    },
+    {
+      "k": "Nvidia",
       "n": 3
     },
     {
-      "k": "ChatGPT",
+      "k": "Anthropic",
       "n": 3
     },
     {
-      "k": "Lutnick",
+      "k": "Crimea",
       "n": 3
     },
     {
-      "k": "Mangione",
+      "k": "Microsoft",
       "n": 3
     },
     {
-      "k": "VN-Index",
-      "n": 3
-    },
-    {
-      "k": "STB",
+      "k": "Vietnam Airlines",
       "n": 2
     },
     {
@@ -145,11 +137,19 @@
       "n": 2
     },
     {
-      "k": "Hormuz",
+      "k": "STB",
       "n": 2
     },
     {
-      "k": "post-quantum",
+      "k": "khối ngoại",
+      "n": 2
+    },
+    {
+      "k": "casino",
+      "n": 2
+    },
+    {
+      "k": "Gemini",
       "n": 2
     }
   ]
