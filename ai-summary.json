@@ -1,47 +1,56 @@
 {
-  "generated": "2026-12-20T06:45:00+07:00",
-  "based_on": "2026-12-20T06:32:58+07:00",
-  "headline": "VN-Index mất gần 17 điểm trong tuần về 1.643,33, Maybank cho rằng thị trường rẻ nhưng lãi suất cao kéo dài tới giữa 2027, trong khi Trung Đông và Ukraine tiếp tục nóng.",
+  "generated": "2026-12-20T11:45:00+07:00",
+  "based_on": "2026-12-20T10:44:51+07:00",
+  "headline": "VN-Index lùi về 1.643,33 điểm sau tuần mất gần 17 điểm, định giá rẻ nhưng lãi suất cao kéo dài, trong khi Trung Đông và Biển Đỏ tiếp tục căng thẳng.",
   "sections": [
     {
       "c": "pol",
-      "headline": "Israel siết Bờ Tây và Mỹ đẩy nhanh bán vũ khí, Houthi đánh nhà máy điện Ả Rập Xê Út, còn Nga bị Romania cáo buộc tấn công tàu hàng trong vùng biển NATO.",
-      "text": "Israel mở chiến dịch quân sự lớn ở Bờ Tây, đóng hơn 50 trạm kiểm soát, đồng thời không kích miền nam Lebanon làm 2 người chết khi lực lượng Liên Hợp Quốc chuẩn bị rút. Tại Mỹ, chính quyền ông Trump bị cáo buộc qua mặt Quốc hội để chuyển khoảng 7 tỷ USD vũ khí cho Israel, trong gói bán 7,8 tỷ USD cho bốn đồng minh. Ở Yemen, Houthi tuyên bố tấn công các nhà máy điện của Ả Rập Xê Út và kêu gọi sơ tán cảng sau khi liên quân không kích Sanaa. Về Nga và Ukraine, Romania cáo buộc Nga tấn công ba tàu hàng trong vùng biển của nước này, một đòn UAV của Nga hồi tháng 8 đã khiến Ukraine mất hàng nghìn quả bom và tên lửa, còn Kiev đã xác định nghi phạm vụ đánh bom xe giết một tướng cấp cao. Ở nơi khác, Pháp có biểu tình chống chính phủ lan rộng, lực lượng an ninh Bangladesh làm 5 người chết, và lãnh đạo Cuba cảnh báo về căng thẳng với Mỹ."
+      "headline": "Trung Đông vẫn là điểm nóng: Iran cảnh báo Mỹ, Houthi đe dọa cảng Ả-rập Xê-út, còn Israel bùng biểu tình chống chính phủ mới.",
+      "text": "Tehran cảnh báo Mỹ sẽ đối mặt rủi ro lớn hơn nếu giao tranh nối lại, và cho biết đã thu giữ gần 500 vũ khí buôn lậu trong một tháng mà Iran cáo buộc Mỹ trang bị cho phe đối lập. Ở Israel, hàng nghìn người ủng hộ cựu thủ tướng Netanyahu biểu tình chống tân lãnh đạo Gadi Eisenkot, làm 29 cảnh sát bị thương và hơn 20 người bị bắt, trong khi quân đội mở chiến dịch lớn ở Bờ Tây và đóng hơn 50 trạm kiểm soát. Houthi tuyên bố tấn công nhà máy điện Ả-rập Xê-út và kêu gọi sơ tán cảng. Ở châu Á, 7 người chết và hơn 60 người bị thương khi người ủng hộ bà Sheikh Hasina đụng độ lực lượng an ninh Bangladesh. Tại châu Mỹ, Chủ tịch Cuba Díaz-Canel cảnh báo 'địa ngục trần gian' nếu bị Mỹ tấn công, còn Washington đề xuất gói bán máy bay quân sự 6 tỷ USD cho Libya."
     },
     {
       "c": "ai",
-      "headline": "Anthropic chi 100 triệu USD cho khoa học và siết quy định nghiên cứu AI, Google ra mô hình mới rẻ hơn, còn Nvidia để khách hàng nợ tới 81 tỷ USD.",
-      "text": "Anthropic dành 100 triệu USD tài trợ các nhà khoa học kiểm chứng hàng trăm giả thuyết sinh học do Claude đề xuất, đồng thời mở rộng các biện pháp hạn chế dùng Claude cho nghiên cứu AI, khiến TechCrunch đặt câu hỏi đây là vì an toàn hay để cản đối thủ. Google đưa mô hình mới vào ứng dụng Gemini, được cho là thông minh ngang Claude Opus 5.5 và rẻ hơn nhưng tỷ lệ trả lời bịa tăng hơn gấp đôi, còn DeepSeek ra mô hình mã nguồn mở huấn luyện trên chip Huawei Ascend 950DT. Về phần cứng, khoản phải thu của Nvidia lên 81 tỷ USD khi Amazon được trả chậm 364 ngày do thiếu điện cho trung tâm dữ liệu, và Micron giảm giá vì nhu cầu tiêu dùng yếu. Tại Mỹ, một kiểm soát viên không lưu của FAA tố việc triển khai công cụ AI tên SMART quá vội khiến đồng nghiệp bối rối. Trong nước, Đà Lạt thí điểm AI điều tiết đèn giao thông, và cơ quan chức năng cảnh báo cuộc gọi nháy máy có thể dùng để thu giọng nói phục vụ giả giọng bằng AI."
+      "headline": "Anthropic chiếm tâm điểm với quỹ 100 triệu USD cho khoa học và tranh cãi về siết nghiên cứu AI, trong khi Google và DeepSeek tung mô hình mới.",
+      "text": "Anthropic dành 100 triệu USD tài trợ các nhà khoa học kiểm chứng hàng trăm giả thuyết sinh học do Claude đề xuất, đồng thời mở rộng các biện pháp bảo vệ của Claude với nghiên cứu AI, động thái bị TechCrunch đặt câu hỏi là vì an toàn hay để kìm đối thủ. Google đưa mô hình mới vào ứng dụng Gemini, được cho là thông minh ngang Claude Opus 5.5 và rẻ hơn nhưng tỷ lệ trả lời bịa tăng hơn gấp đôi. DeepSeek ra bản mã nguồn mở V4.1-Flash-1214, lần đầu một phòng thí nghiệm hàng đầu Trung Quốc công khai huấn luyện mô hình trên chip Huawei Ascend 950DT. Ở Mỹ, cơ quan hàng không FAA bị người tố giác phản ánh việc đưa công cụ AI SMART vào điều hành bay quá vội. Trong nước, Việt Nam có hàng chục nghìn nhà phát triển AI nhưng vẫn thiếu kỹ sư đủ sức huấn luyện mô hình ngôn ngữ lớn, còn Đà Lạt thí điểm AI điều tiết đèn giao thông."
     },
     {
       "c": "stk",
-      "headline": "VN-Index lùi gần 17 điểm trong tuần về 1.643,33 do nhóm Vingroup và ngân hàng, còn HNX-Index ngược dòng tăng gần 13 điểm.",
-      "text": "Phiên 18/12, VN-Index giảm 5,3 điểm (−0,32%) về 1.643,33 điểm, trong khi HNX-Index tăng 3,36 điểm (+1,42%) lên 239,75 điểm. Cả tuần VN-Index mất gần 17 điểm, chủ yếu do VIC (hơn 7 điểm), VPL và các ngân hàng VCB, TCB, MBB; HNX-Index tăng gần 13 điểm nhờ NVB, THD và BAB. Maybank ước P/E VN-Index khoảng 10,6 lần, thấp hơn trung bình 10 năm, nhưng lãi suất cao tới nửa đầu 2027 và lợi nhuận 2027 dự báo chỉ tăng khoảng 6% là lực cản, trong khi khối ngoại đã bán ròng khoảng 133.000 tỷ đồng trong 11 tháng. Tuần tới có 17 doanh nghiệp chốt cổ tức tiền mặt, cao nhất TMB 241%, cùng DHG 60%. Ở cổ phiếu riêng lẻ, DCL chấm dứt chuỗi 21 phiên giảm sàn, Pomina bị tòa án thụ lý đơn yêu cầu phá sản của một chủ nợ, và JBSV bị UBCKNN phạt 65 triệu đồng vì vi phạm quy định margin."
+      "headline": "VN-Index mất gần 17 điểm trong tuần về 1.643,33, phái sinh phát tín hiệu xấu, nhưng Maybank cho rằng định giá đang rẻ.",
+      "text": "Tuần 14 đến 18/12, VN-Index giảm gần 17 điểm về 1.643,33 điểm, riêng phiên 18/12 mất 5,3 điểm (−0,32%), chủ yếu do VIC (hơn 7 điểm), VPL, MCH, VCB và TCB; ngược lại HNX-Index tăng gần 13 điểm lên 239,75 điểm nhờ NVB, THD, BAB. VN30-Index giảm phiên thứ 3 liên tiếp với khối lượng vượt trung bình 20 phiên, khiến Vietstock nhận định triển vọng phái sinh ngắn hạn đang xấu đi. Maybank tính P/E VN-Index khoảng 10,6 lần, thấp hơn trung bình 10 năm, nhưng lãi suất dự báo còn cao nửa đầu 2027 và khối ngoại đã bán ròng khoảng 133.000 tỷ đồng trong 11 tháng. Tuần tới có 17 doanh nghiệp chốt cổ tức tiền mặt, cao nhất TMB 241,4%, cùng DHG 60%. Ở tin doanh nghiệp, Pomina (POM) bị chủ nợ yêu cầu mở thủ tục phá sản, DCL dứt chuỗi 21 phiên giảm sàn, còn JBSV bị phạt 65 triệu đồng vì cho vay margin sai quy định."
     },
     {
       "c": "fin",
-      "headline": "Doanh nghiệp Việt chuẩn bị cho quy định nhãn mới của Trung Quốc, hàng không tăng tốc mùa Tết, còn vàng trong nước giảm khi quỹ SPDR gom mạnh.",
-      "text": "Từ 16/3/2027, thực phẩm đóng gói nhập khẩu vào Trung Quốc phải theo quy định ghi nhãn mới về tên sản phẩm và chất gây dị ứng, khiến các mặt hàng như tôm tẩm bột, chả cá, cá tra tẩm ướp và nước mắm của Việt Nam có thể phải sửa bao bì. Ngành hàng không tăng công suất cuối năm: Vietjet dự kiến nhận 14 máy bay trong hai tuần gồm 8 Airbus và 6 Boeing, còn Vietnam Airlines thuê thêm 2 máy bay, bổ sung khoảng 90.000 ghế dịp Tết, trong khi sân bay Long Thành lùi khai thác tới tháng 10/2027. Giá vàng miếng và vàng nhẫn trong nước giảm 500.000 đến 1 triệu đồng mỗi lượng ngày 19/12, dù quỹ SPDR Gold Trust mua 14 tấn vàng trong một ngày, mạnh nhất từ tháng 9/2025. Nutifood nhận quyền sở hữu thương hiệu dinh dưỡng Mỹ Nourisha. Trên thế giới, Mỹ hạn chế một quốc gia sở hữu 41 tỷ thùng dầu tiếp cận phần lớn dự trữ ngoại hối, còn Iran rơi vào khủng hoảng thuốc vì lệnh trừng phạt."
+      "headline": "Nợ xấu tài chính tiêu dùng tăng 14,9%, giá vàng trong nước giảm trong khi quỹ SPDR gom 14 tấn, và xuất khẩu thủy tinh lập kỷ lục.",
+      "text": "Theo FiinRatings, nợ xấu của 16 công ty tài chính tăng 14,9% trong nửa đầu 2026, nhanh hơn tốc độ cho vay 9,6%, và tỷ lệ nợ xấu lên 9,0%. Giá vàng miếng và vàng nhẫn trong nước ngày 19/12 giảm 500.000 đến 1 triệu đồng mỗi lượng, trong khi quỹ SPDR Gold Trust mua vào 14 tấn trị giá gần 1,7 tỷ USD, mạnh nhất kể từ tháng 9/2025, dù giá thế giới giảm tuần thứ hai. Xuất khẩu thủy tinh đạt gần 1,5 tỷ USD sau 11 tháng, cao nhất từ trước đến nay. Sân bay Long Thành lùi khai thác tới tháng 10/2027 để hoàn thiện hạ tầng, còn Vietnam Airlines thuê thêm 2 máy bay bổ sung khoảng 90.000 ghế dịp Tết. Ở mảng tiền số, hơn 10 tỷ USD bị hack trong năm, riêng vụ Binance khoảng 6,4 tỷ USD."
     }
   ],
   "watch": [
-    {
-      "u": "http://vietstock.vn/2026/12/tuan-14-1812-co-phieu-tru-tac-dong-trai-chieu-len-vn-index-hnx-index-nguoc-dong-nho-ba-cai-ten-830-1525595.htm",
-      "t": "Tuần 14-18/12: Cổ phiếu trụ tác động trái chiều lên VN-Index, HNX-Index ngược dòng nhờ ba cái tên",
-      "src": "Vietstock",
-      "d": "2026-12-19T20:30:00+07:00",
-      "c": "stk",
-      "why": "VN-Index mất gần 17 điểm trong tuần, tâm lý ngắn hạn xấu đi, ảnh hưởng trực tiếp tới danh mục cổ phiếu trụ, nhất là nhóm Vingroup và ngân hàng.",
-      "detail": "Tuần 14-18/12, VN-Index giảm gần 17 điểm về 1.643,33 điểm, phiên 18/12 mất thêm 5,3 điểm (−0,32%) do áp lực bán phiên chiều. VIC lấy đi hơn 7 điểm và VPL gần 3,8 điểm, cùng các ngân hàng VCB, TCB, MBB, HDB và MCH của Masan; chiều ngược lại VHM, LPB, KLB, BID, GAS, BSR đỡ điểm. HNX-Index đi ngược, tăng gần 13 điểm lên 239,75 điểm nhờ NVB, THD và BAB. Báo cáo phái sinh của Vietstock cho biết VN30 giảm phiên thứ 3 liên tiếp với khối lượng vượt trung bình 20 phiên, cho thấy tâm lý khá bi quan."
-    },
     {
       "u": "https://cafef.vn/chung-khoan-viet-nam-dang-re-den-muc-nao-188261219224241234.chn",
       "t": "Chứng khoán Việt Nam đang \"rẻ\" đến mức nào?",
       "src": "CafeF",
       "d": "2026-12-20T00:06:00+07:00",
       "c": "stk",
-      "why": "Maybank cho rằng định giá rẻ nhưng lãi suất cao kéo dài tới giữa 2027, đây là yếu tố quyết định xu hướng thị trường năm tới.",
-      "detail": "Theo Maybank, P/E VN-Index khoảng 10,6 lần, thấp hơn trung bình 10 năm khoảng 1,5 độ lệch chuẩn, và khoảng 88% doanh nghiệp trên HoSE đang giao dịch dưới định giá trung bình dài hạn. Lãi suất trong nước đã gần đỉnh năm 2022 và được dự báo giữ cao trong nửa đầu 2027 rồi hạ dần về cuối năm. Lợi nhuận toàn thị trường tăng 49% sau 9 tháng 2026, dự báo cả năm tăng 37% nhưng năm 2027 chỉ còn khoảng 6%. Khối ngoại bán ròng khoảng 133.000 tỷ đồng trong 11 tháng, thanh khoản tháng 10-11 chỉ khoảng 15.000 tỷ đồng mỗi phiên. Maybank cho rằng cần lãi suất giảm, thanh khoản cải thiện và khối ngoại quay lại thì thị trường mới được định giá lại."
+      "why": "Định giá thấp nhưng lãi suất cao kéo dài tới giữa 2027 là hai lực kéo ngược chiều quyết định nhịp thị trường Việt Nam đầu năm tới.",
+      "detail": "Theo Maybank, P/E của VN-Index chỉ khoảng 10,6 lần, thấp hơn trung bình 10 năm khoảng 1,5 độ lệch chuẩn, và khoảng 88% doanh nghiệp trên HoSE đang giao dịch dưới P/E trung bình dài hạn của chính mình. Lợi nhuận toàn thị trường tăng 49% trong 9 tháng 2026, dự báo cả năm tăng 37% nhưng năm 2027 chỉ còn khoảng 6%. Khối ngoại đã bán ròng khoảng 133.000 tỷ đồng trong 11 tháng, trong khi Maybank ước các kỳ rà soát FTSE năm 2027 có thể mang về khoảng 1,7 tỷ USD vốn thụ động. Lãi suất được dự báo giữ ở mức cao nửa đầu 2027, nên ngân hàng, bất động sản nhà ở và chứng khoán là các nhóm nhạy cảm nhất."
+    },
+    {
+      "u": "http://vietstock.vn/2026/12/tuan-14-1812-co-phieu-tru-tac-dong-trai-chieu-len-vn-index-hnx-index-nguoc-dong-nho-ba-cai-ten-830-1525595.htm",
+      "t": "Tuần 14-18/12: Cổ phiếu trụ tác động trái chiều lên VN-Index, HNX-Index ngược dòng nhờ ba cái tên",
+      "src": "Vietstock",
+      "d": "2026-12-19T20:30:00+07:00",
+      "c": "stk",
+      "why": "Cho thấy VN-Index giảm chủ yếu vì vài cổ phiếu trụ nhóm Vingroup và ngân hàng, còn HNX-Index lại đi ngược chiều.",
+      "detail": "Tuần 14 đến 18/12, VN-Index lùi gần 17 điểm về 1.643,33 điểm. VIC lấy đi hơn 7 điểm, VPL gần 3,8 điểm, MCH gần 2,3 điểm, VCB hơn 2,2 điểm và TCB hơn 1,7 điểm; chiều ngược lại VHM đóng góp gần 1,2 điểm, LPB hơn 0,8 điểm. HNX-Index tăng gần 13 điểm lên 239,75 điểm nhờ NVB, THD và BAB. Phiên 18/12 riêng VN-Index giảm 5,3 điểm (−0,32%) do áp lực bán tăng ở phiên chiều, cho thấy tâm lý vẫn thận trọng trước tuần cuối năm."
+    },
+    {
+      "u": "http://vietstock.vn/2026/12/chung-khoan-phai-sinh-tuan-21-25122026-trien-vong-ngan-han-dang-xau-di-1636-1525344.htm",
+      "t": "Chứng khoán phái sinh tuần 21-25/12/2026: Triển vọng ngắn hạn đang xấu đi",
+      "src": "Vietstock",
+      "d": "2026-12-19T20:00:00+07:00",
+      "c": "stk",
+      "why": "Tín hiệu phái sinh xấu đi là cảnh báo ngắn hạn cho người đang nắm cổ phiếu nhóm VN30 bước vào tuần 21 đến 25/12.",
+      "detail": "Các hợp đồng tương lai VN30 và VN100 hầu hết giảm trong phiên 18/12. VN30-Index giảm phiên thứ 3 liên tiếp, kèm khối lượng tăng và vượt trung bình 20 phiên, điều Vietstock đánh giá là tâm lý khá bi quan. Diễn biến này khớp với việc VN-Index mất gần 17 điểm trong tuần, chủ yếu vì các mã vốn hoá lớn như VIC, VCB, TCB. Vietstock cũng có bài phân tích kỹ thuật riêng cho tuần 21 đến 25/12, đáng đọc thêm trước phiên đầu tuần."
     },
     {
       "u": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-21-25-12-co-tuc-tien-mat-cao-nhat-hon-241-188261219222749461.chn",
@@ -49,26 +58,17 @@
       "src": "CafeF",
       "d": "2026-12-20T00:01:00+07:00",
       "c": "stk",
-      "why": "17 doanh nghiệp chốt quyền cổ tức tiền mặt tuần tới, nhà đầu tư cần lưu ý ngày không hưởng quyền để tính dòng tiền.",
-      "detail": "Tuần 21-25/12 có 17 doanh nghiệp chốt quyền trả cổ tức tiền mặt, tỷ lệ từ 3,5% tới hơn 241%. Cao nhất là TMB (Than Miền Bắc) với 241,4188%, tức 24.141,88 đồng mỗi cổ phiếu, ngày không hưởng quyền 22/12. DHG tạm ứng 60% (6.000 đồng/cp) và DHC trả 10% tiền mặt kèm 10% cổ phiếu thưởng, cùng ngày không hưởng quyền 24/12. Ngoài ra Becamex Group chốt quyền ngày 31/12 để phát hành gần 145 triệu cổ phiếu trả cổ tức."
+      "why": "Tuần cuối năm có 17 doanh nghiệp chốt cổ tức tiền mặt, liên quan trực tiếp tới cổ đông đang nắm các mã này.",
+      "detail": "Cao nhất là Than Miền Bắc Vinacomin (TMB) với tỷ lệ 241,4188%, tức 24.141,88 đồng mỗi cổ phiếu, ngày không hưởng quyền 22/12; công ty chi hơn 362 tỷ đồng và cùng lúc chốt cổ phiếu thưởng tỷ lệ 183%. Dược Hậu Giang (DHG) chốt ngày 24/12 tạm ứng 60% (6.000 đồng mỗi cổ phiếu), tổng chi khoảng 784,5 tỷ đồng. Đông Hải Bến Tre (DHC) trả 10% tiền mặt và 10% cổ phiếu thưởng, còn Vinatex (VGT) tạm ứng 5%, tổng chi 250 tỷ đồng. Thấp nhất trong tuần là 3,5%. Ngoài ra Becamex chốt ngày 31/12 để phát hành gần 145 triệu cổ phiếu trả cổ tức."
     },
     {
-      "u": "https://cafef.vn/nghich-ly-81-ty-usd-phai-thu-cua-nvidia-khi-big-tech-phai-mua-chip-ai-tra-gop-1-nam-vithieu-dien-188261219221016531.chn",
-      "t": "Nghịch lý 81 tỷ USD phải thu của Nvidia: Khi Big Tech phải mua chip AI 'trả góp' 1 năm vì...thiếu điện",
+      "u": "https://cafef.vn/doi-thu-mot-thoi-cua-hoa-phat-cong-bo-thong-tin-quan-trong-lien-quan-den-thu-tuc-pha-san-188261219224113126.chn",
+      "t": "Đối thủ một thời của Hòa Phát công bố thông tin quan trọng liên quan đến thủ tục phá sản",
       "src": "CafeF",
-      "d": "2026-12-19T22:10:00+07:00",
+      "d": "2026-12-20T00:03:00+07:00",
       "c": "stk",
-      "why": "Khoản phải thu phình to của Nvidia cho thấy rủi ro trong chu kỳ đầu tư chip AI, liên quan tới nhóm cổ phiếu trung tâm dữ liệu và điện ở cả Việt Nam.",
-      "detail": "Khoản phải thu ròng của Nvidia lên 81,033 tỷ USD tính đến 25/10/2026, gấp đôi mức 38,466 tỷ USD hồi cuối tháng 1, và số ngày thu tiền tăng từ 51 lên 64 ngày. Theo Financial Times, Nvidia cho Amazon trả chậm tới 364 ngày và Meta 90 ngày, vì nhiều GPU đã giao nhưng chưa chạy được do lưới điện địa phương thiếu công suất. Cùng ngày, Micron giảm giá do thị trường tiêu dùng yếu và quy định trung tâm dữ liệu sắp tới, còn Nvidia cũng vướng tranh cãi giữa hai bộ trưởng Mỹ mà ông Trump phải hòa giải. Ở Việt Nam, một cổ phiếu công nghệ tăng 50% sau 3 tuần nhờ kỳ vọng cơ chế giá điện cho trung tâm dữ liệu, cho thấy câu chuyện AI và điện đang lan sang thị trường trong nước."
-    },
-    {
-      "u": "https://vnexpress.net/trung-quoc-doi-quy-dinh-ghi-nhan-hang-viet-co-the-phai-sua-bao-bi-5157858.html",
-      "t": "Trung Quốc đổi quy định ghi nhãn, hàng Việt có thể phải sửa bao bì",
-      "src": "VnExpress",
-      "d": "2026-12-19T17:48:20+07:00",
-      "c": "fin",
-      "why": "Doanh nghiệp xuất khẩu thực phẩm Việt sang Trung Quốc, đặc biệt thủy sản, phải sửa nhãn trước 16/3/2027.",
-      "detail": "Từ 16/3/2027, tiêu chuẩn ghi nhãn GB 7718 mới của Trung Quốc thay bản năm 2011, áp dụng cho thực phẩm đóng gói sẵn nhập khẩu. Nhãn phải công bố rõ 8 nhóm chất gây dị ứng, tên sản phẩm phải đúng thành phần thực tế, ngày tháng ghi theo thứ tự năm, tháng, ngày và không được dán đè. Nhãn tiếng Trung phải có thông tin nhà nhập khẩu, mã đăng ký và xuất xứ, cỡ chữ tối thiểu 1,8 mm. Theo VASEP, các mặt hàng cần rà soát gồm tôm tẩm bột, chả cá, thanh cua, cá tra tẩm ướp, đồ hộp và nước mắm, nên doanh nghiệp thủy sản và thực phẩm có thể phát sinh chi phí điều chỉnh bao bì."
+      "why": "Đơn yêu cầu phá sản là rủi ro lớn với cổ đông POM dù Pomina nói nhà máy đã chạy lại và có hỗ trợ vốn.",
+      "detail": "Tòa án nhân dân Khu vực 1 TP.HCM đã thụ lý đơn yêu cầu mở thủ tục phá sản Thép Pomina (POM) do CTCP Thép Nam Sơn, một chủ nợ không có bảo đảm, nộp; bài không nêu số tiền nợ. Pomina khẳng định các nhà máy đã hoạt động lại, dòng tiền phục hồi và vẫn trả nợ đến hạn hằng tháng. Doanh thu 9 tháng 2026 khoảng 3.665 tỷ đồng, tăng 116,4%, nhưng vẫn lỗ khoảng 474 tỷ đồng; lỗ lũy kế khoảng 3.957 tỷ đồng và vốn chủ sở hữu âm khoảng 1.097 tỷ đồng. Từ tháng 10, Pomina có khung hợp tác với Vinhomes (VHM), hạn mức hỗ trợ vốn lưu động tối đa 1.352 tỷ đồng."
     },
     {
       "u": "https://cafef.vn/no-xau-cua-cac-cong-ty-tai-chinh-tang-149-trong-nua-dau-nam-2026-188261218224845775.chn",
@@ -76,76 +76,80 @@
       "src": "CafeF",
       "d": "2026-12-19T05:04:00+07:00",
       "c": "stk",
-      "why": "Nợ xấu công ty tài chính tăng nhanh hơn cho vay là tín hiệu rủi ro tín dụng tiêu dùng đáng theo dõi trong bối cảnh lãi suất cao.",
-      "detail": "Dữ liệu FiinRatings tổng hợp từ 16 công ty tài chính cho thấy dư nợ xấu tăng 14,9% trong nửa đầu năm 2026, vượt tốc độ tăng trưởng cho vay 9,6%. Bộ đệm thanh khoản của ngành cũng có dấu hiệu thu hẹp. Tin này đi cùng nhận định của Maybank rằng lãi suất sẽ giữ ở mức cao trong nửa đầu 2027, điều có thể tiếp tục gây áp lực lên khả năng trả nợ của người vay tiêu dùng. Nhóm ngân hàng sở hữu công ty tài chính cũng là một trong những lực kéo VN-Index giảm trong tuần qua."
+      "why": "Nợ xấu tài chính tiêu dùng tăng nhanh hơn cho vay là tín hiệu về sức khoẻ người vay và rủi ro cho ngân hàng mẹ sở hữu các công ty này.",
+      "detail": "Theo FiinRatings tổng hợp 16 công ty tài chính, dư nợ xấu nửa đầu 2026 tăng 14,9%, vượt tốc độ tăng cho vay 9,6%; tỷ lệ nợ xấu lên 9,0% từ 8,6% năm 2025. Dư nợ cho vay toàn ngành đạt 315,8 nghìn tỷ đồng cuối quý II. Nhóm do ngân hàng trong nước chi phối có tỷ lệ nợ xấu cao nhất, 13,4%, và chiếm khoảng 92% mức tăng nợ xấu; nhóm vốn ngoại chỉ 4,9%. Bộ đệm thanh khoản ngành có dấu hiệu thu hẹp, trong bối cảnh Maybank dự báo lãi suất còn cao tới giữa 2027."
     },
     {
-      "u": "https://cafef.vn/chinh-quyen-tong-thong-trump-qua-mat-quoc-hoi-xuc-tien-thuong-vu-ban-hang-ty-do-la-vu-khi-cho-israel-188261219222053344.chn",
-      "t": "Chính quyền Tổng thống Trump qua mặt Quốc hội, xúc tiến thương vụ bán hàng tỷ đô la vũ khí cho Israel",
+      "u": "https://cafef.vn/cac-cang-cua-a-rap-xe-ut-doc-bien-do-bi-de-doa-188261220091143889.chn",
+      "t": "Các cảng của Ả-rập Xê-út dọc Biển Đỏ bị đe dọa",
       "src": "CafeF",
-      "d": "2026-12-19T22:20:00+07:00",
+      "d": "2026-12-20T10:11:00+07:00",
       "c": "fin",
-      "why": "Căng thẳng Trung Đông leo thang cùng thương vụ vũ khí lớn có thể tác động tới giá dầu và tâm lý rủi ro toàn cầu.",
-      "detail": "Theo New York Times, chính quyền ông Trump thúc đẩy chuyển giao khoảng 7 tỷ USD vũ khí tấn công cho Israel bất chấp phản đối trong Quốc hội; BBC cho biết Bộ Ngoại giao Mỹ sẽ bán tổng cộng 7,8 tỷ USD vũ khí cho bốn đồng minh và một lãnh đạo Dân chủ tỏ ra phẫn nộ. Cùng lúc Israel mở chiến dịch quân sự lớn ở Bờ Tây, đóng hơn 50 trạm kiểm soát, và tấn công miền nam Lebanon khi lực lượng gìn giữ hòa bình Liên Hợp Quốc chuẩn bị rút. Ở Yemen, Houthi tuyên bố tấn công các nhà máy điện của Ả Rập Xê Út sau khi liên quân do Riyadh dẫn đầu không kích Sanaa. Các diễn biến này làm tăng rủi ro cho khu vực sản xuất dầu lớn của thế giới."
+      "why": "Biển Đỏ là tuyến hàng hải và dầu mỏ quan trọng, căng thẳng leo thang có thể đẩy giá cước và giá năng lượng, ảnh hưởng doanh nghiệp xuất nhập khẩu Việt Nam.",
+      "detail": "Lực lượng Houthi đe dọa tấn công các cảng của Ả-rập Xê-út dọc Biển Đỏ, sau khi liên quân do Ả-rập Xê-út dẫn đầu mở chiến dịch nhằm vào cảng Ras Isa của Yemen. Trước đó Houthi tuyên bố đã đánh các nhà máy điện của Ả-rập Xê-út và kêu gọi sơ tán cảng, sau các đợt không kích chết người vào thủ đô Sanaa. Cùng lúc, Iran cảnh báo Mỹ về rủi ro 'lớn hơn' nếu giao tranh nối lại, còn Nga và Iran bàn cách ứng phó lệnh phong tỏa hàng hải của Mỹ. Chuỗi diễn biến này khiến rủi ro địa chính trị ở Trung Đông vẫn là biến số với giá dầu và chi phí vận tải."
     }
   ],
   "next": [
-    "VN-Index có giữ được vùng 1.640 điểm sau 4 phiên giảm hay không, cùng diễn biến khối ngoại và nhóm Vingroup, ngân hàng tuần 21-25/12.",
-    "Các ngày không hưởng quyền cổ tức tuần tới: TMB ngày 22/12, DHG và DHC ngày 24/12, Becamex chốt quyền ngày 31/12.",
-    "Diễn biến Trung Đông (Bờ Tây, Lebanon, Houthi và Ả Rập Xê Út) và tác động lên giá dầu.",
-    "Tín hiệu về lãi suất trong nước, yếu tố Maybank coi là then chốt để thị trường được định giá lại trong năm 2027."
+    "Phiên đầu tuần 21/12: VN-Index có giữ được vùng 1.640 điểm khi VN30 đã giảm 3 phiên liên tiếp và phái sinh phát tín hiệu xấu.",
+    "Lịch chốt cổ tức tuần 21 đến 25/12, nhất là TMB (22/12) và DHG (24/12), cùng diễn biến vụ thụ lý đơn phá sản Thép Pomina.",
+    "Căng thẳng Houthi và Ả-rập Xê-út quanh Biển Đỏ, cùng cảnh báo của Iran với Mỹ, có thể tác động giá dầu và cước vận tải.",
+    "Diễn biến giá vàng trong nước sau khi quỹ SPDR Gold Trust bất ngờ mua 14 tấn."
   ],
   "keywords": [
     {
-      "k": "Israel",
+      "k": "Iran",
       "n": 7
     },
     {
       "k": "Trung Quốc",
-      "n": 7
+      "n": 6
+    },
+    {
+      "k": "Israel",
+      "n": 5
     },
     {
       "k": "Anthropic",
       "n": 4
     },
     {
-      "k": "Nvidia",
-      "n": 4
-    },
-    {
-      "k": "Ukraine",
-      "n": 4
-    },
-    {
       "k": "Trump",
-      "n": 3
+      "n": 4
     },
     {
       "k": "Claude",
       "n": 3
     },
     {
-      "k": "cổ tức",
-      "n": 2
-    },
-    {
-      "k": "Vietjet",
-      "n": 2
-    },
-    {
-      "k": "GTA",
-      "n": 2
-    },
-    {
-      "k": "chốt quyền",
-      "n": 2
-    },
-    {
       "k": "Houthi",
       "n": 2
     },
     {
-      "k": "tàu ngầm hạt nhân",
+      "k": "Netanyahu",
+      "n": 2
+    },
+    {
+      "k": "Nvidia",
+      "n": 2
+    },
+    {
+      "k": "cổ tức",
+      "n": 2
+    },
+    {
+      "k": "Epstein",
+      "n": 2
+    },
+    {
+      "k": "Bangladesh",
+      "n": 2
+    },
+    {
+      "k": "Cuba",
+      "n": 2
+    },
+    {
+      "k": "FAA",
       "n": 2
     }
   ]
