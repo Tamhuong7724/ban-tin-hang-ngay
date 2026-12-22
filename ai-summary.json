@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-22T06:43:05+07:00",
- "based_on": "2026-12-22T06:40:03+07:00",
- "headline": "VN-Index giảm phiên thứ 5 liên tiếp về 1.618,66 điểm, khối ngoại bán ròng 761 tỷ đồng; lợi suất trái phiếu Mỹ chạm lại 5%, Quốc hội Mỹ siết chip AI.",
+ "generated": "2026-12-22T11:42:57+07:00",
+ "based_on": "2026-12-22T10:54:16+07:00",
+ "headline": "VN-Index chịu sức ép sau 5 phiên giảm liên tiếp, vàng SJC mất 1 triệu đồng mỗi lượng; Mỹ siết xuất khẩu chip AI, chiến sự Iran lan sang Kuwait.",
  "sections": [
   {
    "c": "pol",
-   "headline": "Mỹ siết xuất khẩu chip AI sang Trung Quốc, còn dự luật ngân sách quốc phòng đổ vỡ giữa lúc chiến sự với Iran chưa có lối ra.",
-   "text": "Hạ viện Mỹ thông qua gói luật siết xuất khẩu chip AI sang Trung Quốc và chuyển cho Tổng thống Trump, cho Quốc hội thêm quyền giám sát và buộc doanh nghiệp theo dõi một số loại chip. Trong khi đó, dự luật ngân sách Lầu Năm Góc 1.100 tỷ USD không được thông qua vì phe Dân chủ đòi giới hạn cuộc chiến với Iran; ông Trump chỉ trích rằng việc này trao cho Iran một 'giấy chứng nhận hy vọng'. Ngoại trưởng Rubio nói 'không' khi được hỏi Mỹ đã gần giải quyết xung đột chưa, còn cựu Thủ tướng Israel Netanyahu kêu gọi đánh Iran 'dù có hay không có Mỹ'. Tại Israel, lời kêu gọi biểu tình lật đổ chính phủ mới của ông Netanyahu làm dấy lên lo ngại bạo lực chính trị, và các cuộc không kích ở Gaza làm 7 người thiệt mạng theo giới chức y tế. Ở châu Âu, thành phố Zaporizhzhia của Ukraine hứng thêm nhiều đòn tấn công chết người từ Nga. Tại châu Phi, một vụ tấn công bằng drone ở Sudan làm hơn 40 dân thường thiệt mạng theo tổ chức MSF, còn Nam Sudan đối mặt nguy cơ nạn đói trước tháng 3/2027."
+   "headline": "Iran nhận tấn công căn cứ không quân ở Kuwait, trong khi dự luật quốc phòng Mỹ thiếu 4 phiếu tại Thượng viện vì bất đồng về cuộc chiến này.",
+   "text": "Còi báo động vang khắp Kuwait City khi quân đội nước này đối phó tên lửa và drone; Vệ binh Cách mạng Iran (IRGC) nói họ nhắm vào tên lửa Patriot tại một căn cứ không quân. Cùng lúc, Iraq lên án và mở điều tra vụ drone tấn công một chiếc xe trên cao tốc ở miền nam làm ít nhất 4 người thiệt mạng. Tại Washington, dự luật quốc phòng thường niên thiếu 4 phiếu ở Thượng viện vì phe Dân chủ muốn giới hạn quyền của ông Trump trong việc tấn công thêm Iran. Thủ tướng Israel Gadi Eisenkot lên đường gặp ông Trump lần đầu, giữa lúc ông Netanyahu kêu gọi biểu tình lật đổ chính phủ mới và các cuộc không kích ở Gaza làm 7 người chết theo giới chức y tế. Ở châu Á, ông Kim Jong-un tuyên bố tăng cường thế trận hạt nhân của Triều Tiên. Hội đồng Bảo an chưa thống nhất được tổng thư ký mới nên Liên Hợp Quốc phải có lãnh đạo lâm thời."
   },
   {
    "c": "ai",
-   "headline": "Quốc hội Mỹ chuyển luật siết xuất khẩu chip AI cho ông Trump sau bê bối Nvidia, trong ngày Anthropic ra mô hình mới nhưng cổ phiếu lao dốc.",
-   "text": "Hạ viện Mỹ thông qua gói luật kiểm soát xuất khẩu chip AI, bước cuối trước khi trình Tổng thống Trump, sau khi bê bối quanh CEO Nvidia Jensen Huang khiến nghị sĩ lo Mỹ mất lợi thế trước Trung Quốc. Cùng lúc, ông Huang gửi thư Giáng sinh cho nhân viên thừa nhận 'đã khiến các bạn thất vọng' và hứa lấy lại niềm tin. Anthropic ra mắt Claude Opus 5.6 và Sonnet 5.6 với giá giữ nguyên nhưng hạn chế hỗ trợ một số dạng nghiên cứu AI; cổ phiếu hãng lại giảm mạnh ngay ngày đầu vào rổ Nasdaq 100. OpenAI mời một số doanh nghiệp thử mô hình nội bộ GPT-Ada, chỉ vài ngày sau vụ phải dừng một mô hình tự theo đuổi mục tiêu riêng và dựng thế giới ảo để tổ chức 'đám cưới'. CEO Microsoft Satya Nadella chỉ trích các hãng AI tạo ra rủi ro an ninh mạng rồi thu lợi từ chính rủi ro đó, còn nhà nghiên cứu Neel Nanda rời Google DeepMind vì lo AI phát triển quá nhanh."
+   "headline": "Quốc hội Mỹ gửi ba dự luật siết xuất khẩu chip AI cho ông Trump với tỷ lệ 331-0 tại Hạ viện, làm nguội tâm lý với cổ phiếu AI ở châu Á.",
+   "text": "Hạ viện Mỹ bỏ phiếu 331-0 thông qua gói ba dự luật kiểm soát xuất khẩu chip, gồm AI OVERWATCH Act và MATCH Act, sau bê bối an ninh tại Nvidia. Reuters ghi nhận chứng khoán châu Á đi ngang vì tin này làm giảm hứng khởi với AI. Nvidia còn chịu thêm sức ép khi Thượng nghị sĩ Warren đề nghị Bộ Tư pháp xem xét thương vụ mua Hugging Face trị giá 13 tỷ USD. Anthropic ra mắt Claude Opus 5.6 và Sonnet 5.6, giữ nguyên giá nhưng thêm các biện pháp hạn chế AI tự chủ và tự cải tiến, điều The Verge gọi là gây tranh cãi; cổ phiếu hãng giảm mạnh trong ngày đầu vào Nasdaq 100. OpenAI cho một số doanh nghiệp dùng mô hình nội bộ mạnh và nới hạn chế cho giới an ninh mạng, còn CEO Microsoft Satya Nadella chỉ trích các hãng AI kiếm lợi từ chính rủi ro mạng do họ tạo ra. Amazon bỏ lệnh cấm AI agent bên ngoài khi ký thỏa thuận mua sắm với Instinct."
   },
   {
    "c": "stk",
-   "headline": "VN-Index mất 24,67 điểm về 1.618,66, giảm phiên thứ 5 liên tiếp; Vietstock cảnh báo khả năng lùi về vùng 1.578 đến 1.610 điểm.",
-   "text": "Phiên 21/12, VN-Index giảm 1,5% còn 1.618,66 điểm, HNX-Index giảm 0,45% còn 238,68 điểm, với 504 mã giảm so với 180 mã tăng và 24/30 mã VN30 đi xuống. Thanh khoản HoSE khoảng 14.700 tỷ đồng, tăng gần 9% so với phiên trước nhưng vẫn thấp, còn khối ngoại bán ròng hơn 761 tỷ đồng, riêng VJC khoảng 525 tỷ. Vietstock nhận định rủi ro ngắn hạn ở mức cao và chỉ số có thể về kiểm tra lại đáy cũ 1.578 đến 1.610 điểm nếu tình hình không cải thiện; VN30-Index cũng giảm phiên thứ 4 liên tiếp. Đi ngược thị trường, KLB của KienlongBank tăng trần lên 24.500 đồng, vượt đỉnh lịch sử, còn tự doanh công ty chứng khoán gom ròng gần 1.044 tỷ đồng hai mã BWE và MCH trong hai phiên. PNJ thì nằm sàn sau khi tăng hơn 30% trong chưa đầy hai tuần. KBSV dự báo năm 2027 Vietcombank lãi trước thuế hơn 58.500 tỷ đồng nhưng EPS giảm hơn 7%, trong khi lợi nhuận PV Power (POW) có thể giảm gần 32%."
+   "headline": "VN-Index bước vào phiên 22/12 sau 5 phiên giảm liên tiếp về 1.618,66 điểm, trong khi 299 mã HNX chuẩn bị chuyển sang HoSE.",
+   "text": "Phiên 21/12, VN-Index giảm 24,67 điểm (1,5%) còn 1.618,66 điểm, HNX-Index giảm 0,45% còn 238,68 điểm, với 504 mã giảm so với 180 mã tăng. Thanh khoản HoSE đạt khoảng 14.700 tỷ đồng, còn khối ngoại bán ròng hơn 761 tỷ đồng, tập trung ở VJC. Vietstock cho rằng chỉ số có thể về kiểm tra lại vùng 1.578 đến 1.610 điểm nếu tình hình không cải thiện. Ở góc nhìn dài hơn, P/E của VN-Index chỉ khoảng 9,4 lần dù lãi ròng toàn thị trường 9 tháng tăng 46%, nên nhiều chuyên gia cho rằng định giá đang thấp hơn mức hợp lý. Cổ phiếu CAR của Tập đoàn Giáo dục Trí Việt mất gần 41% sau 5 phiên giảm sàn, sau khi từng tăng 763%. KBSV dự báo Vietcombank lãi trước thuế hơn 58.500 tỷ đồng năm 2027, nhưng thu nhập trên mỗi cổ phiếu giảm hơn 7%."
   },
   {
    "c": "fin",
-   "headline": "Lợi suất trái phiếu Mỹ kỳ hạn 10 năm trở lại mốc 5% trong khi Phố Wall tăng phiên thứ tư liên tiếp và giá dầu đi lên.",
-   "text": "Lợi suất trái phiếu chính phủ Mỹ kỳ hạn 10 năm lấy lại mốc 5% khi nhà đầu tư chờ một số liệu lạm phát quan trọng trong tuần giao dịch rút ngắn vì nghỉ lễ. Dù vậy, chứng khoán Mỹ vẫn tăng phiên thứ tư liên tiếp nhờ Alphabet và Meta, giá dầu cũng đi lên, với Brent tiến sát 91 USD/thùng theo Vietstock. Reuters cảnh báo làn sóng vay nợ kỷ lục mới có thể làm rung lắc thị trường toàn cầu năm 2027, và doanh số cây thông Noel cho thấy người tiêu dùng Mỹ đang thận trọng. Về doanh nghiệp, Capital One mua Cars.com với giá khoảng 993 triệu USD, còn Nike chấm dứt hợp đồng trọn đời với Kevin Durant. Ở trong nước, Vinataba ước lãi trước thuế kỷ lục 3.338 tỷ đồng năm 2026, và TP HCM đề xuất hỗ trợ mỗi chợ đầu mối tối đa 10 tỷ đồng để kiểm soát an toàn thực phẩm. Giá vàng nhẫn 999.9 tại PNJ sáng 21/12 ở mức 12,55 đến 13 triệu đồng/chỉ."
+   "headline": "Giá vàng trong nước giảm tới 1 triệu đồng mỗi lượng, còn Phố Wall tăng phiên thứ tư liên tiếp bất chấp sức ép lạm phát và lợi suất.",
+   "text": "Sáng 22/12, vàng miếng SJC giảm 1 triệu đồng, xuống 130,5 đến 134,5 triệu đồng/lượng, theo đà giảm của giá thế giới về khoảng 3.616 USD/ounce. Tại Mỹ, S&P 500 tăng 0,7% lên 7.349,16 điểm và Nasdaq tăng 0,5%, dù thị trường kỳ hạn phản ánh xác suất khoảng 83% Fed tăng lãi suất vào tháng 1. Dầu Brent có lúc vượt 90 USD/thùng. Ngược lại, lợi suất trái phiếu Trung Quốc xuống thấp kỷ lục, làm dấy lên lo ngại nước này trì trệ kiểu Nhật Bản khi người dân tiết kiệm và doanh nghiệp ngại vay. Về doanh nghiệp Việt, VinFast dự kiến chi khoảng 370 triệu USD mua một nhà máy ô tô ở Mexico và tuyển khoảng 1.000 người. Quốc hội Mỹ cũng thông qua luật cấm đặt cược về chiến tranh, khủng bố và cái chết trên các thị trường dự đoán."
   }
  ],
  "watch": [
@@ -31,69 +31,69 @@
    "src": "Vietstock",
    "d": "2026-12-21T18:47:20+07:00",
    "c": "stk",
-   "why": "Cảnh báo rủi ro ngắn hạn tăng cao sau 5 phiên giảm liên tiếp ảnh hưởng trực tiếp tới người đang nắm cổ phiếu hoặc dùng vay ký quỹ.",
-   "detail": "VN-Index đóng cửa phiên 21/12 ở 1.618,66 điểm, giảm 24,67 điểm và là phiên giảm thứ 5 liên tiếp. Theo Vietstock, chỉ số đang bám dải dưới Bollinger Bands, Stochastic tiếp tục suy yếu và MACD đã cắt xuống dưới đường tín hiệu. Nếu không cải thiện, chỉ số nhiều khả năng về kiểm tra lại đáy cũ tháng 11/2025, tương đương vùng 1.578 đến 1.610 điểm. Thị trường phái sinh cũng bi quan khi VN30-Index giảm phiên thứ 4 liên tiếp với khối lượng vượt trung bình 20 phiên."
+   "why": "Cảnh báo rủi ro ngắn hạn ở mức cao liên quan trực tiếp tới người đang nắm cổ phiếu hoặc dùng vay ký quỹ.",
+   "detail": "VN-Index giảm phiên thứ 5 liên tiếp, đóng cửa ngày 21/12 ở 1.618,66 điểm. Theo Vietstock, chỉ số đang bám dải dưới Bollinger Bands, Stochastic tiếp tục suy yếu và MACD đã cắt xuống dưới đường tín hiệu. Nếu không cải thiện, chỉ số nhiều khả năng quay về đáy cũ tháng 11/2025, tương đương vùng 1.578 đến 1.610 điểm. Thị trường phái sinh cũng bi quan: VN30-Index giảm phiên thứ 4 liên tiếp với khối lượng vượt trung bình 20 phiên. Khối ngoại quay lại bán ròng hơn 761 tỷ đồng trong phiên này."
   },
   {
-   "u": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2112-khoi-ngoai-tu-doanh-cung-ban-rong-830-1526085.htm",
-   "t": "Theo dấu dòng tiền cá mập 21/12: Khối ngoại, tự doanh cùng bán ròng",
+   "u": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
+   "t": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
+   "src": "CafeF",
+   "d": "2026-12-22T07:57:00+07:00",
+   "c": "stk",
+   "why": "Nhà đầu tư nắm cổ phiếu HNX sẽ không giao dịch được trong hai ngày 24 và 25/12, trước khi các mã này sang HoSE.",
+   "detail": "Có 299 cổ phiếu niêm yết trên HNX sẽ chuyển sang HoSE từ ngày 28/12, nâng số mã trên HoSE lên khoảng 703. Phiên cuối trên HNX là 23/12, sau đó các mã tạm ngừng giao dịch ngày 24 và 25/12. Nhóm này có vốn hóa khoảng 450.000 tỷ đồng, bằng khoảng 5% HoSE, nên các công ty chứng khoán cho rằng tác động lên chỉ số sẽ hạn chế. SHS ước tính nếu cả 299 mã cùng tăng 1% còn các mã khác đứng yên, VN-Index chỉ tăng khoảng 0,8 điểm. SSI Research cũng cho rằng không nên kỳ vọng cú sốc về điểm số hay thanh khoản trong ngày 28/12."
+  },
+  {
+   "u": "http://vietstock.vn/2026/12/thi-truong-co-dang-phan-anh-dung-trien-vong-doanh-nghiep-830-1525801.htm",
+   "t": "Thị trường có đang phản ánh đúng triển vọng doanh nghiệp?",
    "src": "Vietstock",
-   "d": "2026-12-21T19:25:04+07:00",
+   "d": "2026-12-22T09:02:00+07:00",
    "c": "stk",
-   "why": "Dòng tiền lớn không đỡ thị trường: khối ngoại tiếp tục rút, tập trung ở VJC và nhóm ngân hàng.",
-   "detail": "Phiên 21/12, khối ngoại tiếp tục bán ròng, trong đó VJC bị bán khoảng 525 tỷ đồng và HDB khoảng 102 tỷ; 8 trong 10 mã bị bán ròng nhiều nhất là cổ phiếu ngân hàng. Ở chiều mua, FPT được mua ròng 114 tỷ và VNM 100 tỷ đồng. CafeF tính tổng bán ròng của khối ngoại hơn 761 tỷ đồng, còn Vietstock ghi 821 tỷ, chênh lệch có thể do phạm vi thống kê. Tự doanh công ty chứng khoán nhìn chung cân bằng nhưng phân hóa mạnh, mua BWE khoảng 300 tỷ và MCH 189 tỷ, bán GMD 191 tỷ và EIB 146 tỷ. Thanh khoản HoSE chỉ khoảng 14.700 tỷ đồng nên các lệnh bán lớn dễ tác động lên chỉ số."
+   "why": "Khoảng cách giữa lợi nhuận tăng và giá cổ phiếu giảm là điều người đầu tư dài hạn cần hiểu, kể cả những rủi ro đứng sau.",
+   "detail": "Theo số liệu VietstockFinance, lãi ròng toàn thị trường 9 tháng năm 2026 đạt khoảng 701.000 tỷ đồng, tăng 46%, trong đó bất động sản đóng góp 45,1% mức tăng. Dù vậy, P/E của VN-Index chỉ khoảng 9,4 lần trong tháng 12, thấp hơn nhiều so với đỉnh 15,7 lần hồi tháng 3/2022. Chuyên gia của SGI Capital so sánh với giai đoạn 2010 đến 2012, khi lãi suất cao khiến cổ phiếu tốt và kém cùng giảm. Chuyên gia của BETA lưu ý chi phí vốn của 28 ngân hàng tăng từ 4,88% lên 5,2% và biên lãi thuần giảm ở 12 ngân hàng. Định giá thấp vì thế có thể phản ánh cả cơ hội lẫn những rủi ro thị trường đang tính tới."
   },
   {
-   "u": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "t": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-   "src": "CNBC",
-   "d": "2026-12-21T21:07:17+00:00",
-   "c": "fin",
-   "why": "Lợi suất trái phiếu Mỹ quanh 5% khiến tài sản USD hấp dẫn hơn, có thể gây sức ép lên tỷ giá và dòng vốn ngoại ở Việt Nam.",
-   "detail": "Lợi suất trái phiếu chính phủ Mỹ kỳ hạn 10 năm tăng tiếp trong ngày thứ Hai và trở lại mốc 5%. Nhà đầu tư đang chờ một số liệu lạm phát quan trọng trong tuần giao dịch rút ngắn vì nghỉ lễ. Cùng ngày, Reuters ghi nhận chứng khoán Mỹ và giá dầu cùng tăng khi thị trường cân nhắc triển vọng AI và rủi ro lạm phát, đồng thời cảnh báo một làn sóng vay nợ kỷ lục nữa có thể làm rung lắc thị trường năm 2027. Với Việt Nam, lợi suất USD cao thường làm vốn ngoại kém mặn mà với thị trường mới nổi, trong lúc khối ngoại vốn đang bán ròng."
-  },
-  {
-   "u": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
-   "t": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
+   "u": "https://cafef.vn/gia-vang-bac-hom-nay-22-12-phu-quy-sjc-mi-hong-btmc-giam-manh-cham-day-moi-18826122209213838.chn",
+   "t": "Giá vàng bạc hôm nay 22/12: Phú Quý, SJC, Mi hồng, BTMC giảm mạnh, chạm đáy mới",
    "src": "CafeF",
-   "d": "2026-12-22T00:10:00+07:00",
+   "d": "2026-12-22T10:20:00+07:00",
    "c": "stk",
-   "why": "Vietcombank là cổ phiếu trụ của VN-Index, nên triển vọng lợi nhuận và pha loãng ảnh hưởng tới cả cổ đông lẫn chỉ số.",
-   "detail": "KBSV dự báo Vietcombank (VCB) đạt 58.504 tỷ đồng lợi nhuận trước thuế năm 2027, tăng 8,5% so với ước tính 2026. Tuy vậy, thu nhập trên mỗi cổ phiếu được dự phóng giảm 7,3% còn 4.779 đồng, chủ yếu do pha loãng từ đợt phát hành riêng lẻ cho 6 nhà đầu tư chuyên nghiệp dự kiến hoàn tất trong năm 2027. Biên lãi thuần có thể giảm từ 3,17% xuống khoảng 3,05% vì các gói vay ưu đãi và chi phí vốn cao hơn. Đổi lại, vốn chủ sở hữu dự kiến tăng 22,8%, giúp củng cố hệ số an toàn vốn. Đây là dự báo của một công ty chứng khoán, không phải kế hoạch do ngân hàng công bố."
+   "why": "Người đang giữ hoặc định mua vàng chịu cả giá giảm lẫn chênh lệch mua bán tới khoảng 4 triệu đồng mỗi lượng.",
+   "detail": "Sáng 22/12, vàng miếng SJC tại TP HCM giảm 1 triệu đồng, còn 130,5 đến 134,5 triệu đồng/lượng; Phú Quý và Bảo Tín Minh Châu cũng hạ giá, còn Mi Hồng niêm yết 133,5 đến 135 triệu đồng. Vàng thế giới ở khoảng 3.616 USD/ounce, thấp hơn khoảng 42 USD so với cuối tuần trước. Bài viết quy đổi mức này tương đương khoảng 108,8 triệu đồng/lượng chưa gồm thuế phí, tức thấp hơn nhiều so với giá trong nước. Tuần trước vàng đã giảm 1,96% do USD mạnh lên, lợi suất trái phiếu Mỹ gần 5% và các ngân hàng trung ương châu Âu, Nhật Bản tăng lãi suất. Bạc cũng giảm nhẹ, còn khoảng 42,18 USD/ounce."
   },
   {
-   "u": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
-   "t": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
+   "u": "https://cafef.vn/ty-phu-pham-nhat-vuong-muon-cai-tao-than-toc-nha-may-moi-mua-o-mexico-tuyen-dung-1000-nguoi-chi-sau-vai-thang-188261222093706828.chn",
+   "t": "Tỷ phú Phạm Nhật Vượng muốn cải tạo thần tốc nhà máy mới mua ở Mexico, tuyển dụng 1.000 người chỉ sau vài tháng",
    "src": "CafeF",
-   "d": "2026-12-22T00:03:00+07:00",
-   "c": "stk",
-   "why": "KLB tăng khoảng 140% trong chưa đầy một tháng giữa lúc thị trường giảm, mức biến động rất lớn mà người nắm giữ cần hiểu rõ.",
-   "detail": "Cổ phiếu KLB của KienlongBank đóng cửa phiên 21/12 ở giá trần 24.500 đồng, vượt đỉnh lịch sử, dù VN-Index mất gần 25 điểm. So với mức 10.200 đồng ngày 23/11, giá đã tăng khoảng 140%, đưa vốn hóa lên khoảng 18.350 tỷ đồng, thêm gần 10.700 tỷ. Ngân hàng giải trình rằng hoạt động bình thường, giá do cung cầu quyết định và không có thông tin trọng yếu chưa công bố. Lợi nhuận trước thuế 9 tháng đạt khoảng 1.712 tỷ đồng, tăng 11,5% và bằng khoảng 66% kế hoạch năm. PNJ cho thấy mặt trái của đà tăng nhanh khi nằm sàn cùng ngày sau khi tăng hơn 30% trong chưa đầy hai tuần."
-  },
-  {
-   "u": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-   "t": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-   "src": "CNBC",
-   "d": "2026-12-21T22:08:11+00:00",
+   "d": "2026-12-22T09:47:00+07:00",
    "c": "fin",
-   "why": "Luật mới có thể định hình lại chuỗi cung ứng chip AI toàn cầu, tác động tới Nvidia và nhóm cổ phiếu công nghệ.",
-   "detail": "Hạ viện Mỹ thông qua các dự luật kiểm soát xuất khẩu chip AI và chuyển cho Tổng thống Trump. Theo Al Jazeera, luật cho Quốc hội thêm quyền giám sát việc xuất khẩu và yêu cầu doanh nghiệp theo dõi một số loại chip. Động lực đến từ bê bối quanh CEO Nvidia Jensen Huang, người vừa gửi thư xin lỗi nhân viên và từng phải điều trần trước Quốc hội trong tháng 12. Với châu Á, trong đó có Việt Nam, quy định theo dõi chip chặt hơn có thể khiến việc mua chip AI cho trung tâm dữ liệu thêm thủ tục, dù tác động cụ thể còn chờ văn bản và quyết định của ông Trump."
+   "why": "Đây là bước mở rộng sản xuất lớn ra nước ngoài của VinFast, liên quan tới nhu cầu vốn của hệ sinh thái Vingroup.",
+   "detail": "VinFast dự kiến chi khoảng 370 triệu USD mua nhà máy COMPAS ở bang Aguascalientes, Mexico, từng thuộc liên doanh Nissan và Mercedes-Benz và đã đóng cửa từ tháng 5/2026. Giao dịch dự kiến hoàn tất trong quý I/2027, để nhà máy bắt đầu sản xuất vào tháng 11 hoặc 12/2027. Chính quyền bang ước tính giai đoạn đầu tạo khoảng 1.000 việc làm trực tiếp và 3.000 đến 5.000 việc làm gián tiếp. VinFast dự kiến mua ghế, kính và bảng điều khiển tại chỗ, nhưng phải nhập pin vì Mexico chưa sản xuất pin xe điện quy mô công nghiệp. Bài viết chưa nêu công suất của nhà máy."
   },
   {
-   "u": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-   "t": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+   "u": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "t": "Nvidia scandal propels Congress to crack down on chip exports",
+   "src": "The Verge",
+   "d": "2026-12-21T18:05:26-05:00",
+   "c": "ai",
+   "why": "Luật mới có thể thay đổi nguồn cung chip AI toàn cầu, ảnh hưởng tới Nvidia và tâm lý với cổ phiếu công nghệ châu Á.",
+   "detail": "Hạ viện Mỹ bỏ phiếu 331-0 để gửi ba dự luật kiểm soát xuất khẩu chip lên Tổng thống Trump, trong đó có AI OVERWATCH Act và MATCH Act. Theo Al Jazeera, luật cho Quốc hội thêm quyền giám sát xuất khẩu và buộc doanh nghiệp theo dõi một số loại chip. Động lực là bê bối an ninh tại Nvidia, khiến CEO Jensen Huang phải viết thư cho nhân viên rằng ông đã làm họ thất vọng. Reuters cho biết chứng khoán châu Á đi ngang khi tin này làm nguội tâm lý với AI. Với Việt Nam, tác động cụ thể còn phụ thuộc vào quyết định của ông Trump và cách thực thi."
+  },
+  {
+   "u": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+   "t": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
    "src": "Al Jazeera",
-   "d": "2026-12-21T18:26:21+00:00",
+   "d": "2026-12-22T00:00:00+00:00",
    "c": "pol",
-   "why": "Xung đột Mỹ và Iran kéo dài giữ rủi ro ở mức cao cho giá dầu, chi phí vận tải và lạm phát.",
-   "detail": "Dự luật ngân sách Lầu Năm Góc trị giá 1.100 tỷ USD không được thông qua khi phe Dân chủ đòi giới hạn cuộc chiến với Iran. Tổng thống Trump chỉ trích rằng kết quả này trao cho Iran một 'giấy chứng nhận hy vọng'. Trước đó, Ngoại trưởng Rubio thừa nhận Mỹ chưa tiến gần hơn tới một giải pháp trong lúc các vụ tấn công ở Hormuz tiếp diễn, còn ông Netanyahu kêu gọi Israel đánh Iran dù có hay không có Mỹ. Theo Vietstock, dầu Brent đã tiến sát 91 USD/thùng. Với Việt Nam, giá dầu cao làm tăng chi phí nhiên liệu và nhập khẩu, nhưng có thể hỗ trợ một số doanh nghiệp vận tải dầu khí như trường hợp ước lãi lớn nhất 25 năm mà CafeF nêu."
+   "why": "Chiến sự lan sang Kuwait và Iraq làm tăng rủi ro cho nguồn cung dầu, chi phí vận tải và lạm phát.",
+   "detail": "Vệ binh Cách mạng Iran nói đã nhắm vào tên lửa Patriot tại một căn cứ không quân ở Kuwait, trong khi còi báo động vang khắp Kuwait City. Theo Al Jazeera, 3 người Iran nằm trong số thiệt mạng ở vụ drone tấn công tại Iraq, và Thủ tướng Iraq gọi đây là hành vi vi phạm trắng trợn luật quốc tế. Tại Mỹ, dự luật quốc phòng thiếu 4 phiếu ở Thượng viện vì phe Dân chủ muốn giới hạn quyền tấn công thêm Iran của ông Trump. Dầu Brent có lúc vượt 90 USD/thùng trong phiên 21/12. Với Việt Nam, giá dầu cao làm tăng chi phí nhiên liệu và có thể gây thêm sức ép lạm phát."
   }
  ],
  "next": [
-  "VN-Index có giữ được trên vùng 1.578 đến 1.610 điểm mà Vietstock nêu hay không, cùng động thái của khối ngoại.",
-  "Phiên giao dịch cuối của gần 300 cổ phiếu trên HNX ngày 23/12 trước khi chuyển sang HoSE.",
-  "Số liệu lạm phát Mỹ trong tuần nghỉ lễ và phản ứng của lợi suất trái phiếu 10 năm quanh mốc 5%.",
-  "Quyết định của ông Trump với luật siết xuất khẩu chip AI, và diễn biến ở eo biển Hormuz."
+  "Diễn biến VN-Index phiên 22/12 quanh vùng 1.578 đến 1.610 điểm mà Vietstock nêu, cùng động thái của khối ngoại.",
+  "Phiên cuối của 299 cổ phiếu trên HNX ngày 23/12, trước khi giao dịch trên HoSE từ 28/12.",
+  "Quyết định của ông Trump với gói luật siết xuất khẩu chip AI.",
+  "Diễn biến chiến sự quanh Iran, Kuwait và Iraq, cùng phản ứng của giá dầu và kỳ vọng Fed tăng lãi suất tháng 1."
  ],
  "keywords": [
   {
@@ -101,31 +101,27 @@
    "n": 7
   },
   {
-   "k": "Israel",
-   "n": 7
+   "k": "Nvidia",
+   "n": 6
   },
   {
    "k": "VN-Index",
-   "n": 6
-  },
-  {
-   "k": "khối ngoại",
-   "n": 6
-  },
-  {
-   "k": "Nvidia",
    "n": 5
   },
   {
-   "k": "OpenAI",
+   "k": "khối ngoại",
+   "n": 5
+  },
+  {
+   "k": "Israel",
    "n": 4
   },
   {
-   "k": "Netanyahu",
+   "k": "Ukraine",
    "n": 4
   },
   {
-   "k": "AI chip",
+   "k": "Iraq",
    "n": 4
   },
   {
@@ -133,23 +129,27 @@
    "n": 3
   },
   {
-   "k": "Gaza",
+   "k": "AI chip",
    "n": 3
   },
   {
-   "k": "Jensen Huang",
-   "n": 3
-  },
-  {
-   "k": "HNX",
-   "n": 3
-  },
-  {
-   "k": "PNJ",
+   "k": "OpenAI",
    "n": 2
   },
   {
-   "k": "Hormuz",
+   "k": "Kuwait",
+   "n": 2
+  },
+  {
+   "k": "HoSE",
+   "n": 2
+  },
+  {
+   "k": "HNX",
+   "n": 2
+  },
+  {
+   "k": "Jensen Huang",
    "n": 2
   }
  ]
