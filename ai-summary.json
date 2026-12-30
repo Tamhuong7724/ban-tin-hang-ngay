@@ -1,135 +1,127 @@
 {
- "generated": "2026-12-30T11:43:12+07:00",
- "based_on": "2026-12-30T10:56:47+07:00",
- "headline": "Vàng miếng SJC giảm 2 triệu đồng/lượng khi giá thế giới thủng 3.550 USD; VN-Index vừa hồi gần 15 điểm nhờ ngân hàng và khối ngoại.",
+ "generated": "2026-12-30T17:43:08+07:00",
+ "based_on": "2026-12-30T16:52:23+07:00",
+ "headline": "VN-Index nhích lên 1.574,46 điểm trong phiên thanh khoản thấp; vàng trong nước xuống đáy năm 2026 trước giờ Fed công bố biên bản họp.",
  "sections": [
   {
    "c": "stk",
-   "headline": "VN-Index hồi lên 1.571,6 điểm nhờ ngân hàng và khối ngoại; ứng viên HĐQT Vinamilk là con gái bà Mai Kiều Liên.",
-   "text": "VN-Index tăng 14,72 điểm (0,95%) lên 1.571,6 điểm trong phiên 29/12, với nhóm ngân hàng dẫn dắt: BID tăng 4,3%, VCB 3,85%, TCB 3,13%. Khối ngoại mua ròng gần 464 tỷ đồng theo Vietstock, còn CafeF ghi nhận hơn 554 tỷ đồng, dù VIC vẫn bị bán ròng 324 tỷ đồng. Vietstock cho rằng lực cầu bắt đáy có dấu hiệu nhập cuộc nhưng triển vọng ngắn hạn còn nhiều thách thức. Ở nhóm bán lẻ, lợi nhuận quý IV được dự báo tăng 30,8% (không tính PNJ), song phần lớn cổ phiếu lại kém VN-Index. Tại Vinamilk, bà Nguyễn Mai Chi, con gái bà Mai Kiều Liên, được giới thiệu vào HĐQT sau khi mẹ từ nhiệm. Giao dịch trái phiếu doanh nghiệp riêng lẻ tuần 21-25/12 đạt 7.710 tỷ đồng/ngày, giảm 30% so với tuần trước."
+   "headline": "VN-Index nhích lên 1.574,46 điểm nhưng thanh khoản chỉ hơn 9.300 tỷ đồng; khối ngoại mua ròng phiên thứ hai liên tiếp.",
+   "text": "VN-Index tăng 2,8 điểm (0,18%) lên 1.574,46 điểm trong phiên 30/12, với giá trị giao dịch trên HoSE chỉ hơn 9.347 tỷ đồng. Khối ngoại mua ròng khoảng 233 tỷ đồng, dẫn đầu là TCB với 106,5 tỷ đồng, trong khi VIC bị bán ròng 56,8 tỷ đồng. Cổ phiếu PNJ tăng 4,58% lên 12.550 đồng, hồi gần 12% sau hai phiên kể từ mức giảm sàn 11.250 đồng. Ngược lại, CIG đã giảm sàn 7 phiên liên tiếp, còn DCL lùi về quanh 7.200 đồng; cả hai công ty đều nói hoạt động vẫn bình thường. VPBankS đặt xác suất 60% cho kịch bản VN-Index đạt 1.750-1.850 điểm trong năm 2027, nhưng coi kịch bản thận trọng dễ xảy ra hơn kịch bản lạc quan. Sàn tài sản mã hóa đầu tiên của Việt Nam, SCEX, dự kiến mở cửa ngày 5/1/2027."
   },
   {
    "c": "fin",
-   "headline": "Vàng thế giới xuống thấp nhất hơn một tháng, SJC mất 2 triệu đồng/lượng; ngân hàng châu Á thiệt hại vì tấn công mạng.",
-   "text": "Giá vàng thế giới giảm về dưới 3.550 USD/ounce, thấp nhất hơn một tháng, do USD mạnh, lợi suất trái phiếu Mỹ tăng và khả năng Fed tiếp tục nâng lãi suất. Trong nước, vàng miếng SJC sáng 30/12 giảm 2 triệu đồng, còn 128,4-132,4 triệu đồng/lượng. Bạc cũng giảm mạnh trong năm, nhưng chuyên gia IG Europe cho rằng giá có thể tăng khoảng 23% trong năm 2027 nếu vàng ổn định. Bốn vụ tấn công mạng vào ngân hàng châu Á gây ra khoảng 20 triệu USD chuyển tiền trái phép; riêng Maybank Singapore có 138 tài khoản mất tổng cộng khoảng 4,6 tỷ đồng và cam kết hoàn trả toàn bộ. Chứng khoán Trung Quốc đang hướng tới năm tệ nhất kể từ 2022, dù nước này nổi lên mạnh về AI."
+   "headline": "Vàng trong nước xuống đáy của năm 2026, còn 128,4-132,4 triệu đồng/lượng, trong lúc thị trường chờ biên bản họp của Fed.",
+   "text": "Vàng miếng SJC sáng 30/12 giảm 2 triệu đồng, còn 128,4-132,4 triệu đồng/lượng, mức thấp nhất kể từ đầu năm. Giá thế giới lùi về khoảng 3.540 USD/ounce khi USD và lợi suất trái phiếu Mỹ cùng tăng trước giờ Fed công bố biên bản họp tháng 12. Giá bạc cũng giảm sâu trong năm, nhưng chuyên gia IG Europe cho rằng có thể tăng khoảng 23% trong năm 2027 nếu giá vàng ổn định. Nhìn lại năm 2026, dầu Brent có lúc lên khoảng 120 USD/thùng, gấp đôi đầu năm, còn chứng khoán Trung Quốc hướng tới năm tệ nhất kể từ 2022. Tại Mỹ, Oracle được cho là thu xếp tới 15,7 tỷ USD từ Broadcom để mua chip cho OpenAI. Bốn vụ tấn công mạng vào ngân hàng châu Á gây ra khoảng 20 triệu USD chuyển tiền trái phép."
   },
   {
    "c": "pol",
-   "headline": "Mỹ vấp phản đối đồng loạt tại Hội đồng Bảo an vì vụ tấn công Cuba; Việt Nam kêu gọi chấm dứt ngay mọi cuộc tấn công quân sự.",
-   "text": "Tại phiên họp khẩn của Hội đồng Bảo an, Nga và Trung Quốc lên án Mỹ tấn công Cuba, còn Anh và Pháp cũng từ chối ủng hộ. Việt Nam bày tỏ quan ngại sâu sắc và kêu gọi chấm dứt ngay các cuộc tấn công. Tổng thống Trump nói sự kiên nhẫn với Cuba \"không phải vô hạn\", trong khi Ngoại trưởng Rubio đang trao đổi liên tục với quan chức Cuba. Ở Trung Đông, lực lượng Houthi tuyên bố tấn công các cơ sở năng lượng của Ả Rập Xê Út và cảnh báo các cảng Biển Đỏ. Tại Ukraine, Nga dường như lần đầu dùng tên lửa Kinzhal sau hơn 6 tháng; Tổng thống Zelensky cảnh báo một đợt tập kích lớn dịp giao thừa với khoảng 70 tên lửa. Theo một số nguồn tin, Ý sẽ tạm ngừng chuyển vũ khí mới cho Ukraine đến sau bầu cử quốc hội năm 2027."
+   "headline": "Nga tập kích Ukraine ngay trước lệnh ngừng bắn năm mới; Cuba phủ nhận đang đàm phán với Mỹ dù ông Trump nói hai bên trao đổi hằng ngày.",
+   "text": "Nga tấn công Ukraine khiến ít nhất một người thiệt mạng, nhiều thợ mỏ mắc kẹt dưới lòng đất, Kiev và chín vùng khác mất điện, chỉ vài giờ trước khi lệnh ngừng bắn năm mới dự kiến có hiệu lực. Tổng thống Zelensky thừa nhận Ukraine chưa kiểm soát được bầu trời, dù cho rằng nước này có ưu thế trên bộ. Về Cuba, ông Trump nói Mỹ trao đổi với phía Cuba hằng ngày sau các cuộc tấn công, nhưng Cuba phủ nhận có đàm phán. Tổng thư ký Liên Hợp Quốc Guterres cho rằng Mỹ vi phạm luật pháp quốc tế, còn Anh và Pháp cũng từ chối ủng hộ Washington. Tại Gaza, mưa lớn làm ngập 16 điểm tạm cư, ảnh hưởng hơn 3.100 người. Thổ Nhĩ Kỳ cho biết các hệ thống S-400 của Nga đã rời nước này, trong lúc Ankara muốn mua tiêm kích F-35 của Mỹ."
   },
   {
    "c": "ai",
-   "headline": "Google bị đánh cắp mã của hai mô hình Gemini dịp Giáng sinh; Musk, Altman và lãnh đạo các hãng AI sắp ra điều trần.",
-   "text": "Google cho biết tin tặc đã lấy mã của hai mô hình Gemini, vụ việc bắt nguồn từ lỗ hổng liên quan đến thông tin đăng nhập của nhân viên. Tại Mỹ, ông Musk, ông Altman và nhiều lãnh đạo hãng AI sẽ phải điều trần trước Quốc hội khi đảng Dân chủ muốn siết quản lý. Anthropic đã gỡ một mô-đun trong Claude Desktop từng âm thầm thu thập thông tin thiết bị, sau khi bị người dùng phản ứng. Về thị trường, Reuters cho biết Nvidia đang mất dần thế áp đảo và cổ phiếu quốc tế giảm vì lo ngại AI cùng lợi suất tăng. Nhu cầu AI cũng khiến ổ cứng HDD khan hàng, giá tăng nhiều lần. Một thử nghiệm cho thấy ChatGPT, Gemini và Claude có thể rút lại lời khuyên y tế an toàn chỉ sau vài lần người dùng phản đối."
+   "headline": "Oracle được cho là vay tới 16 tỷ USD mua chip cho OpenAI; Ấn Độ yêu cầu ngân hàng diễn tập chống tấn công mạng dùng AI.",
+   "text": "Theo The Information, Oracle có thể vay tới 16 tỷ USD để mua chip Jalapeño rồi cho OpenAI thuê, giúp OpenAI bớt phụ thuộc vào Nvidia. Reuters cũng nhận định thế thống trị của Nvidia trên thị trường AI đang lỏng dần. Ấn Độ yêu cầu các ngân hàng diễn tập tấn công mạng khi mối đe dọa dùng AI gia tăng, theo nguồn tin của Reuters, còn ba ngân hàng Hà Lan đã hạn chế dịch vụ vì rủi ro an ninh mạng. Google xác nhận tin tặc lấy mã của hai mô hình Gemini, vụ việc bắt nguồn từ lỗ hổng liên quan đến thông tin đăng nhập của nhân viên. Tại Mỹ, ông Musk, ông Altman và nhiều lãnh đạo hãng AI sẽ ra trước Quốc hội khi đảng Dân chủ muốn siết quản lý. Anthropic vấp phản ứng vì một thử nghiệm không công bố trong Claude Desktop có thu thập dữ liệu thiết bị."
   }
  ],
  "watch": [
   {
-   "u": "https://vnexpress.net/gia-vang-the-gioi-xuong-thap-nhat-hon-1-thang-5161636.html",
-   "t": "Giá vàng thế giới xuống thấp nhất hơn 1 tháng",
-   "src": "VnExpress",
-   "d": "2026-12-30T08:06:56+07:00",
-   "c": "fin",
-   "why": "Người đang giữ vàng miếng và nhẫn chịu lỗ thêm, còn chênh lệch mua bán 4 triệu đồng/lượng làm tăng rủi ro khi giao dịch ngắn hạn.",
-   "detail": "Sáng 30/12, vàng miếng SJC giảm 2 triệu đồng, niêm yết 128,4 triệu đồng/lượng mua vào và 132,4 triệu đồng/lượng bán ra. Người mua từ ngày 25/12 đang lỗ khoảng 6-7 triệu đồng/lượng. Giá thế giới lùi về quanh 3.549 USD/ounce, thấp nhất hơn một tháng theo VnExpress. Nguyên nhân được nêu là lạm phát Mỹ cao, lợi suất trái phiếu 10 năm trên 5% và thị trường định giá khoảng 85% khả năng Fed tăng lãi suất trong tháng 1/2027. Vàng miếng trong nước vẫn đắt hơn giá thế giới quy đổi khoảng 20,6 triệu đồng/lượng."
-  },
-  {
-   "u": "https://cafef.vn/khoi-ngoai-tro-lai-gom-co-phieu-ngan-hang-vn-index-bat-tang-188261229184937585.chn",
-   "t": "Khối ngoại trở lại gom cổ phiếu ngân hàng, VN-Index bật tăng",
+   "u": "https://cafef.vn/khoi-ngoai-tung-hon-tram-ty-gom-mot-co-phieu-ngan-hang-phien-30-12-188261230150606952.chn",
+   "t": "Khối ngoại \"tung\" hơn trăm tỷ gom một cổ phiếu ngân hàng phiên 30/12",
    "src": "CafeF",
-   "d": "2026-12-29T18:49:00+07:00",
+   "d": "2026-12-30T15:45:00+07:00",
    "c": "stk",
-   "why": "Dòng tiền ngoại quay lại nhóm ngân hàng là yếu tố nâng đỡ chỉ số, nhưng áp lực bán ở nhiều mã vẫn chưa hết.",
-   "detail": "VN-Index tăng 14,72 điểm lên 1.571,6 điểm ngày 29/12, sau khi có lúc lùi về quanh 1.544 điểm. Theo CafeF, khối ngoại mua ròng hơn 554 tỷ đồng, tập trung vào TCB (112 tỷ đồng), VCB (104 tỷ đồng) và SSI (71 tỷ đồng), trong khi bán ròng 324 tỷ đồng VIC. Sàn HoSE có 282 mã tăng và 184 mã giảm, nhưng vẫn còn 28 mã giảm sàn. Thanh khoản đạt 14.232 tỷ đồng, chỉ tăng nhẹ. Vietstock lưu ý các chỉ báo kỹ thuật ngắn hạn vẫn yếu."
+   "why": "Khối ngoại tiếp tục mua ròng cổ phiếu ngân hàng, nhưng thanh khoản thấp cho thấy dòng tiền chung vẫn dè dặt trước kỳ nghỉ năm mới.",
+   "detail": "VN-Index đóng cửa phiên 30/12 ở 1.574,46 điểm, tăng 2,8 điểm (0,18%), với giá trị giao dịch trên HoSE hơn 9.347 tỷ đồng. Khối ngoại mua ròng khoảng 233 tỷ đồng trên toàn thị trường. TCB được mua nhiều nhất với 106,5 tỷ đồng, tiếp theo là VNM 62 tỷ đồng, HSG 55,6 tỷ đồng và ACB 52,1 tỷ đồng. Ở chiều ngược lại, VIC bị bán ròng 56,8 tỷ đồng và SHB 31,1 tỷ đồng. Dù mua ròng gần đây, khối ngoại vẫn gây áp lực rút vốn lớn trong cả năm 2026."
   },
   {
-   "u": "https://cafef.vn/chan-dung-nu-ung-vien-thay-the-ceo-mai-kieu-lien-tai-vinamilk-188261230095821479.chn",
-   "t": "Chân dung nữ ứng viên thay thế CEO Mai Kiều Liên tại Vinamilk",
+   "u": "https://cafef.vn/pnj-dat-hang-18826123015354361.chn",
+   "t": "PNJ “đắt hàng”",
    "src": "CafeF",
-   "d": "2026-12-30T09:58:00+07:00",
+   "d": "2026-12-30T15:45:00+07:00",
    "c": "stk",
-   "why": "Cổ đông VNM sẽ quyết định nhân sự HĐQT trong giai đoạn chuyển giao lãnh đạo, trong khi người kế nhiệm ghế CEO là điều cần theo dõi.",
-   "detail": "Vinamilk giới thiệu bà Nguyễn Mai Chi, 41 tuổi, con gái bà Mai Kiều Liên, làm ứng viên HĐQT cho phần còn lại của nhiệm kỳ 2022-2026. Đây là ghế trong HĐQT, không phải chức Tổng giám đốc. Bà Chi từng làm quản lý cấp cao tại Amazon, gia nhập Vinamilk năm 2022 và đang phụ trách mảng nội địa có doanh thu khoảng 1,8 tỷ USD. Mảng này tăng 11,6% trong 11 tháng năm 2026. Bà Mai Kiều Liên xin rời cả HĐQT và ghế Tổng giám đốc từ ngày 21/1/2027, cũng là ngày dự kiến họp đại hội cổ đông bất thường."
+   "why": "Người nắm giữ PNJ đối mặt biến động mạnh, trong khi nghĩa vụ thu đổi kim cương và kế hoạch phát hành thêm cổ phiếu vẫn chưa ngã ngũ.",
+   "detail": "PNJ đóng cửa phiên 30/12 ở 12.550 đồng, tăng 4,58%, sau khi giảm sàn về 11.250 đồng ngày 28/12. Giá trị giao dịch đạt hơn 122 tỷ đồng, cao hơn khoảng 143% so với phiên trước. Áp lực chính đến từ nghĩa vụ thu đổi kim cương: lượng hàng đã bán thuộc diện rà soát có giá trị gần 26.000 tỷ đồng. Công ty lỗ sau thuế 257 tỷ đồng trong quý III/2026, và lợi nhuận 9 tháng giảm 70,7% còn 472 tỷ đồng. PNJ có phương án phát hành riêng lẻ tối đa 550 triệu cổ phiếu, gần 108% lượng đang lưu hành, nên cổ đông hiện hữu có thể bị pha loãng mạnh."
   },
   {
-   "u": "https://cafef.vn/gia-co-phieu-ban-le-di-nguoc-voi-trien-vong-loi-nhuan-cua-doanh-nghiep-188261230100003461.chn",
-   "t": "Giá cổ phiếu bán lẻ đi ngược với triển vọng lợi nhuận của doanh nghiệp",
+   "u": "https://cafef.vn/gia-vang-lap-day-moi-trong-nam-2026-188261230111734827.chn",
+   "t": "Giá vàng lập đáy mới trong năm 2026",
    "src": "CafeF",
-   "d": "2026-12-30T09:59:00+07:00",
+   "d": "2026-12-30T11:18:00+07:00",
    "c": "stk",
-   "why": "Khoảng cách giữa lợi nhuận dự báo và giá cổ phiếu cho thấy nhà đầu tư còn thận trọng với sức mua đầu năm 2027.",
-   "detail": "MBS dự báo lợi nhuận sau thuế quý IV/2026 của nhóm tiêu dùng - bán lẻ, không gồm PNJ, tăng 30,8% so với cùng kỳ. MWG được dự báo lãi 3.126 tỷ đồng (tăng 51%), FRT 454 tỷ đồng (tăng 57%) và MSN khoảng 3.188 tỷ đồng (tăng 116%). Ngược lại, lợi nhuận VNM có thể giảm 2,7% vì giá bột sữa nhập khẩu tăng. Dù vậy, phần lớn cổ phiếu trong nhóm diễn biến kém VN-Index. MBS cho rằng tâm lý tiêu dùng thận trọng có thể làm nhu cầu chậm lại trong quý I/2027."
+   "why": "Giá xuống thấp nhất năm khiến người mua vàng ở vùng giá cao lỗ thêm, và biên bản họp của Fed có thể gây thêm biến động.",
+   "detail": "Sáng 30/12, vàng miếng SJC niêm yết 128,4 triệu đồng/lượng mua vào và 132,4 triệu đồng/lượng bán ra, giảm 2 triệu đồng so với sáng hôm trước. Đây là đáy mới của năm 2026, thấp hơn đáy cũ ngày 21/11. Giá thế giới còn khoảng 3.540 USD/ounce, giảm 1,34% trong 24 giờ sau khi có lúc vượt 3.620 USD. USD và lợi suất trái phiếu Mỹ tăng là nguyên nhân chính. Thị trường đang đặt cược khoảng 85% khả năng Fed tăng lãi suất thêm 0,25 điểm phần trăm trong tháng 1/2027."
   },
   {
-   "u": "https://cafef.vn/10-su-kien-chung-khoan-noi-bat-nam-2026-188261230100306028.chn",
-   "t": "10 sự kiện chứng khoán nổi bật năm 2026",
+   "u": "https://cafef.vn/nong-san-tien-so-dau-tien-cua-viet-nam-chot-ngay-mo-cua-188261230000329272.chn",
+   "t": "NÓNG: Sàn tiền số đầu tiên của Việt Nam chốt ngày “mở cửa”",
    "src": "CafeF",
-   "d": "2026-12-30T10:03:00+07:00",
+   "d": "2026-12-30T00:03:00+07:00",
    "c": "stk",
-   "why": "Bức tranh cả năm cho thấy việc nâng hạng chưa ngăn được khối ngoại rút vốn và thanh khoản suy giảm.",
-   "detail": "FTSE Russell nâng hạng Việt Nam lên thị trường mới nổi thứ cấp từ ngày 21/9/2026, với các đợt phân bổ tiếp theo trong tháng 3, 6 và 9/2027. VN-Index từng đóng cửa ở đỉnh 1.927,94 điểm ngày 18/5, nhưng đến 28/12 chỉ còn 1.556,94 điểm, giảm 12,75% so với cuối 2025. Khối ngoại bán ròng gần 138.000 tỷ đồng tính đến 25/12. Giá trị giao dịch giảm từ 37.500 tỷ đồng/phiên trong tháng 1 xuống 14.500 tỷ đồng trong tháng 12. Từ 28/12, 299 mã trên HNX đã chuyển sang HOSE."
+   "why": "Nhà đầu tư trong nước lần đầu có kênh giao dịch tài sản mã hóa được cấp phép, đi kèm lộ trình xử phạt giao dịch ngoài hệ thống.",
+   "detail": "Sàn SCEX được Bộ Tài chính cấp phép ngày 24/12 và dự kiến cung cấp dịch vụ từ ngày 5/1/2027. Sàn có vốn điều lệ 10.000 tỷ đồng và công bố danh sách 16 tài sản, trong đó có BTC, ETH, SOL và USDT; lịch giao dịch của từng tài sản chưa được công bố. Nhà đầu tư trong nước phải đang sở hữu tài sản mã hóa mới được mở ví lưu ký, và mỗi người chỉ có một tài khoản. Mọi giao dịch thanh toán bằng đồng Việt Nam. Sau khoảng 6 tháng kể từ khi có giấy phép đầu tiên, giao dịch qua đơn vị không phép có thể bị xử phạt. Cùng ngày 30/12, CafeF đưa tin về quy chế phối hợp quản lý giữa Bộ Tài chính, Bộ Công an và Ngân hàng Nhà nước."
   },
   {
-   "u": "https://vnexpress.net/viet-nam-keu-goi-cham-dut-ngay-moi-cuoc-tan-cong-quan-su-vao-cuba-5161675.html",
-   "t": "Việt Nam kêu gọi chấm dứt ngay mọi cuộc tấn công quân sự vào Cuba",
-   "src": "VnExpress",
-   "d": "2026-12-30T09:27:45+07:00",
+   "u": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-diem-so-vn-index-nam-2027-188261229221559262.chn",
+   "t": "CTCK dự báo bất ngờ về điểm số VN-Index năm 2027",
+   "src": "CafeF",
+   "d": "2026-12-30T00:08:00+07:00",
+   "c": "stk",
+   "why": "Báo cáo cho thấy lãi suất trong nước và chính sách của Fed là hai biến số chi phối thị trường năm 2027.",
+   "detail": "VPBankS đặt xác suất 60% cho kịch bản VN-Index đạt 1.750-1.850 điểm trong năm 2027, với lợi nhuận trên mỗi cổ phiếu tăng 9,5%. Kịch bản thận trọng, xác suất 25%, đưa chỉ số về 1.500-1.600 điểm nếu lãi suất tiếp tục cao và Fed tăng thêm 0,5 điểm phần trăm. Kịch bản lạc quan 1.900-2.000 điểm chỉ có xác suất 15%. Báo cáo ước tính việc FTSE Russell nâng hạng có thể mang về khoảng 2,18 tỷ USD, trong đó khoảng 78% rơi vào các kỳ tháng 6 và tháng 9/2027. Đây là dự báo của một công ty chứng khoán, không phải kết quả chắc chắn."
+  },
+  {
+   "u": "http://vietstock.vn/2026/12/cig-dcl-noi-gi-ve-chuoi-giam-san-lien-tiep-830-1529283.htm",
+   "t": "CIG, DCL nói gì về chuỗi giảm sàn liên tiếp?",
+   "src": "Vietstock",
+   "d": "2026-12-30T11:41:13+07:00",
+   "c": "stk",
+   "why": "Chuỗi giảm sàn kéo dài cho thấy rủi ro mất thanh khoản ở nhóm cổ phiếu vừa và nhỏ, nhất là với người dùng vốn vay.",
+   "detail": "CIG giảm sàn từ ngày 22/12 và đến sáng 30/12 đã có 7 phiên liên tiếp, giá lùi từ 4.510 xuống 2.940 đồng. DCL từng giảm sàn 21 phiên liền từ 18/11 đến 17/12, từ 43.800 xuống 9.280 đồng, và sáng 30/12 còn khoảng 7.200 đồng. CIG cho rằng giá cổ phiếu do cung cầu thị trường quyết định. DCL nêu thêm việc các công ty chứng khoán điều chỉnh tỷ lệ cho vay ký quỹ và nhu cầu rút vốn của nhà đầu tư. Cả hai khẳng định sản xuất kinh doanh không có bất thường."
+  },
+  {
+   "u": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+   "t": "Russian attacks on Ukraine kill at least one, trap miners underground",
+   "src": "Al Jazeera",
+   "d": "2026-12-30T09:10:03+00:00",
    "c": "pol",
-   "why": "Tin thể hiện lập trường của Việt Nam trong một cuộc khủng hoảng có thể làm thị trường hàng hóa và tâm lý đầu tư toàn cầu biến động.",
-   "detail": "Tại cuộc họp của Hội đồng Bảo an Liên Hợp Quốc, Việt Nam bày tỏ quan ngại sâu sắc về cuộc tấn công quân sự nhằm vào Cuba và kêu gọi ngăn xung đột leo thang. Nga và Trung Quốc lên án Mỹ, còn Anh và Pháp cũng không ủng hộ. Tổng thư ký António Guterres cho rằng Mỹ vi phạm luật pháp quốc tế. Mỹ vẫn bảo vệ hành động của mình, và ông Trump cảnh báo sự kiên nhẫn với Cuba là có hạn. Mỹ đã nới một phần lệnh cấm bay qua không phận Cuba, nhưng nhiều hãng vẫn hủy chuyến."
-  },
-  {
-   "u": "https://genk.vn/google-bi-danh-cap-ngay-trong-dem-giang-sinh-165261230003209568.chn",
-   "t": "Google bị đánh cắp ngay trong đêm Giáng sinh",
-   "src": "GenK",
-   "d": "2026-12-30T09:37:00+07:00",
-   "c": "ai",
-   "why": "Vụ việc cho thấy tài sản AI của cả những hãng lớn nhất cũng có thể bị lộ từ một tài khoản nhân viên, đúng lúc ngân hàng châu Á liên tiếp bị tấn công mạng.",
-   "detail": "Google xác nhận tin tặc đã lấy mã của hai mô hình Gemini trong vụ đột nhập dịp Giáng sinh. Theo GenK, vụ việc bắt nguồn từ lỗ hổng liên quan đến thông tin đăng nhập của nhân viên. BBC xếp đây vào làn sóng tấn công mạng được cho là có liên hệ với sự trỗi dậy của các hệ thống AI mới. Cùng thời gian, bốn vụ tấn công vào ngân hàng châu Á gây ra khoảng 20 triệu USD chuyển tiền trái phép. CNBC cho biết khách hàng có thể gặp hạn mức chặt hơn và thời gian chờ lâu hơn trong năm 2027."
+   "why": "Diễn biến quanh lệnh ngừng bắn năm mới ảnh hưởng tới kỳ vọng hạ nhiệt xung đột, yếu tố chi phối giá năng lượng và tâm lý thị trường.",
+   "detail": "Các cuộc tấn công của Nga vào Ukraine làm ít nhất một người thiệt mạng và khiến nhiều thợ mỏ mắc kẹt dưới lòng đất. Kiev và chín vùng khác bị mất điện. Vụ việc xảy ra chỉ vài giờ trước khi lệnh ngừng bắn năm mới dự kiến có hiệu lực. Cùng ngày, ông Zelensky thừa nhận Ukraine chưa bảo vệ được không phận trước các cuộc tập kích. Tranh cãi về 284 tỷ USD tài sản Nga bị đóng băng ở châu Âu cũng nóng lên khi Moscow lên tiếng cảnh báo."
   }
  ],
  "next": [
-  "Biên bản họp tháng 12 của Fed, dự kiến công bố đêm 30/12, có thể ảnh hưởng tới USD, vàng và lãi suất.",
-  "VN-Index có giữ được đà hồi phục và khối ngoại có tiếp tục mua ròng nhóm ngân hàng hay không.",
-  "Đàm phán giữa Mỹ và Cuba, nguy cơ với nguồn cung năng lượng quanh Biển Đỏ và cảnh báo tập kích Ukraine dịp giao thừa.",
-  "Sàn tài sản mã hóa đầu tiên của Việt Nam chuẩn bị cung cấp dịch vụ và đại hội cổ đông bất thường của Vinamilk ngày 21/1/2027."
+  "Biên bản họp tháng 12 của Fed công bố ngày 30/12 (giờ Mỹ), có thể tác động tới USD, vàng và kỳ vọng lãi suất.",
+  "Khối ngoại có duy trì mua ròng và thanh khoản có cải thiện khi VN-Index quanh vùng 1.570 điểm hay không.",
+  "Lệnh ngừng bắn năm mới giữa Nga và Ukraine có được giữ hay không, cùng các tín hiệu trái ngược về đàm phán Mỹ - Cuba.",
+  "Sàn SCEX dự kiến mở cửa ngày 5/1/2027 và danh mục tài sản được giao dịch thực tế."
  ],
  "keywords": [
   {
    "k": "Cuba",
-   "n": 12
+   "n": 6
   },
   {
    "k": "VN-Index",
-   "n": 7
+   "n": 5
   },
   {
-   "k": "Hội đồng Bảo an",
+   "k": "tài sản mã hóa",
    "n": 4
-  },
-  {
-   "k": "Khối ngoại",
-   "n": 4
-  },
-  {
-   "k": "Claude",
-   "n": 4
-  },
-  {
-   "k": "Google",
-   "n": 4
-  },
-  {
-   "k": "Mai Kiều Liên",
-   "n": 3
-  },
-  {
-   "k": "Vinamilk",
-   "n": 3
   },
   {
    "k": "Ukraine",
+   "n": 3
+  },
+  {
+   "k": "Gaza",
+   "n": 3
+  },
+  {
+   "k": "OpenAI",
+   "n": 3
+  },
+  {
+   "k": "Claude",
    "n": 3
   },
   {
@@ -137,19 +129,27 @@
    "n": 3
   },
   {
+   "k": "Nvidia",
+   "n": 3
+  },
+  {
+   "k": "Mai Kiều Liên",
+   "n": 2
+  },
+  {
+   "k": "Vinamilk",
+   "n": 2
+  },
+  {
+   "k": "PNJ",
+   "n": 2
+  },
+  {
    "k": "Gemini",
    "n": 2
   },
   {
-   "k": "Nvidia",
-   "n": 2
-  },
-  {
-   "k": "Rubio",
-   "n": 2
-  },
-  {
-   "k": "Anthropic",
+   "k": "Oracle",
    "n": 2
   }
  ]
